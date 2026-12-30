@@ -1,0 +1,365 @@
+{
+  "entities": {
+    "User": {
+      "title": "User",
+      "description": "Registered Smart Student user profile keyed by Firebase Authentication UID.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "description": "Firebase Auth UID" },
+        "firstName": { "type": "string" },
+        "lastName": { "type": "string" },
+        "name": { "type": "string" },
+        "phoneNumber": { "type": "string", "description": "Unique E.164 phone number" },
+        "grade": { "type": "integer", "enum": [9, 10, 11, 12] },
+        "stream": { "type": "string", "enum": ["GENERAL", "NATURAL_SCIENCE", "SOCIAL_SCIENCE"] },
+        "gender": { "type": "string", "enum": ["MALE", "FEMALE"] },
+        "schoolName": { "type": "string" },
+        "role": { "type": "string", "enum": ["student", "admin"] },
+        "paymentStatus": { "type": "string", "enum": ["NONE", "PENDING", "APPROVED", "REJECTED"] },
+        "isVerified": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "firstName", "lastName", "name", "phoneNumber", "grade", "stream", "gender", "role", "paymentStatus"]
+    },
+    "PaymentSettings": {
+      "title": "PaymentSettings",
+      "description": "Global eBirr/Telebirr payment gate configuration managed by Admin.",
+      "type": "object",
+      "properties": {
+        "paymentEnabled": { "type": "boolean" },
+        "amountBirr": { "type": "integer" },
+        "ebirrEnabled": { "type": "boolean" },
+        "ebirrAccount": { "type": "string" },
+        "telebirrEnabled": { "type": "boolean" },
+        "telebirrAccount": { "type": "string" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["paymentEnabled", "amountBirr", "ebirrEnabled", "telebirrEnabled"]
+    },
+    "PaymentRequest": {
+      "title": "PaymentRequest",
+      "description": "Student eBirr or Telebirr payment submission pending admin approval.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "studentName": { "type": "string" },
+        "phoneNumber": { "type": "string" },
+        "method": { "type": "string", "enum": ["EBIRR", "TELEBIRR"] },
+        "amountBirr": { "type": "integer" },
+        "transactionRef": { "type": "string" },
+        "status": { "type": "string", "enum": ["PENDING", "APPROVED", "REJECTED"] },
+        "reviewedBy": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "method", "amountBirr", "transactionRef", "status"]
+    },
+    "CourseMetadata": {
+      "title": "CourseMetadata",
+      "description": "Lightweight course catalog metadata stored under /courses/{courseId} for instant startup.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "subject": { "type": "string" },
+        "grade": { "type": "integer" },
+        "stream": { "type": "string" },
+        "description": { "type": "string" },
+        "isPublished": { "type": "boolean" },
+        "chunkCount": { "type": "integer" },
+        "updatedAtMillis": { "type": "integer" }
+      },
+      "required": ["id", "title", "subject", "grade", "stream"]
+    },
+    "CourseContentChunk": {
+      "title": "CourseContentChunk",
+      "description": "Chunked lessons, study notes, and flashcards under /course_content_chunks/{chunkId}.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "courseId": { "type": "string" },
+        "grade": { "type": "integer" },
+        "stream": { "type": "string" },
+        "chunkIndex": { "type": "integer" },
+        "lessons": { "type": "array" },
+        "notes": { "type": "array" },
+        "flashcards": { "type": "array" }
+      },
+      "required": ["id", "courseId", "chunkIndex"]
+    },
+    "ExamMetadata": {
+      "title": "ExamMetadata",
+      "description": "Lightweight exam catalog metadata under /exams/{examId}.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "grade": { "type": "integer" },
+        "examType": { "type": "string" },
+        "subject": { "type": "string" },
+        "durationMinutes": { "type": "integer" },
+        "questionCount": { "type": "integer" },
+        "chunkCount": { "type": "integer" }
+      },
+      "required": ["id", "title", "grade", "examType", "subject"]
+    },
+    "ExamQuestionChunk": {
+      "title": "ExamQuestionChunk",
+      "description": "Chunked exam questions under /exam_question_chunks/{chunkId}.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "examId": { "type": "string" },
+        "grade": { "type": "integer" },
+        "stream": { "type": "string" },
+        "chunkIndex": { "type": "integer" },
+        "questions": { "type": "array" }
+      },
+      "required": ["id", "examId", "chunkIndex", "questions"]
+    },
+    "Textbook": {
+      "title": "Textbook",
+      "description": "Textbook catalog item stored under /textbooks/{bookId}.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "subject": { "type": "string" },
+        "grade": { "type": "integer" },
+        "stream": { "type": "string" },
+        "downloadUrl": { "type": "string" },
+        "fileName": { "type": "string" },
+        "assetBookSlug": { "type": "string" }
+      },
+      "required": ["id", "title", "subject", "grade"]
+    },
+    "TextbookUnit": {
+      "title": "TextbookUnit",
+      "description": "Verbatim unit content of a textbook stored under /textbook_units/{unitId}.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "bookSlug": { "type": "string" },
+        "unitNumber": { "type": "integer" },
+        "fullText": { "type": "string" },
+        "keyPoints": { "type": "array" },
+        "formulas": { "type": "array" }
+      },
+      "required": ["id", "bookSlug", "unitNumber", "fullText"]
+    },
+    "AiKnowledgeEntry": {
+      "title": "AiKnowledgeEntry",
+      "description": "General knowledge and English coaching module stored under /ai_knowledge/{entryId}.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "kind": { "type": "string", "enum": ["GENERAL", "ENGLISH"] },
+        "title": { "type": "string" }
+      },
+      "required": ["id", "kind", "title"]
+    },
+    "AppControls": {
+      "title": "AppControls",
+      "description": "Global feature toggles and Telegram channel settings under /app_config/app_controls.",
+      "type": "object",
+      "properties": {
+        "paymentsEnabled": { "type": "boolean" },
+        "registrationEnabled": { "type": "boolean" },
+        "freePreviewEnabled": { "type": "boolean" },
+        "quizzesEnabled": { "type": "boolean" },
+        "examsEnabled": { "type": "boolean" },
+        "textbooksEnabled": { "type": "boolean" },
+        "notesAndFlashcardsEnabled": { "type": "boolean" },
+        "aiAssistantEnabled": { "type": "boolean" },
+        "studyPlannerEnabled": { "type": "boolean" },
+        "telegramAutoJoinOnRegister": { "type": "boolean" },
+        "showTelegramBannerOnAuth": { "type": "boolean" },
+        "telegramChannelHandle": { "type": "string" },
+        "telegramChannelUrl": { "type": "string" },
+        "maintenanceBannerMessage": { "type": "string" }
+      }
+    },
+    "ReferralSettings": {
+      "title": "ReferralSettings",
+      "description": "Referral program settings under /app_config/referral_settings.",
+      "type": "object",
+      "properties": {
+        "enabled": { "type": "boolean" },
+        "commissionPercent": { "type": "integer" },
+        "durationDays": { "type": "integer" },
+        "startsAtMillis": { "type": "integer" },
+        "expiresAtMillis": { "type": "integer" },
+        "rewardPaidInvitesTarget": { "type": "integer" }
+      }
+    },
+    "Announcement": {
+      "title": "Announcement",
+      "description": "Admin-managed announcements under /announcements/{announcementId}.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "message": { "type": "string" },
+        "isActive": { "type": "boolean" },
+        "createdBy": { "type": "string" },
+        "updatedAtMillis": { "type": "integer" }
+      },
+      "required": ["id", "title", "message", "isActive"]
+    },
+    "Notification": {
+      "title": "Notification",
+      "description": "Per-user or ALL broadcast notification under /notifications/{notificationId}.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "title": { "type": "string" },
+        "message": { "type": "string" },
+        "timeAgo": { "type": "string" },
+        "isUnread": { "type": "boolean" },
+        "source": { "type": "string" }
+      },
+      "required": ["id", "userId", "title", "message", "isUnread"]
+    },
+    "ExamResult": {
+      "title": "ExamResult",
+      "description": "Student exam attempt result & analytics under /exam_results/{resultId}.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "examId": { "type": "string" },
+        "subject": { "type": "string" },
+        "percentage": { "type": "integer" },
+        "passed": { "type": "boolean" }
+      },
+      "required": ["id", "userId", "examId", "percentage"]
+    },
+    "Referral": {
+      "title": "Referral",
+      "description": "Referral ledger record under /referrals/{referralId}.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "referralCode": { "type": "string" },
+        "ownerAccountId": { "type": "string" },
+        "referredAccountId": { "type": "string" },
+        "paidAmountBirr": { "type": "integer" },
+        "commissionPercent": { "type": "integer" },
+        "commissionBirr": { "type": "integer" },
+        "isApprovedAndPaid": { "type": "boolean" }
+      },
+      "required": ["id", "referralCode", "ownerAccountId", "referredAccountId", "isApprovedAndPaid"]
+    },
+    "UserProgress": {
+      "title": "UserProgress",
+      "description": "Per-student online backup of completed lessons, notes, flashcards, videos, bookmarks, streak, study planner tasks, and preferences.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "completedLessonKeys": { "type": "array" },
+        "readNoteKeys": { "type": "array" },
+        "bookmarkedNoteKeys": { "type": "array" },
+        "knownFlashcardKeys": { "type": "array" },
+        "revisionFlashcardKeys": { "type": "array" },
+        "completedVideoKeys": { "type": "array" },
+        "favoriteCourseIds": { "type": "array" },
+        "enrolledCourseIds": { "type": "array" },
+        "dayStreak": { "type": "integer" },
+        "selectedLanguage": { "type": "string" },
+        "themeMode": { "type": "string" },
+        "studyTasks": { "type": "array" },
+        "updatedAtMillis": { "type": "integer" }
+      },
+      "required": ["userId"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/User" },
+      "description": "Private student profile keyed by Firebase UID; PII protected to owner and admins."
+    },
+    "/admins/{uid}": {
+      "schema": { "type": "object" },
+      "description": "Server/admin allowlist for elevated permissions."
+    },
+    "/auth_credentials/{uid}": {
+      "schema": { "type": "object" },
+      "description": "Server-only scrypt password hashes and salts. Client read/write forbidden."
+    },
+    "/phone_index/{phone}": {
+      "schema": { "type": "object" },
+      "description": "Server-only unique phone-to-UID index. Client read/write forbidden."
+    },
+    "/password_resets/{phone}": {
+      "schema": { "type": "object" },
+      "description": "Server-only hashed OTP reset state. Client read/write forbidden."
+    },
+    "/app_config/{docId}": {
+      "schema": { "$ref": "#/entities/PaymentSettings" },
+      "description": "Public app configuration and catalog metadata readable on startup and writable by admins."
+    },
+    "/payment_requests/{requestId}": {
+      "schema": { "$ref": "#/entities/PaymentRequest" },
+      "description": "eBirr and Telebirr payment verification queue."
+    },
+    "/courses/{courseId}": {
+      "schema": { "$ref": "#/entities/CourseMetadata" },
+      "description": "Public curriculum course catalog metadata readable by visitors/students and writable by admins."
+    },
+    "/course_content_chunks/{chunkId}": {
+      "schema": { "$ref": "#/entities/CourseContentChunk" },
+      "description": "Chunked course lessons, study notes, and flashcards."
+    },
+    "/exams/{examId}": {
+      "schema": { "$ref": "#/entities/ExamMetadata" },
+      "description": "Public exam metadata catalog readable by visitors/students and writable by admins."
+    },
+    "/exam_question_chunks/{chunkId}": {
+      "schema": { "$ref": "#/entities/ExamQuestionChunk" },
+      "description": "Chunked exam questions synced and cached offline after enrollment/payment."
+    },
+    "/textbooks/{bookId}": {
+      "schema": { "$ref": "#/entities/Textbook" },
+      "description": "Textbook catalog metadata readable on startup and writable by admins."
+    },
+    "/textbook_units/{unitId}": {
+      "schema": { "$ref": "#/entities/TextbookUnit" },
+      "description": "Verbatim unit-by-unit textbook text, key points, and formulas."
+    },
+    "/ai_knowledge/{entryId}": {
+      "schema": { "$ref": "#/entities/AiKnowledgeEntry" },
+      "description": "General knowledge and English coaching entries synced to local offline storage."
+    },
+    "/announcements/{announcementId}": {
+      "schema": { "$ref": "#/entities/Announcement" },
+      "description": "Active announcements readable by all; drafts and writes restricted to admins."
+    },
+    "/notifications/{notificationId}": {
+      "schema": { "$ref": "#/entities/Notification" },
+      "description": "User-owned notifications and ALL broadcasts; admin-only broadcast creation."
+    },
+    "/exam_results/{resultId}": {
+      "schema": { "$ref": "#/entities/ExamResult" },
+      "description": "Private student exam results and analytics readable by owner and admins."
+    },
+    "/user_progress/{userId}": {
+      "schema": { "$ref": "#/entities/UserProgress" },
+      "description": "Private per-student learning progress, bookmarks, streak, study tasks, and preferences synced online."
+    },
+    "/referrals/{referralId}": {
+      "schema": { "$ref": "#/entities/Referral" },
+      "description": "Referral ledger readable by referrer/referred/admin; approval restricted to admins."
+    },
+    "/custom_courses/{courseId}": {
+      "schema": { "$ref": "#/entities/CourseMetadata" },
+      "description": "Legacy custom course collection kept public-read and admin-write for seamless migration."
+    },
+    "/custom_exams/{examId}": {
+      "schema": { "$ref": "#/entities/ExamMetadata" },
+      "description": "Legacy custom exam collection kept public-read and admin-write for seamless migration."
+    }
+  }
+}

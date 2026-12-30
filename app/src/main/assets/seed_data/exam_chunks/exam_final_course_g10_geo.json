@@ -1,0 +1,1402 @@
+[
+  {
+    "id": "exam_final_course_g10_geo_chunk_0",
+    "examId": "exam_final_course_g10_geo",
+    "grade": 10,
+    "stream": "GENERAL",
+    "examType": "FINAL",
+    "chunkIndex": 0,
+    "questions": [
+      {
+        "id": "exam_final_course_g10_geo_q1",
+        "prompt": "1. Which pair correctly matches an African river with the ocean or sea into which it drains?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Congo → Atlantic; Zambezi → Indian",
+          "Nile → Indian; Niger → Mediterranean",
+          "Orange → Red Sea; Limpopo → Atlantic",
+          "Zambezi → Atlantic; Congo → Mediterranean"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "The Congo flows west into the Atlantic while the Zambezi runs east into the Indian Ocean.",
+        "topicTag": "Drainage Basins",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q2",
+        "prompt": "2. Why is Lake Chad classified as an inland (endoreic) basin?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Its tributary water evaporates internally without reaching an ocean",
+          "It connects directly to the Mediterranean via deep canals",
+          "It sits below global sea level near Cape Town",
+          "It drains eastward over Victoria Falls"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Closed drainage traps river water inside Lake Chad's shallow basin.",
+        "topicTag": "Drainage Basins",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q3",
+        "prompt": "3. Which river's basin contains the world's largest share of Africa's undeveloped hydroelectric potential?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Congo River Basin",
+          "Orange River Basin",
+          "Chad Basin",
+          "Tiber Basin"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Massive steady discharge plus rapids on the Congo provide enormous hydropower potential.",
+        "topicTag": "Drainage Basins",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q4",
+        "prompt": "4. Which soil group accumulates dark humus beneath tall grass steppes and offers strong fertility?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Chernozems",
+          "Arenosols",
+          "Solonchaks",
+          "Lithosols"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Grassland root decay creates dark, organic-rich Chernozem topsoils.",
+        "topicTag": "Soils",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q5",
+        "prompt": "5. Why do sandy Arenosols in arid regions require heavy organic inputs and irrigation for farming?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Low water-holding capacity and sparse organic matter",
+          "Excessive annual rainfall flooding",
+          "Thick permanent glacial cover",
+          "Very high volcanic ash toxicity"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Coarse sand drains too quickly and lacks clay/humus to retain nutrients.",
+        "topicTag": "Soils",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q6",
+        "prompt": "6. Which strategic metal mined heavily in DR Congo is indispensable for modern rechargeable lithium-ion batteries?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Cobalt",
+          "Lead",
+          "Tin",
+          "Potassium"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "DR Congo dominates global cobalt supply essential for EV and phone batteries.",
+        "topicTag": "Minerals",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q7",
+        "prompt": "7. What economic challenge arises when resource-rich nations export raw ores without local refining?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Lost industrial jobs, lower export earnings, and raw-price volatility",
+          "Immediate elimination of imports",
+          "Automatic carbon neutrality",
+          "Instant zero unemployment"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Beneficiation and local processing capture far greater economic value than raw exports.",
+        "topicTag": "Minerals",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q8",
+        "prompt": "8. Which African country ranks alongside South Africa as a leading producer of diamonds that transformed its GDP?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Botswana",
+          "Tunisia",
+          "Somalia",
+          "Benin"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Botswana's well-managed diamond revenues funded major infrastructure and education.",
+        "topicTag": "Minerals",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q9",
+        "prompt": "9. Which biome spans coastal equatorial estuaries, trapping silt and sheltering juvenile marine fish?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Mangrove forests",
+          "Alpine moorlands",
+          "Sandy ergs",
+          "Mediterranean vineyards"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Salt-tolerant mangrove roots stabilize mudflats and act as coastal nurseries.",
+        "topicTag": "Vegetation",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q10",
+        "prompt": "10. Why do savanna grasses survive periodic dry-season wildfires better than many forest trees?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Their growing points sit safely underground in root crowns",
+          "They store liquid ice inside bark",
+          "They grow solely underwater",
+          "Their leaves never dry out"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Protected underground rhizomes and buds sprout rapidly once seasonal rains return.",
+        "topicTag": "Vegetation",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q11",
+        "prompt": "11. Which African highland hosts the rare Afro-alpine Ethiopian wolf and giant lobelia?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "The Bale Mountains",
+          "The Tibesti Massif",
+          "The Atlas Anti-Ridge",
+          "The Cape Fold Hills"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Ethiopia's Bale Mountains hold the largest Afro-alpine habitat on the continent.",
+        "topicTag": "Wildlife",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q12",
+        "prompt": "12. What distinguishes community-based wildlife conservation from strictly exclusionary reserves?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Local residents share ecotourism benefits and act as stewardship partners",
+          "Poaching is legalized inside protected cores",
+          "Forests are cleared annually for grazing",
+          "No wildlife monitoring occurs"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Shared economic incentives build local support to protect habitats and wildlife.",
+        "topicTag": "Wildlife",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q13",
+        "prompt": "13. Which practice best curbs rapid soil erosion on steep cultivated slopes of East Africa?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Contour ploughing and stone terracing",
+          "Burning all crop residue after harvest",
+          "Straight downhill furrow ploughing",
+          "Removing windbreak trees entirely"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Terraces and contour lines slow runoff velocity and trap fertile topsoil.",
+        "topicTag": "Conservation",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q14",
+        "prompt": "14. Why is cooperative diplomacy essential among Nile Basin states?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "The river is shared across eleven riparian countries with rising water demands",
+          "Only one country borders any tributary",
+          "The river contains saline ocean water inland",
+          "It dries completely every decade without rain"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Eleven countries share the Nile basin, demanding equitable and transparent water governance.",
+        "topicTag": "Drainage Basins",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q15",
+        "prompt": "15. If a country of 50 million people records 1.5 million live births and 400,000 deaths in a year, what is its natural increase rate?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "1.1%",
+          "2.2%",
+          "3.0%",
+          "4.4%"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "CBR = 30, CDR = 8; (30 − 8) / 10 = 2.2% natural increase.",
+        "topicTag": "Demography",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q16",
+        "prompt": "16. Which factor best explains why death rates dropped sharply in Africa after the mid-20th century?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Expanded vaccination, antibiotics, clean water, and public health campaigns",
+          "Complete abandonment of agriculture",
+          "Lower solar radiation across the Equator",
+          "Elimination of all urban centers"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Modern medicine and sanitation dramatically reduced infectious mortality.",
+        "topicTag": "Demography",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q17",
+        "prompt": "17. A country has a population of 20 million and an annual growth rate of 3.5%. Approximately when would it reach 40 million?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "10 years",
+          "20 years",
+          "35 years",
+          "70 years"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Rule of 70: 70 ÷ 3.5 = 20 years doubling time.",
+        "topicTag": "Demography",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q18",
+        "prompt": "18. Which demographic indicator reveals how effectively a country protects newborns during their first year?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Infant Mortality Rate (IMR)",
+          "Crude density",
+          "Sex ratio",
+          "Physiological density"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "IMR tracks deaths under age one per 1,000 live births and reflects healthcare quality.",
+        "topicTag": "Demography",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q19",
+        "prompt": "19. What does a population pyramid with a pinched middle cohort (ages 20–35) in a rural village typically suggest?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Heavy out-migration of young working-age adults to cities",
+          "Zero birth rates for the past century",
+          "Sudden expansion of retirement resorts",
+          "No children attending primary school"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Young adults frequently leave rural areas seeking urban jobs and education.",
+        "topicTag": "Population Structure",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q20",
+        "prompt": "20. Which policy bundle best prepares a youthful African economy to capture a demographic dividend?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Quality schooling, vocational training, healthcare, and job-creating investment",
+          "Lowering school enrollment to cut budgets",
+          "Restricting youth access to technology",
+          "Focusing exclusively on raw ore exports"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Productive employment plus human capital converts youth cohorts into economic growth.",
+        "topicTag": "Population Structure",
+        "diagramId": null,
+        "contextPassage": null
+      }
+    ]
+  },
+  {
+    "id": "exam_final_course_g10_geo_chunk_1",
+    "examId": "exam_final_course_g10_geo",
+    "grade": 10,
+    "stream": "GENERAL",
+    "examType": "FINAL",
+    "chunkIndex": 1,
+    "questions": [
+      {
+        "id": "exam_final_course_g10_geo_q21",
+        "prompt": "21. When is a population said to have a sex ratio of 104?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "There are 104 males for every 100 females",
+          "There are 104 females for every 100 males",
+          "104% of adults are married",
+          "104 births occur per 1,000 men"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Sex ratio always expresses males per 100 females.",
+        "topicTag": "Population Structure",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q22",
+        "prompt": "22. A region covers 20,000 km² of total land (only 5,000 km² arable) and hosts 2,000,000 people. What is its physiological density?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "100 persons/km²",
+          "250 persons/km²",
+          "400 persons/km²",
+          "1,000 persons/km²"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Physiological density = 2,000,000 ÷ 5,000 arable km² = 400 persons/km².",
+        "topicTag": "Distribution",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q23",
+        "prompt": "23. Which geographic belt hosts dense population clusters linked directly to rich mining and industrial jobs?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "South Africa's Witwatersrand / Gauteng belt",
+          "The heart of the Empty Quarter",
+          "The central Namib dunes",
+          "The northern Tibesti peaks"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Gold mining and industry sparked dense urbanization around Johannesburg and Pretoria.",
+        "topicTag": "Distribution",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q24",
+        "prompt": "24. Why do many traditional Ethiopian rural villages cluster tightly atop ridges or plateaus?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Historical defense, cooler air, and malaria avoidance",
+          "Proximity to deep ocean shipping lanes",
+          "Access to coastal coral fishing",
+          "Subterranean petroleum drilling"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Elevated sites provided healthier climates and strategic safety above malaria-prone lowlands.",
+        "topicTag": "Settlements",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q25",
+        "prompt": "25. Which settlement pattern naturally grows alongside major highways and railway stations in developing corridors?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Linear settlement",
+          "Circular grazing kraal",
+          "Desert oasis grid",
+          "Dispersed alpine hut"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Roadside trade pulls housing and shops into elongated linear strips.",
+        "topicTag": "Settlements",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q26",
+        "prompt": "26. What distinguishes a national census from a sample demographic survey?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "A census counts every individual nationwide; a survey samples a representative subset",
+          "A census only interviews urban mayors",
+          "A survey requires ten years to count one city",
+          "A census measures rainfall instead of people"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Censuses aim for universal enumeration, typically every ten years.",
+        "topicTag": "Demography",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q27",
+        "prompt": "27. Why is the median age in Africa substantially lower than in Japan or Western Europe?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Sustained high birth rates keep child and youth cohorts very large",
+          "All elderly Africans migrate immediately abroad",
+          "Industrial factories ban older employees",
+          "European nations lack birth registration"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Large youthful bases pull Africa's median age below 20, versus 40+ in aging nations.",
+        "topicTag": "Population Structure",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q28",
+        "prompt": "28. Which metric captures the overall balance between births, deaths, immigration, and emigration?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Total population growth rate",
+          "Crude density",
+          "Infant mortality ratio",
+          "Urbanization ceiling"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Growth = (Natural increase) + (Net migration).",
+        "topicTag": "Demography",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q29",
+        "prompt": "29. Why do industrialized nations typically show a tiny workforce share in primary activities?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Mechanization and capital boost farm output while jobs expand in industry and services",
+          "They consume no food or minerals",
+          "Farming is illegal in high-income states",
+          "They lack sunlight for agriculture"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Technology raises agricultural productivity, freeing workers for secondary and tertiary sectors.",
+        "topicTag": "Economic Sectors",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q30",
+        "prompt": "30. Which sequence correctly traces a progression from primary to quaternary activity?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Mining lithium → making battery cells → shipping cars → designing battery AI software",
+          "Selling shoes → mining iron → writing code → plowing wheat",
+          "Teaching history → catching fish → building roads → smelting tin",
+          "Banking → farming → coding → mining"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Raw extraction → manufacturing → logistics/sales → R&D innovation follows sectors 1→4.",
+        "topicTag": "Economic Sectors",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q31",
+        "prompt": "31. Which challenge most commonly triggers 'brain drain' of trained African doctors and engineers?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Limited local wages, equipment, and career opportunities pushing skilled talent abroad",
+          "Overabundance of local research grants",
+          "Lack of passports for university students",
+          "Guaranteed lifetime luxury housing locally"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Economic and professional gaps pull scarce skilled workers toward higher-paying markets.",
+        "topicTag": "Unemployment",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q32",
+        "prompt": "32. How can AfCFTA accelerate manufacturing inside African countries?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "By opening tariff-free continental markets that support larger local factories",
+          "By halting all road and rail projects",
+          "By banning intra-African trade across borders",
+          "By forcing every country to export only crude oil"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Broader regional demand enables economies of scale in industrial production.",
+        "topicTag": "Agenda 2063",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q33",
+        "prompt": "33. Which Agenda 2063 Aspiration specifically emphasizes democracy, human rights, justice, and the rule of law?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Aspiration 3",
+          "Aspiration 7 only",
+          "Primary Export Mandate",
+          "Maritime Treaty Clause"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Aspiration 3 targets good governance, democratic institutions, justice, and human rights.",
+        "topicTag": "Agenda 2063",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q34",
+        "prompt": "34. Why does SDG 8 ('Decent Work and Economic Growth') align tightly with Africa's demographic youth bulge?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Creating productive jobs absorbs millions of new labor-market entrants yearly",
+          "It bans hiring workers under age 40",
+          "It reduces school enrollment intentionally",
+          "It focuses only on polar fisheries"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Sustained decent job growth converts youthful populations into shared prosperity.",
+        "topicTag": "Agenda 2063",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q35",
+        "prompt": "35. Which language family spans the widest geographical footprint from Senegal to Kenya and South Africa?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Niger-Congo",
+          "Khoisan",
+          "Austronesian",
+          "Nilo-Saharan"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "The historic Bantu expansion carried Niger-Congo languages across much of sub-equatorial Africa.",
+        "topicTag": "Culture",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q36",
+        "prompt": "36. Which pairing accurately matches two Ethiopian languages with their Afro-Asiatic branch?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Amharic → Semitic; Afaan Oromo → Cushitic",
+          "Afaan Oromo → Khoisan; Somali → Bantu",
+          "Tigrinya → Austronesian; Amharic → Nilo-Saharan",
+          "Wolaytta → Slavic; Tigre → Khoisan"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Amharic and Tigrinya are Semitic; Afaan Oromo and Somali are Cushitic; Wolaytta is Omotic.",
+        "topicTag": "Culture",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q37",
+        "prompt": "37. Why did Kiswahili flourish historically along the East African coast?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Blending Bantu grammar with Arabic/Indian Ocean trade vocabulary linked diverse traders",
+          "It was enforced only on polar voyages",
+          "It originated inside the Atlas snowfields",
+          "It had zero spoken contact with commerce"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Swahili evolved as a coastal maritime trade language uniting interior and Indian Ocean partners.",
+        "topicTag": "Culture",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q38",
+        "prompt": "38. Which cultural asset strengthens Africa's global soft power and creative economy today?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Rich music, film, literature, fashion, and heritage industries",
+          "Uniform replacement of all local arts",
+          "Banning storytelling traditions",
+          "Closing museums worldwide"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "African creative industries generate fast-growing jobs and global cultural influence.",
+        "topicTag": "Culture",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q39",
+        "prompt": "39. What distinguishes informal sector employment (street vending, small repair stalls) across African cities?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Limited formal registration, tax coverage, and social protection despite high job share",
+          "Strict corporate pension plans for all staff",
+          "Complete absence of cash transactions",
+          "Exclusively offshore satellite jobs"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Informal work sustains millions of urban households though often lacking job security.",
+        "topicTag": "Economic Sectors",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q40",
+        "prompt": "40. Why is reliable electricity considered foundational for reducing urban unemployment?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Factories, cold storage, clinics, and tech startups cannot scale without stable power",
+          "Electricity replaces the need for clean water",
+          "Darkness triples manufacturing speed",
+          "Only agriculture requires electric power"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Consistent affordable energy unlocks industrial investment and digital services.",
+        "topicTag": "Economic Sectors",
+        "diagramId": null,
+        "contextPassage": null
+      }
+    ]
+  },
+  {
+    "id": "exam_final_course_g10_geo_chunk_2",
+    "examId": "exam_final_course_g10_geo",
+    "grade": 10,
+    "stream": "GENERAL",
+    "examType": "FINAL",
+    "chunkIndex": 2,
+    "questions": [
+      {
+        "id": "exam_final_course_g10_geo_q41",
+        "prompt": "41. Which factor makes inclusive growth essential under Agenda 2063?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Ensuring benefits reach women, youth, and rural communities—not just narrow elites",
+          "Concentrating wealth inside one coastal city",
+          "Excluding rural farmers from banking",
+          "Prioritizing raw ore exports solely"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Broad-based opportunity sustains social stability and cuts poverty faster.",
+        "topicTag": "Agenda 2063",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q42",
+        "prompt": "42. Two countries have identical populations, yet Country X causes triple the carbon footprint. Which IPAT term explains the gap?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Higher Affluence/consumption and dirtier Technology (A × T)",
+          "Higher latitude only",
+          "Fewer inland rivers",
+          "Lower ocean tides"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Consumption intensity and energy technology drive huge differences in per-capita impact.",
+        "topicTag": "Population & Environment",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q43",
+        "prompt": "43. Which pairing accurately distinguishes modification from adaptation in the Ethiopian Highlands?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Building hillside stone terraces (modification); wearing wool gabis in cool nights (adaptation)",
+          "Wearing thick wool coats (modification); digging reservoirs (adaptation)",
+          "Breathing clean air (modification); drinking rain (adaptation)",
+          "Harvesting honey (modification); farming barley (adaptation)"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Terracing reshapes slope geometry; wool clothing adapts the human body to ambient cold.",
+        "topicTag": "Interaction Modes",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q44",
+        "prompt": "44. Why did modern geography largely move past strict environmental determinism?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Societies facing similar climates develop diverse technologies, institutions, and outcomes",
+          "Climate no longer exists anywhere on Earth",
+          "Mountains ceased blocking winds",
+          "Water stopped evaporating in deserts"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Human innovation and culture shape varied responses within environmental boundaries.",
+        "topicTag": "Interaction Modes",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q45",
+        "prompt": "45. What ecological role makes Gedeo agroforestry unusually resilient during dry spells?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Layered tree canopies shade soil, hold moisture, and diversify food sources",
+          "Bare exposed clay maximizes evaporation",
+          "Single-crop fields rely entirely on chemical imports",
+          "All organic litter is burned weekly"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Diverse perennials retain water, curb heat stress, and prevent total crop failure.",
+        "topicTag": "Indigenous Conservation",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q46",
+        "prompt": "46. Which global heritage body officially recognized the Konso Cultural Landscape for its indigenous terracing?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "UNESCO",
+          "OPEC",
+          "NATO",
+          "WTO"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "UNESCO inscribed Konso for centuries of dry-stone terraces and fortified settlements.",
+        "topicTag": "Indigenous Conservation",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q47",
+        "prompt": "47. How do Ethiopian church forests act as ecological stepping stones across deforested plateaus?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "They shelter seed banks, birds, and pollinating insects within fragmented farmland",
+          "They strip topsoil for gravel extraction",
+          "They convert rivers into salt marshes",
+          "They replace native trees with asphalt"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Sacred groves preserve remnant indigenous ecosystems vital for surrounding agriculture.",
+        "topicTag": "Indigenous Conservation",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q48",
+        "prompt": "48. Which risk arises when a pastoralist community loses access to seasonal dry-season grazing reserves?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Overconcentration degrades remaining pastures and worsens drought livestock losses",
+          "Pastures instantly triple biomass overnight",
+          "Rainfall doubles automatically",
+          "Soil erosion stops forever"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Blocking mobility prevents traditional resting of rangelands.",
+        "topicTag": "Indigenous Conservation",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q49",
+        "prompt": "49. Which practice best reverses nutrient depletion without relying heavily on imported synthetic fertilizer?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Legume crop rotation, composting, and agroforestry nitrogen fixation",
+          "Continuous monoculture stripping residue",
+          "Plowing straight down steep slopes",
+          "Flooding topsoil with salty water"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Biological nitrogen fixation and organic humus restore soil fertility sustainably.",
+        "topicTag": "Conservation",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q50",
+        "prompt": "50. Why is soil salinization considered a serious long-term threat in irrigated drylands?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Accumulated salts poison crop roots and turn fertile plots barren",
+          "Salts cool topsoil into glaciers",
+          "Salts double rice grain size overnight",
+          "Salts attract excessive rainforest canopy"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Poor drainage causes upward capillary evaporation that deposits toxic surface salts.",
+        "topicTag": "Interaction Modes",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q51",
+        "prompt": "51. Which community benefit flows from protecting upstream forested watersheds?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Cleaner drinking water, steadier dry-season river flow, and less dam siltation",
+          "Immediate drying of all downstream springs",
+          "Doubled flash flood peaks",
+          "Rapid loss of hydroelectric capacity"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Healthy upland forests absorb rain, filter runoff, and keep reservoirs free of mud.",
+        "topicTag": "Conservation",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q52",
+        "prompt": "52. What defines 'groundwater mining'?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Extracting underground water faster than natural rainfall replenishes the aquifer",
+          "Drilling purely for gold beneath deserts",
+          "Storing rainwater inside rooftop tanks",
+          "Measuring well depth with sonar"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Unsustainable pumping permanently lowers water tables and collapses dryland wells.",
+        "topicTag": "Population & Environment",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q53",
+        "prompt": "53. Which example illustrates a 'regulating' ecosystem service provided by natural vegetation?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Roots stabilizing slopes to curb landslides and store carbon",
+          "Selling hardwood logs for cash",
+          "Printing maps of mountain trails",
+          "Exporting bottled spring water"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Erosion control, climate regulation, and carbon storage are regulating services.",
+        "topicTag": "Interaction Modes",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q54",
+        "prompt": "54. Why does combining customary Borena Gada governance with modern water monitoring improve drought response?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Local legitimacy ensures rules are obeyed while modern data improves timing",
+          "Customary leaders reject drinking water",
+          "Modern sensors eliminate the need for grass",
+          "Droughts vanish immediately without rain"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Social compliance paired with technical forecasts creates durable rangeland stewardship.",
+        "topicTag": "Indigenous Conservation",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q55",
+        "prompt": "55. Why do informal settlements suffer disproportionately from cholera and diarrheal outbreaks?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Overcrowding combined with lack of piped clean water and sealed sanitation",
+          "Excessive public hospitals per block",
+          "Sub-zero indoor temperatures",
+          "Strict sewer treatment standards"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Unsafe water and open drainage rapidly spread waterborne pathogens.",
+        "topicTag": "Urbanization",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q56",
+        "prompt": "56. A city plans to build paved roads, water mains, and schools in a suburb before residents move in. What does this represent?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Proactive planned urbanization",
+          "Unplanned informal sprawl",
+          "Coastal eutrophication",
+          "Forced displacement"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Pre-installed infrastructure avoids hazard-prone slums and costly retrofits.",
+        "topicTag": "Urbanization",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q57",
+        "prompt": "57. Which urban design problem intensifies both commuting times and fuel pollution across sprawling capitals?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Low-density outward sprawl separated from jobs without mass transit",
+          "Dense mixed-use walkable neighborhoods",
+          "Dedicated bus rapid transit lanes",
+          "Connected bicycle networks"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Car-dependent sprawl lengthens trips and traps commuters in congestion.",
+        "topicTag": "Urbanization",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q58",
+        "prompt": "58. What distinguishes voluntary economic migration from forced displacement?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Choice driven by opportunity vs. compulsion fleeing violence, persecution, or disaster",
+          "Distance traveled in kilometers",
+          "Use of paved highways",
+          "Seasonal change of clothes"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Forced migrants move to survive danger rather than purely seeking better pay.",
+        "topicTag": "Migration",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q59",
+        "prompt": "59. How can African countries turn diaspora 'brain drain' partially into 'brain gain'?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Engaging expatriate experts through research partnerships, startups, and return incentives",
+          "Blocking citizens from learning foreign languages",
+          "Banning international phone calls",
+          "Ending university science degrees"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Diaspora networks transfer technology, capital, and mentorship back home.",
+        "topicTag": "Migration",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q60",
+        "prompt": "60. Why can heavy remittances from migrants sometimes fail to spark lasting local factory growth?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "They are spent mainly on daily consumption unless channeled into productive investment",
+          "Banks refuse to hold cash deposits",
+          "Remittances decrease food access",
+          "They force export tariffs upward"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Pairing remittances with SME savings and local businesses multiplies job impact.",
+        "topicTag": "Migration",
+        "diagramId": null,
+        "contextPassage": null
+      }
+    ]
+  },
+  {
+    "id": "exam_final_course_g10_geo_chunk_3",
+    "examId": "exam_final_course_g10_geo",
+    "grade": 10,
+    "stream": "GENERAL",
+    "examType": "FINAL",
+    "chunkIndex": 3,
+    "questions": [
+      {
+        "id": "exam_final_course_g10_geo_q61",
+        "prompt": "61. Which factor makes coastal eutrophication a direct threat to local fishing villages?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Oxygen-starved water causes massive fish kills and shrinks daily catches",
+          "It turns seawater into drinking water",
+          "It doubles tuna weights immediately",
+          "It freezes fishing nets solid"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Hypoxic dead zones drive away or suffocate commercially vital coastal fish stocks.",
+        "topicTag": "Coastal Pollution",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q62",
+        "prompt": "62. Why do coastal cities suffer amplified pollution impacts from farms located hundreds of kilometers inland?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Rivers carry upstream fertilizers, pesticides, and plastics down to estuaries",
+          "Inland mountains evaporate plastics instantly",
+          "Ocean currents reverse rivers uphill",
+          "Deserts filter factory chemicals out magically"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Watersheds funnel land-based runoff straight into coastal lagoons and deltas.",
+        "topicTag": "Coastal Pollution",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q63",
+        "prompt": "63. Which heavy industrial toxin accumulates up marine food chains, posing neurological risks when contaminated fish are eaten?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Mercury (and similar heavy metals)",
+          "Pure oxygen gas",
+          "Calcium carbonate shell dust",
+          "Distilled water vapor"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Bioaccumulation and biomagnification concentrate heavy metals in top predator fish.",
+        "topicTag": "Coastal Pollution",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q64",
+        "prompt": "64. How does coastal sand mining for concrete construction threaten seaside tourism towns?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Eroding beaches collapse hotels, roads, and protective natural dunes",
+          "It creates wider white-sand resorts",
+          "It stops tropical storms permanently",
+          "It cleans harbor oil slicks"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Removing sand starves natural littoral drift and accelerates shoreline retreat.",
+        "topicTag": "Coastal Pollution",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q65",
+        "prompt": "65. Which urban waste practice both cuts methane emissions and reduces plastic litter in drains?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Source separation, recycling, and composting organic waste",
+          "Open burning beside riverbanks",
+          "Dumping trash directly into storm sewers",
+          "Throwing batteries into lakes"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Diverting recyclables and organics slashes landfill gases and clogged waterways.",
+        "topicTag": "Urbanization",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q66",
+        "prompt": "66. Why must nations sharing a coastline coordinate marine pollution laws?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Ocean currents transport plastics, oil slicks, and sewage across national borders",
+          "Pollution always stops precisely at border markers",
+          "Marine fish never swim between countries",
+          "Only inland landlocked lakes experience tides"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Shared seas demand regional treaties for monitoring and cleanup.",
+        "topicTag": "Coastal Pollution",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q67",
+        "prompt": "67. Which rural investment best curbs desperate youth migration while boosting food security?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Rural electrification, agro-processing, modern clinics, and credit for smallholders",
+          "Cutting highway links to farms",
+          "Closing rural secondary schools",
+          "Lowering farm-gate crop prices"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Vital rural opportunities make staying and thriving economically viable.",
+        "topicTag": "Migration",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q68",
+        "prompt": "68. Why is a school district's population map considered 'information' rather than raw 'data'?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Raw census tallies were compiled, mapped, and contextualized to show spatial patterns",
+          "It contains only unlabelled digits",
+          "It lacks any geographic coordinates",
+          "It was drawn without any scale"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Processing and visualizing raw counts turns them into interpretable spatial information.",
+        "topicTag": "GIS Concepts",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q69",
+        "prompt": "69. Which GIS operation identifies all households located within 500 meters of a flood-prone river channel?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Buffer analysis",
+          "Pie chart slicing",
+          "Digitizer calibration",
+          "Isoline smoothing"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Buffering draws distance corridors around points, lines, or polygons for proximity queries.",
+        "topicTag": "GIS Concepts",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q70",
+        "prompt": "70. Which spatial data model is ideal for modeling continuous air temperature across an entire region?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Raster grid",
+          "Single point vector",
+          "Flow-line arrow",
+          "Pie wedge"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Continuous surfaces vary smoothly across space and fit pixel matrices well.",
+        "topicTag": "GIS Concepts",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q71",
+        "prompt": "71. A field team wants to record exact tree-planting site coordinates across a valley. Which hardware tool is essential?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Handheld GPS receiver",
+          "Anemometer",
+          "Paper compass alone",
+          "Liquid barometer"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "GPS logs precise latitude, longitude, and elevation directly in the field.",
+        "topicTag": "Data Tools",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q72",
+        "prompt": "72. Why does historical mapmaking show a major leap with the 20th-century arrival of aerial photography?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Mappers could view wide terrain simultaneously from above with higher speed and accuracy",
+          "Compass needles stopped pointing north",
+          "Mountains disappeared from photographs",
+          "Paper maps ceased needing legends"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Photogrammetry replaced purely slow ground pacing with accurate overhead snapshots.",
+        "topicTag": "Mapmaking",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q73",
+        "prompt": "73. On a 1:250,000 map, two towns sit 8 cm apart. What is the straight-line ground distance between them?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "2 km",
+          "20 km",
+          "200 km",
+          "0.2 km"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "8 × 250,000 cm = 2,000,000 cm = 20,000 m = 20 km.",
+        "topicTag": "Map Scale",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q74",
+        "prompt": "74. Why should geographers normally avoid mapping raw population totals with choropleth shading?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Large-area districts look artificially dominant even when sparsely crowded",
+          "Choropleths work only for underwater maps",
+          "Districts cannot hold colors digitally",
+          "Totals are impossible to count"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Normalizing by area (density) or total (rate) prevents area-size visual bias.",
+        "topicTag": "Data Representation",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q75",
+        "prompt": "75. If a country's energy mix is 50% hydro, 30% solar, and 20% wind, what pie angle represents solar?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "50°",
+          "72°",
+          "108°",
+          "180°"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "0.30 × 360° = 108°.",
+        "topicTag": "Graphs",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q76",
+        "prompt": "76. Reading a city's climograph, you notice rainfall bars peak sharply in July–August while temperatures dip slightly. What does this suggest?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Wet cloudy summer rainy season moderates daytime peaks (e.g., Ethiopian highland pattern)",
+          "Mid-latitude freezing winter blizzard",
+          "Hyper-arid equatorial rainforest",
+          "Permanent polar twilight"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Cloud cover and rain during Ethiopia's Kiremt cool summer highs slightly below spring.",
+        "topicTag": "Graphs",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q77",
+        "prompt": "77. What do closely spaced contour lines curving sharply uphill indicate on a topographic map?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "A steep slope or cliff face",
+          "A completely flat sandy plain",
+          "A deep ocean trench below sea level",
+          "An identical flat elevation"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Rapid elevation change across short horizontal map distance packs contours tightly.",
+        "topicTag": "Data Representation",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q78",
+        "prompt": "78. Which chart flaw can deliberately mislead readers examining small annual changes?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Truncating the y-axis well above zero without clear warning",
+          "Including a descriptive title",
+          "Labeling units cleanly",
+          "Marking exact years along the x-axis"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Starting a bar axis above zero exaggerates tiny differences visually.",
+        "topicTag": "Graphs",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q79",
+        "prompt": "79. Which satellite application helps African agriculture ministries spot emerging drought stress early?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Tracking declining vegetation greenness via repeated remote-sensing imagery",
+          "Pumping groundwater from orbit",
+          "Halting cloud motion with radios",
+          "Deleting census records automatically"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Multi-temporal optical imagery detects fading crop vigor across whole basins rapidly.",
+        "topicTag": "Remote Sensing",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_geo_q80",
+        "prompt": "80. Which GIS component determines whether analyses actually solve real community problems?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Trained people choosing sound data and analytical methods",
+          "Glossy monitor frames alone",
+          "Color printers without software",
+          "Unlabeled raw spreadsheets"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Technology delivers value only when skilled practitioners ask sound geographic questions.",
+        "topicTag": "GIS Concepts",
+        "diagramId": null,
+        "contextPassage": null
+      }
+    ]
+  }
+]

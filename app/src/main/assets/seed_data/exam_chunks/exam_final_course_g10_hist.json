@@ -1,0 +1,1402 @@
+[
+  {
+    "id": "exam_final_course_g10_hist_chunk_0",
+    "examId": "exam_final_course_g10_hist",
+    "grade": 10,
+    "stream": "GENERAL",
+    "examType": "FINAL",
+    "chunkIndex": 0,
+    "questions": [
+      {
+        "id": "exam_final_course_g10_hist_q1",
+        "prompt": "1. Why did cottage industries (smiths, weavers, potters) flourish alongside 19th-century long-distance trade?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "They supplied everyday tools, cloth, and vessels traded across local and regional markets",
+          "Imported European factories banned crafts",
+          "Caravans carried solely raw stone",
+          "Artisans worked exclusively overseas"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Local craft specialization sustained both household needs and regional barter networks.",
+        "topicTag": "19th c. Ethiopia",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q2",
+        "prompt": "2. How did Yohannes IV's approach to regional autonomy differ from Tewodros II's?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Yohannes shared limited internal power with loyal regional kings while demanding supreme loyalty",
+          "Yohannes abolished all regional titles violently",
+          "Tewodros II welcomed independent regional armies",
+          "Both ceded northern Ethiopia to Egypt"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Yohannes's pragmatic flexibility kept the empire steadier under external assault.",
+        "topicTag": "Modern State",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q3",
+        "prompt": "3. Which Italian military blunder immediately preceded the main Battle of Adwa?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Cutting off water at Mekelle followed by a night advance splitting brigades in rugged terrain",
+          "Launching nuclear submarines in Lake Tana",
+          "Signing the Treaty of Addis Ababa first",
+          "Allied invasion of Eritrea by Spain"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Poor maps and separated columns let Ethiopian forces overwhelm each Italian brigade.",
+        "topicTag": "Adwa",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q4",
+        "prompt": "4. Why did European newspapers shock the world in March 1896 after Adwa?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "A sovereign African empire decisively defeated a modern European industrial army",
+          "Italy surrendered Rome to Ethiopia",
+          "Britain abandoned the Suez Canal",
+          "Germany invaded France in 1896"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Adwa shattered racist assumptions of European military invincibility.",
+        "topicTag": "Adwa",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q5",
+        "prompt": "5. What core motive shaped the 1906 Tripartite Treaty among Britain, France, and Italy?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Securing rival strategic interests (Nile waters, railway, colonial borders) if Ethiopia fragmented",
+          "Granting Ethiopia immediate control of Suez",
+          "Abolishing European colonialism",
+          "Building free schools in Kafa"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Each power hedged against succession crisis as Emperor Menelik II aged.",
+        "topicTag": "Power Struggle",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q6",
+        "prompt": "6. Which progressive policy of Lij Iyasu alarmed both conservative Ethiopian nobles and Allied powers during WWI?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Outreach to Ethiopian Muslims/Somali leaders and friendly ties with Ottoman/German envoys",
+          "Declaring war directly against Germany",
+          "Enforcing stricter land taxes on southern peasants",
+          "Closing the railway permanently"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Religious inclusivity plus wartime ties with the Central Powers precipitated his ouster.",
+        "topicTag": "Power Struggle",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q7",
+        "prompt": "7. What was the real political intent behind Haile Selassie's 1931 Constitution?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Consolidating supreme legal power in the Emperor while weakening hereditary regional lords",
+          "Establishing multi-party republican elections",
+          "Granting absolute veto power to trade unions",
+          "Restoring the Era of Princes"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Parliament remained advisory while centralizing appointments and lawmaking.",
+        "topicTag": "Haile Selassie",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q8",
+        "prompt": "8. Why did the League of Nations' economic sanctions against Italy (1935–1936) fail to halt aggression?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Major powers refused to embargo oil or close the Suez Canal for fear of alienating Mussolini",
+          "Italy lacked any maritime coastline",
+          "Ethiopia refused League membership",
+          "The US conquered Italy in 1935"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Weak, half-hearted sanctions failed to stop Fascist military logistics.",
+        "topicTag": "Fascist Invasion",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q9",
+        "prompt": "9. What strategic objective drove the 'Black Lion' patriotic group during Fascist occupation?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Continuing organized military and intellectual resistance until total independence returned",
+          "Collaborating permanently with Italian viceroys",
+          "Moving Ethiopia's capital to Djibouti",
+          "Surrendering weapons after Maychew"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Young educated officers pledged never to accept Fascist rule.",
+        "topicTag": "Resistance",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q10",
+        "prompt": "10. How did widespread rural guerrilla resistance assist Allied campaigns entering Ethiopia in 1941?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Patriots tied down, harassed, and cut off Italian garrisons ahead of advancing columns",
+          "Patriots fought alongside Mussolini",
+          "Allies relied solely on paratroopers without Ethiopians",
+          "Italians withdrew peacefully in 1937"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Sustained Arbegnoch pressure drained Italian morale and supply lines for five years.",
+        "topicTag": "Resistance",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q11",
+        "prompt": "11. Which city remained an important eastern commercial crossroads linking highland caravans with Zeila and Berbera?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Harar",
+          "Axum",
+          "Gondar",
+          "Lalibela"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Harar's walled market dominated eastern trade in coffee, cloth, and spices.",
+        "topicTag": "19th c. Ethiopia",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q12",
+        "prompt": "12. What diplomatic outcome did the Treaty of Addis Ababa (October 1896) produce for Eritrea?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "It left Eritrea under Italian rule while compelling Italy to recognize Ethiopia's full sovereignty",
+          "It returned Massawa instantly to Ethiopia",
+          "It merged Eritrea and Djibouti under France",
+          "It granted Eritrea to Britain"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Ending the war confirmed sovereign independence while temporarily leaving Eritrea colonized.",
+        "topicTag": "Adwa",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q13",
+        "prompt": "13. Why did Germany's Schlieffen Plan fail to deliver a quick victory in 1914?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Belgian resistance, British entry, and rapid Russian mobilization forced a two-front war",
+          "France surrendered peacefully in one day",
+          "Germany lacked any railroads",
+          "Japan invaded Berlin"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Delayed western advances trapped Germany in prolonged trench warfare.",
+        "topicTag": "WWI",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q14",
+        "prompt": "14. How did the Zimmerman Telegram and unrestricted submarine warfare reshape WWI in 1917?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "They pushed the neutral United States to enter on the Allied side",
+          "They caused Britain to surrender immediately",
+          "They created the Axis alliance",
+          "They ended the Russian Revolution"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Fresh US troops and industrial credit tipped the exhausted balance decisively.",
+        "topicTag": "WWI",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q15",
+        "prompt": "15. Why did hyperinflation and reparations weaken Germany's democratic Weimar Republic?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Wiping out middle-class savings shattered faith in democracy and boosted extremists",
+          "It doubled exports peacefully",
+          "It eliminated all political parties instantly",
+          "Britain forgave all debt in 1920"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Economic chaos made authoritarian promises look attractive to desperate voters.",
+        "topicTag": "Interwar",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q16",
+        "prompt": "16. Which totalitarian technique did Hitler, Mussolini, and Stalin all share?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "State propaganda, secret police, censorship, and elimination of political rivals",
+          "Free competitive multi-party elections",
+          "Independent judicial review protecting dissent",
+          "Absolute pacifism abroad"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Totalitarian regimes monopolize ideology, media, and coercion.",
+        "topicTag": "Interwar",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q17",
+        "prompt": "17. Why did Japanese militarists expand into Manchuria (1931) and China (1937)?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Seeking scarce raw materials (oil, coal, iron) and imperial markets amid Depression",
+          "Fear of Canadian naval invasion",
+          "Orders from the League of Nations",
+          "Total abundance of domestic oil"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Resource scarcity and ultra-nationalism fueled aggressive Asian expansion.",
+        "topicTag": "Interwar",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q18",
+        "prompt": "18. What fundamental shift did the 1941 Atlantic Charter promise colonized peoples worldwide?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Respect for all peoples' right to choose their own form of government",
+          "Permanent doubling of colonial empires",
+          "Abolition of international law",
+          "Partition of Africa under Italy"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Anti-colonial leaders cited self-determination principles vigorously after 1945.",
+        "topicTag": "WWII",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q19",
+        "prompt": "19. Why was the Battle of El Alamein (1942) crucial to the Middle East and Horn?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "It blocked Axis forces from seizing Egypt, the Suez Canal, and Middle Eastern oil",
+          "It captured Tokyo directly",
+          "It launched the Russian Revolution",
+          "It ended the American Civil War"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Halting Rommel preserved vital British imperial lifelines.",
+        "topicTag": "WWII",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q20",
+        "prompt": "20. How did code-breaking (Enigma/Ultra) and radar contribute to Allied WWII victory?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Early detection of air raids and deciphered orders undermined Axis surprise and U-boats",
+          "They froze Atlantic waves solid",
+          "They eliminated the need for troops",
+          "They ended German oil shortages"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Scientific intelligence dramatically saved lives and shortened key campaigns.",
+        "topicTag": "WWII",
+        "diagramId": null,
+        "contextPassage": null
+      }
+    ]
+  },
+  {
+    "id": "exam_final_course_g10_hist_chunk_1",
+    "examId": "exam_final_course_g10_hist",
+    "grade": 10,
+    "stream": "GENERAL",
+    "examType": "FINAL",
+    "chunkIndex": 1,
+    "questions": [
+      {
+        "id": "exam_final_course_g10_hist_q21",
+        "prompt": "21. What historic precedent did the 1945–1946 Nuremberg Trials establish in international law?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Individuals can be criminally prosecuted for genocide and crimes against humanity",
+          "Head of state immunity excuses every atrocity",
+          "War crimes apply solely to defeated foot soldiers",
+          "Only economic fines punish genocide"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Nuremberg reshaped modern human-rights accountability worldwide.",
+        "topicTag": "WWII",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q22",
+        "prompt": "22. How did WWII transform the global power hierarchy after 1945?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Exhausted Western European empires gave way to two superpowers: the US and USSR",
+          "Britain and France expanded empires globally",
+          "Germany annexed Africa",
+          "Latin America dominated world nuclear weapons"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Bipolar US–Soviet rivalry defined the next four decades of global politics.",
+        "topicTag": "WWII",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q23",
+        "prompt": "23. Which African soldiers played significant roles fighting Axis armies during WWII?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Hundreds of thousands of colonial troops across North/East Africa, Burma, and Europe",
+          "Zero Africans participated anywhere",
+          "Only South African pilots flew once",
+          "African troops fought strictly inside Antarctica"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Returning African veterans carried heightened political awareness feeding independence drives.",
+        "topicTag": "WWII",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q24",
+        "prompt": "24. What lesson did the failure of 1930s appeasement teach postwar diplomats?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Unchecked early aggression invites wider, far costlier global conflict",
+          "Ignoring treaties guarantees permanent peace",
+          "Disbanding global organizations stops war",
+          "Dictators stop expanding once rewarded"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Collective deterrence became a guiding rationale for the United Nations.",
+        "topicTag": "Interwar",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q25",
+        "prompt": "25. How does the UN Charter improve structurally upon the failed interwar League of Nations?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Includes all major powers, authorizes binding Security Council enforcement, and runs global peacekeeping",
+          "Eliminated every voting assembly",
+          "Banned membership for African nations",
+          "Outlawed humanitarian relief"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Broader universality and stronger institutions gave the UN greater durability.",
+        "topicTag": "United Nations",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q26",
+        "prompt": "26. Why did the 1948 Berlin Airlift prove a major psychological victory for the Western Allies?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Delivered food and fuel round-the-clock for nearly a year without firing a shot, forcing Stalin to lift the blockade",
+          "Captured Moscow within 48 hours",
+          "Ended NATO immediately",
+          "Shut down commercial aviation"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Peaceful logistics defied Soviet pressure and preserved West Berlin.",
+        "topicTag": "Cold War",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q27",
+        "prompt": "27. What common goal drove Japan's rapid post-1945 transformation into an economic powerhouse?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Democratic constitution, US market access, heavy education/tech investment, and low defense spending",
+          "Rebuilding an imperial army across China",
+          "Closing all export factories",
+          "Banning electronics innovation"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Disciplined industrial policy turned Japan into a top global exporter by the 1970s.",
+        "topicTag": "Asia Cold War",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q28",
+        "prompt": "28. Why did the United States ultimately fail to achieve its political objective in the Vietnam War?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Determined nationalist guerrilla resistance, harsh jungle terrain, and fading domestic US support",
+          "Lack of modern helicopters",
+          "Absence of ocean supply ships",
+          "Vietnam surrendered unconditionally in 1964"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Asymmetric warfare and high casualties eroded American will despite huge firepower.",
+        "topicTag": "Asia Cold War",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q29",
+        "prompt": "29. Why did newly independent African nations widely embrace the Non-Aligned Movement during the 1960s?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "To protect hard-won sovereignty and gain aid/trade from multiple partners without entanglement in bloc wars",
+          "To join the Warsaw Pact immediately",
+          "To become European colonies again",
+          "To dissolve the OAU"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Non-alignment maximized diplomatic autonomy for young states.",
+        "topicTag": "NAM",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q30",
+        "prompt": "30. What economic shock triggered by the 1973 Arab-Israeli War disrupted global industrial economies?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "The OPEC oil embargo quadrupled crude petroleum prices worldwide",
+          "Free oil flooded Western tanks overnight",
+          "Gold vanished from central banks",
+          "Suez closed permanently to windships"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Energy price spikes drove 'stagflation' across oil-importing countries.",
+        "topicTag": "Middle East",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q31",
+        "prompt": "31. How did Gorbachev's Glasnost inadvertently accelerate the dissolution of the Soviet Union?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Free press exposed historical abuses, economic failures, and revived suppressed independence movements",
+          "It doubled Stalinist censorship overnight",
+          "It banned public voting forever",
+          "It silenced Baltic protests completely"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Open truth eroded Communist Party legitimacy faster than reforms could rebuild it.",
+        "topicTag": "USSR Collapse",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q32",
+        "prompt": "32. Why was the peaceful 1989 collapse of communist regimes across Eastern Europe unexpected by many analysts?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "In 1956 (Hungary) and 1968 (Czechoslovakia), Moscow had used tanks to crush reform—yet in 1989 refused force",
+          "Eastern Europe possessed zero cities",
+          "NATO had already annexed Moscow in 1975",
+          "Berlin had no wall after 1960"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Gorbachev's 'Sinatra Doctrine' abandoned armed intervention inside satellite states.",
+        "topicTag": "USSR Collapse",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q33",
+        "prompt": "33. What new global reality replaced the bipolar Cold War order after December 1991?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "A brief unipolar moment led by the US evolving toward a multipolar world",
+          "Return to 1914 European empires",
+          "Instant dissolution of the United Nations",
+          "Global adoption of command economies"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "End of US–Soviet standoff reshaped security, globalization, and regional powers.",
+        "topicTag": "USSR Collapse",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q34",
+        "prompt": "34. Which historic conflict within the UN highlights tension between sovereignty and human rights?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Deciding when international peacekeepers may intervene to stop mass atrocities inside borders",
+          "Picking headquarters cafeteria menus",
+          "Renaming longitude lines",
+          "Counting annual rainfall"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Balancing non-interference with preventing genocide remains a core UN debate.",
+        "topicTag": "United Nations",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q35",
+        "prompt": "35. Why did Mao's Cultural Revolution (1966–1976) severely disrupt China's development?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "It shut schools/universities, purged intellectuals, and caused widespread social turmoil",
+          "It built record numbers of modern tech labs",
+          "It doubled foreign trade instantly",
+          "It established multi-party elections"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Radical ideological mobilization stalled education and productivity for a decade.",
+        "topicTag": "Asia Cold War",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q36",
+        "prompt": "36. Which diplomatic achievement eased US–China Cold War tensions sharply in 1972?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "President Richard Nixon's historic visit to Beijing meeting Mao Zedong",
+          "The Korean War armistice",
+          "The Suez Canal seizure",
+          "The Berlin Wall construction"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Triangular diplomacy leveraged the Sino-Soviet split to reshape global balances.",
+        "topicTag": "Asia Cold War",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q37",
+        "prompt": "37. Why did Haile Selassie deliberately seek strong ties with the United States in 1953?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "To counterbalance lingering British control and modernize Ethiopia's army and economy",
+          "To hand Eritrea over to Italy",
+          "To join the Soviet Warsaw Pact",
+          "To close Ethiopian Airlines"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "US aid helped Ethiopia assert full independence from British postwar supervision.",
+        "topicTag": "External Influences",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q38",
+        "prompt": "38. Which factor made the 1955 Revised Constitution a milestone despite keeping the Emperor supreme?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "It introduced universal-suffrage elections for the lower Chamber of Deputies and formal rights articles",
+          "It abolished the throne immediately",
+          "It created a federal communist republic",
+          "It barred all Amharic court proceedings"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Though real power stayed imperial, representative language shifted political expectations.",
+        "topicTag": "Imperial Rule",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q39",
+        "prompt": "39. What common grievance linked the peasant revolts of Tigray (1943), Bale (1963–70), and Gojjam (1968)?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Heavy taxation, abusive local officials, and land/autonomy grievances",
+          "Opposition to free smartphones",
+          "Demands to join European empires",
+          "Protest against urban subways"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Rural neglect and predatory dues provoked recurring armed resistance.",
+        "topicTag": "Opposition",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q40",
+        "prompt": "40. How did university students inside the ESM escalate resistance beyond isolated peasant revolts?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "They linked rural tenancy, national equality, and urban strikes into a unified ideological challenge",
+          "They fought exclusively for landlord rights",
+          "They banned newspapers completely",
+          "They relocated Ethiopia's capital abroad"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Radical student pamphlets and marches forged broad revolutionary consciousness.",
+        "topicTag": "Opposition",
+        "diagramId": null,
+        "contextPassage": null
+      }
+    ]
+  },
+  {
+    "id": "exam_final_course_g10_hist_chunk_2",
+    "examId": "exam_final_course_g10_hist",
+    "grade": 10,
+    "stream": "GENERAL",
+    "examType": "FINAL",
+    "chunkIndex": 2,
+    "questions": [
+      {
+        "id": "exam_final_course_g10_hist_q41",
+        "prompt": "41. Why was the 1974 Revolution initially called a 'creeping coup'?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Military officers gradually stripped the Emperor's powers over months before deposing him Sept 12",
+          "It lasted only 30 minutes",
+          "It involved zero soldiers",
+          "It was negotiated secretly in Rome"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Incremental arrests and committees dismantled imperial authority step by step.",
+        "topicTag": "1974 Revolution",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q42",
+        "prompt": "42. Which major social downside accompanied the Derg's nationalization of rural land and AMC grain quotas?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Forced low prices and collectivization discouraged peasant production incentives",
+          "Peasants became billionaires overnight",
+          "Drought vanished permanently",
+          "Exports multiplied tenfold immediately"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "State extraction and insecure tenure dampened agricultural output despite ending landlordism.",
+        "topicTag": "Derg Reforms",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q43",
+        "prompt": "43. What role did Cold War geopolitics play in the 1977–1978 Ogaden War?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Superpowers swapped regional clients—USSR armed Ethiopia heavily after Somalia broke with Moscow",
+          "NATO invaded Mogadishu directly",
+          "China sent warships to Lake Tana",
+          "Cold War powers stayed wholly neutral"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Massive Soviet/Cuban airlifts turned the tide of the Horn conflict dramatically.",
+        "topicTag": "Ogaden War",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q44",
+        "prompt": "44. Why did Derg literacy campaigns (Zemecha) earn international praise even while its politics drew condemnation?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Mass mobilization taught millions of rural citizens basic reading and writing in local scripts",
+          "It eliminated war across Eritrea",
+          "It established free multi-party elections",
+          "It ended the 1984 famine"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Literacy drives achieved genuine social gains amid severe repression.",
+        "topicTag": "Derg Reforms",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q45",
+        "prompt": "45. How did the 1988 Battle of Afabet affect the military balance against the Derg?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "EPLF's decisive victory captured vast heavy armor and shattered Derg morale in Eritrea",
+          "It restored Haile Selassie to the throne",
+          "It expanded Derg control into Sudan",
+          "It halted the TPLF permanently"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Losing Afabet marked an irreversible strategic turning point in the north.",
+        "topicTag": "Derg Collapse",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q46",
+        "prompt": "46. Which dual economic shock eroded urban support for Mengistu's government in the late 1980s?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Collapsing Soviet subsidies combined with crushing war spending and shortages",
+          "Rapid tourism surplus in every city",
+          "Zero inflation nationwide",
+          "Abundant gold reserves shared freely"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "End of Cold War aid exposed an overextended war economy.",
+        "topicTag": "Derg Collapse",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q47",
+        "prompt": "47. What lasting diplomatic prestige did Ethiopia establish in 1963 despite growing domestic unrest?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Serving as the founding host and permanent headquarters of the Organization of African Unity (OAU)",
+          "Joining the European Union",
+          "Buying the Suez Canal",
+          "Annexing Kenya peacefully"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Addis Ababa became the enduring seat of Pan-African diplomacy.",
+        "topicTag": "Imperial Rule",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q48",
+        "prompt": "48. Why did decolonization generally proceed more peacefully in British West Africa than in Algeria or Angola?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Minimal European settler landholdings lowered resistance to negotiated exits",
+          "West Africa had zero nationalist leaders",
+          "Portugal loved instant decolonization",
+          "Britain fought Algeria directly"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Large white settler populations entrenched stubborn resistance to majority rule.",
+        "topicTag": "Decolonization",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q49",
+        "prompt": "49. What core disagreement divided the Casablanca and Monrovia groups prior to founding the OAU in 1963?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Immediate 'United States of Africa' union vs. gradual state-sovereignty cooperation",
+          "Supporting Apartheid vs. ending it",
+          "Keeping colonial flags vs. burning them",
+          "Joining NATO vs. ASEAN"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Nkrumah favored rapid federation; most leaders preferred respecting existing borders first.",
+        "topicTag": "Pan-Africanism",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q50",
+        "prompt": "50. Why did the OAU agree in 1964 to respect inherited colonial borders despite their flaws?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "To prevent chaotic continental border wars redrawing maps by force",
+          "Because borders matched ancient kingdoms perfectly",
+          "To return land to Europe",
+          "To ban international trade"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Uti possidetis traded flawed borders for relative inter-state stability.",
+        "topicTag": "OAU",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q51",
+        "prompt": "51. Which combined pressure finally pushed South Africa's government to dismantle Apartheid in 1990–1994?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Mass domestic resistance, economic sanctions/divestment, and end of Cold War anti-communist backing",
+          "Voluntary gift from colonial Britain",
+          "Discovery of Antarctic oil",
+          "NATO military invasion of Pretoria"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Internal ungovernability and international isolation forced negotiation.",
+        "topicTag": "Apartheid",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q52",
+        "prompt": "52. What distinguishes Julius Nyerere's 'Ujamaa' vision from Western laissez-faire capitalism?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "It emphasized communal rural villages, self-reliance, and egalitarian social services",
+          "It privatized every farm to foreign trusts",
+          "It banned primary schools",
+          "It ignored Swahili completely"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Though economically strained, Ujamaa built enduring literacy and social cohesion.",
+        "topicTag": "Post-1960",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q53",
+        "prompt": "53. Why did Structural Adjustment Programs (SAPs) during the 1980s draw sharp criticism across Africa?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Spending cuts hit public health, education, and local jobs hard without guaranteeing industrialization",
+          "They doubled free hospital funding everywhere",
+          "They cancelled all debt instantly",
+          "They banned agricultural exports"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Austerity measures often deepened poverty while leaving raw-export reliance intact.",
+        "topicTag": "Economic Struggle",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q54",
+        "prompt": "54. Which institutional power allows the African Union (AU) to act more decisively than the old OAU?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Authority to sanction unconstitutional coups and intervene against genocide/war crimes",
+          "Eliminating every African national army",
+          "Printing one global currency",
+          "Banning all elections"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "AU's Constitutive Act balances sovereignty with collective peace protection.",
+        "topicTag": "AU",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q55",
+        "prompt": "55. How did Cold War superpowers frequently worsen early African civil wars (e.g., Angola, Congo, Horn)?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Fueling opposing factions with weapons and funding for geopolitical leverage",
+          "Building universal peace schools",
+          "Mediating instant democratic elections",
+          "Withdrawing all arms worldwide"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Proxy patronage prolonged conflicts and devastated civilian populations.",
+        "topicTag": "Post-1960",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q56",
+        "prompt": "56. Why do regional blocs like ECOWAS, EAC, and SADC matter for small landlocked African economies?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Shared markets, unified tariffs, and joint rail/port corridors lower trade barriers",
+          "They isolate nations behind closed walls",
+          "They abolish neighboring roads",
+          "They ban export diversity"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Regional scale helps overcome fragmented colonial market sizes.",
+        "topicTag": "Economic Struggle",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q57",
+        "prompt": "57. What lesson did the tragic 1994 Rwandan Genocide reinforce globally?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Hate propaganda and stalled international intervention permit catastrophic mass violence",
+          "Global peacekeeping works instantaneously without mandate",
+          "Ethnicity plays zero role in politics",
+          "Radio broadcasts never affect behavior"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "It underscored the urgency of early warning and decisive prevention.",
+        "topicTag": "Contemporary Africa",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q58",
+        "prompt": "58. Which cultural force powerfully reinforced Pan-African pride alongside political summits?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Literature, music, Négritude, and anti-apartheid arts (e.g., Chinua Achebe, Miriam Makeba)",
+          "Censoring all African authors",
+          "Erasing indigenous languages",
+          "Banning film production"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Creative movements challenged colonial stereotypes and inspired global solidarity.",
+        "topicTag": "Pan-Africanism",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q59",
+        "prompt": "59. What structural difference separates the 1995 FDRE Constitution from Ethiopia's 1931, 1955, and 1987 constitutions?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "It introduced federalism sharing constitutional sovereignty among regional states rather than unitary centralism",
+          "It restored absolute monarchy",
+          "It outlawed parliaments completely",
+          "It ceded Addis Ababa to Britain"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Decentralized federal design marked a fundamental departure from prior unitary charters.",
+        "topicTag": "1995 Constitution",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q60",
+        "prompt": "60. Why is Ethiopia NOT legally bound by the 1929 and 1959 Nile Waters Agreements?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Under international treaty law, sovereign states cannot be bound by pacts they never signed",
+          "Ethiopia does not border Africa",
+          "The Blue Nile flows south to South Africa",
+          "Treaties expire after 10 days"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "The doctrine pacta tertiis excludes non-signatories from unilateral obligations.",
+        "topicTag": "Nile Hydro-Politics",
+        "diagramId": null,
+        "contextPassage": null
+      }
+    ]
+  },
+  {
+    "id": "exam_final_course_g10_hist_chunk_3",
+    "examId": "exam_final_course_g10_hist",
+    "grade": 10,
+    "stream": "GENERAL",
+    "examType": "FINAL",
+    "chunkIndex": 3,
+    "questions": [
+      {
+        "id": "exam_final_course_g10_hist_q61",
+        "prompt": "61. Which downstream benefit can Sudan actually gain from properly coordinated GERD reservoir operation?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Reduced destructive seasonal flooding, less dam siltation, and steadier dry-season flow",
+          "Instant loss of all farmland",
+          "Saline ocean tides reaching Khartoum",
+          "End of sunlight over cotton fields"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Regulated release cushions floods and traps heavy highland sediment.",
+        "topicTag": "Nile Hydro-Politics",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q62",
+        "prompt": "62. How did Ethiopia finance GERD despite limited international multilateral lending?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Through domestic bonds, worker contributions, and national budgetary mobilization",
+          "Through colonial reparations from Germany",
+          "Through NATO oil grants",
+          "Through selling Lake Tana"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Broad citizen mobilization turned GERD into a shared national flagship project.",
+        "topicTag": "Nile Hydro-Politics",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q63",
+        "prompt": "63. Which challenge most directly tests the balance between ethnic self-rule and shared Ethiopian citizenship?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Ensuring minority rights inside regions and preventing exclusionary local politics",
+          "Choosing a new calendar alphabet",
+          "Replacing coffee with wheat",
+          "Banning interstate highways"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Protecting every citizen equally anywhere in the country strengthens federal unity.",
+        "topicTag": "1995 Constitution",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q64",
+        "prompt": "64. What was the central premise of the Agricultural Development-Led Industrialization (ADLI) strategy?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Boosting smallholder farm productivity first to feed raw materials and demand into domestic factories",
+          "Closing all farms immediately to import rice",
+          "Focusing solely on diamond mines",
+          "Ending rural schools"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "ADLI prioritized rural livelihoods as the launchpad for industrial transformation.",
+        "topicTag": "Development",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q65",
+        "prompt": "65. Why did the 1998–2000 Ethio-Eritrean border war impose heavy long-term economic costs on Ethiopia?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "It diverted massive budgets to defense and abruptly halted Ethiopia's use of Assab and Massawa ports",
+          "It opened ten free Mediterranean ports",
+          "It ended global coffee exports forever",
+          "It dissolved the African Union"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Shifting nearly all maritime freight through Djibouti raised logistics costs sharply.",
+        "topicTag": "Post-1991",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q66",
+        "prompt": "66. Why is the 2015 Khartoum Declaration of Principles significant for Nile diplomacy?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Egypt, Sudan, and Ethiopia formally acknowledged GERD's purpose alongside equitable sharing and no significant harm",
+          "It cancelled GERD permanently",
+          "It placed the Nile under UN trusteeship",
+          "It divided Lake Victoria into three"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "It created an agreed cooperative baseline for technical filling and operation talks.",
+        "topicTag": "Nile Hydro-Politics",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q67",
+        "prompt": "67. Which institution protects democratic integrity by conducting fair, credible multiparty elections?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "An independent National Election Board backed by free media and civic space",
+          "A single-party military committee",
+          "Foreign colonial governors",
+          "Unregulated street militias"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Impartial electoral oversight fosters peaceful power transitions and citizen trust.",
+        "topicTag": "Democratization",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q68",
+        "prompt": "68. Why did heavy youth migration and unemployment push post-2015 Ethiopia to expand industrial parks and digital jobs?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Fast demographic growth requires hundreds of thousands of non-farm jobs yearly",
+          "All farms vanished overnight",
+          "Rural areas ran out of rainfall completely",
+          "Universities stopped graduating students"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Urban manufacturing and tech absorb youthful cohorts leaving crowded plots.",
+        "topicTag": "Development",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q69",
+        "prompt": "69. What strategic opportunity does regional power interconnection create between Ethiopia, Kenya, Djibouti, and Sudan?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Exporting clean surplus hydropower earns foreign exchange while powering neighbors",
+          "Increasing coal pollution across the Horn",
+          "Shutting down Nairobi's electrical grid",
+          "Isolating Ethiopia economically"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Cross-border transmission converts hydro wealth into shared East African growth.",
+        "topicTag": "Nile Hydro-Politics",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q70",
+        "prompt": "70. Why can the Oromo Gada system be described as a model of term-limited participatory governance?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Leadership transfers peacefully every eight years with checks from public assemblies and law",
+          "One monarch rules unconditionally forever",
+          "Foreign armies appoint rulers",
+          "Elections occur secretly without community knowledge"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Fixed luba grades prevent indefinite concentration of personal power.",
+        "topicTag": "Indigenous Systems",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q71",
+        "prompt": "71. What distinguishes Equb from commercial banking for small traders lacking formal collateral?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Rotating group trust delivers lump-sum startup funds interest-free without strict bank deeds",
+          "It requires international gold reserves",
+          "Only millionaires may join",
+          "Members never recover their deposits"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Social trust lowers entry barriers to capital accumulation nationwide.",
+        "topicTag": "Indigenous Systems",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q72",
+        "prompt": "72. Why do traditional mediation systems (e.g., Shimiglina, Xeer, Mada'a) often achieve quicker local peace than formal courts alone?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Shared moral authority resolves root grievances restoratively rather than merely punishing one side",
+          "They ignore all facts permanently",
+          "They levy triple foreign taxes",
+          "They take fifty years to open"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Repairing social relationships restores neighborhood stability durably.",
+        "topicTag": "Indigenous Systems",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q73",
+        "prompt": "73. Which heritage category accurately classifies both Meskel (Demera) and Fichee-Chambalaalla?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Intangible cultural heritage",
+          "Tangible movable heritage",
+          "Natural geological heritage",
+          "Industrial patent heritage"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Living festive rituals transmitted across generations exemplify intangible heritage.",
+        "topicTag": "Heritage Types",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q74",
+        "prompt": "74. Why did UNESCO designate the Lower Valley of the Awash as a site of universal global importance?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Fossil discoveries like Dinkinesh ('Lucy') illuminate key stages of human evolution",
+          "It hosts Africa's deepest submarine base",
+          "It preserves 17th-century European castles",
+          "It sits atop polar glaciers"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Paleoanthropological strata record millions of years of hominin history.",
+        "topicTag": "Natural Heritage",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q75",
+        "prompt": "75. What is the practical meaning of 'repatriation' in modern Ethiopian heritage diplomacy?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Returning looted historical crowns, manuscripts, and artifacts (e.g., from Maqdala) back to Ethiopia",
+          "Selling more ancient manuscripts overseas",
+          "Building concrete walls over archaeological digs",
+          "Burning old parchment scrolls"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Campaigns seek ethical return of priceless treasures removed during past conflicts.",
+        "topicTag": "Heritage Protection",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q76",
+        "prompt": "76. Which tourism approach harms fragile sites like Lalibela or Simien Mountains over time?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Unregulated mass crowding causing physical wear, litter, and wildlife disturbance",
+          "Trained local guides and capped visitor paths",
+          "Community revenue sharing for repairs",
+          "Clear conservation signage"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Carrying-capacity management protects sites while sustaining local income.",
+        "topicTag": "Heritage Protection",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q77",
+        "prompt": "77. Why are sacred Ethiopian church forests doubly valuable as both cultural and natural heritage?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Spiritual protection preserves centuries-old native flora alongside living religious traditions",
+          "They replace all wildlife with asphalt",
+          "They operate strictly as timber factories",
+          "They erase indigenous tree species"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Cultural reverence directly safeguards endangered ecological islands.",
+        "topicTag": "Natural Heritage",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q78",
+        "prompt": "78. How does combining indigenous astronomical calendars with modern meteorology help pastoralists?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Merges familiar generational seasonal cues with real-time satellite rainfall forecasts",
+          "Eliminates rain permanently",
+          "Bans tracking seasons",
+          "Ignores drought warning signs"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Dual knowledge raises community trust and accuracy in planning.",
+        "topicTag": "Indigenous Systems",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q79",
+        "prompt": "79. Which architectural marvel in Gondar reflects an enduring blend of Ethiopian, Portuguese, and Indian influences?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Fasil Ghebbi (Royal Enclosure)",
+          "Tiya Megaliths",
+          "Konso Walls",
+          "Bale Caves"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "17th-century stone castles showcase cosmopolitan Ethiopian craftsmanship.",
+        "topicTag": "Cultural Heritage",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_hist_q80",
+        "prompt": "80. Why is formal legal protection insufficient by itself to preserve endangered languages and oral traditions?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Living heritage endures only when families, schools, and youth actively speak, sing, and transmit it",
+          "Laws instantly teach every grammar rule overnight",
+          "Museums freeze spoken languages alive without speakers",
+          "Books replace human communities totally"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Active everyday transmission sustains intangible cultural vitality.",
+        "topicTag": "Heritage Protection",
+        "diagramId": null,
+        "contextPassage": null
+      }
+    ]
+  }
+]

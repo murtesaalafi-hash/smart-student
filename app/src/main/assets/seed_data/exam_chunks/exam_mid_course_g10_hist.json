@@ -1,0 +1,872 @@
+[
+  {
+    "id": "exam_mid_course_g10_hist_chunk_0",
+    "examId": "exam_mid_course_g10_hist",
+    "grade": 10,
+    "stream": "GENERAL",
+    "examType": "MID",
+    "chunkIndex": 0,
+    "questions": [
+      {
+        "id": "exam_mid_course_g10_hist_q1",
+        "prompt": "1. Which invention by James Watt drastically accelerated factory production away from riverside waterwheels?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "The improved rotary steam engine",
+          "The magnetic compass",
+          "The wooden printing block",
+          "The solar cell"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Coal-fired steam power freed factories to cluster near cities, mines, and railways.",
+        "topicTag": "Capitalism",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q2",
+        "prompt": "2. What does 'capital accumulation' mean in an industrial capitalist economy?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Reinvesting profits into new machinery, factories, and productive expansion",
+          "Burying silver coins permanently underground",
+          "Banning all commercial lending",
+          "Distributing land solely by feudal title"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Reinvested surplus drives technological upgrades and expanding industrial output.",
+        "topicTag": "Capitalism",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q3",
+        "prompt": "3. Why did European governments pass early factory acts during the mid-19th century?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Public outrage over extreme child labor, long shifts, and deadly factory conditions",
+          "Factories refused to hire adult males",
+          "To shut down steam trains permanently",
+          "To reintroduce medieval serfdom"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Reformers and unions pressured parliaments to cap child hours and improve safety.",
+        "topicTag": "Capitalism",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q4",
+        "prompt": "4. Which feature best distinguished the Second Industrial Revolution (after 1870) from the First?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Widespread use of steel, electricity, organic chemistry, and petroleum engines",
+          "Exclusive reliance on handloom weaving",
+          "Abandonment of global shipping",
+          "Disappearance of banking corporations"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Bessemer steel, electrical grids, and chemicals propelled mass modern industry.",
+        "topicTag": "Capitalism",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q5",
+        "prompt": "5. What role did France's Emperor Napoleon III play in early Italian unification (1859)?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Allied briefly with Piedmont against Austria to gain Savoy and Nice",
+          "Installed an Austrian prince in Rome",
+          "Led Garibaldi's Red Shirts into Sicily",
+          "Fought alongside Britain against Piedmont"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Cavour secured French military aid to push Austria out of Lombardy.",
+        "topicTag": "Italian Unification",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q6",
+        "prompt": "6. Why did Garibaldi surrender conquered Sicily and Naples to King Victor Emmanuel II rather than declaring a republic?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "To preserve national unity and avoid civil war among Italians",
+          "Because the French arrested him inside Sicily",
+          "He strongly favored Austrian imperial rule",
+          "He opposed unification completely"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Garibaldi subordinated republican ideals to achieving a unified Italian kingdom.",
+        "topicTag": "Italian Unification",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q7",
+        "prompt": "7. Which obstacle long delayed the unification of Italy before 1860?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Austrian control in the north, the Pope's Papal States, and rival local dynasties",
+          "Lack of any common language or history",
+          "Complete absence of ports or trade",
+          "British annexation of Rome"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Foreign dominance and regional fragmentation slowed Risorgimento efforts.",
+        "topicTag": "Italian Unification",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q8",
+        "prompt": "8. What made the 1866 Austro-Prussian War decisive for German unity?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "It ended Austrian dominance over German affairs, forming the North German Confederation",
+          "It dissolved Prussia into small duchies",
+          "It gave France control of Berlin",
+          "It restored the medieval Holy Roman Empire"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Defeating Austria cleared the path for Prussian-led consolidation.",
+        "topicTag": "German Unification",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q9",
+        "prompt": "9. How did Bismarck manipulate the Ems Dispatch in 1870?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Edited a telegram to provoke France into declaring war, rallying southern German states",
+          "Signed a permanent pacifist treaty with Napoleon III",
+          "Sold Alsace-Lorraine to Spain",
+          "Invited Russia to annex Berlin"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Selective editing stung French honor, causing France to appear the aggressor.",
+        "topicTag": "German Unification",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q10",
+        "prompt": "10. What major geopolitical consequence followed the birth of a unified German Empire in 1871?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "It shattered Europe's balance of power and sparked rival alliance systems",
+          "It brought permanent disarmament across Europe",
+          "It ended colonial competition instantly",
+          "It merged France and Germany peacefully"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "An industrialized powerhouse at Europe's center alarmed France, Russia, and Britain.",
+        "topicTag": "German Unification",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q11",
+        "prompt": "11. Which economic contrast shaped the opposing war capacities of Union and Confederacy in 1861?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "The Union held far more factories, railroads, ships, and free population",
+          "The South dominated heavy steel manufacturing",
+          "Both economies were purely nomadic",
+          "The North possessed zero railway lines"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Industrial output and logistics gave the Union decisive long-term staying power.",
+        "topicTag": "US Civil War",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q12",
+        "prompt": "12. Why was the Battle of Gettysburg (July 1863) a major turning point in the American Civil War?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "It halted General Lee's northern invasion permanently and weakened Confederate hopes of foreign recognition",
+          "It forced Lincoln to surrender Washington",
+          "It opened the Suez Canal",
+          "It ended the Franco-Prussian War"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Union victory at Gettysburg paired with Vicksburg shifted momentum irreversibly.",
+        "topicTag": "US Civil War",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q13",
+        "prompt": "13. What did the 14th and 15th Amendments seek to guarantee after the American Civil War?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Citizenship/equal protection and voting rights for formerly enslaved men",
+          "Legal reinstatement of plantation slavery",
+          "Annexation of Canada into the Union",
+          "Abolition of federal elections"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Together with the 13th Amendment, these Reconstruction amendments expanded legal rights.",
+        "topicTag": "US Civil War",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q14",
+        "prompt": "14. How did Union victory transform the American economy during the late 19th century?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Accelerated rapid transcontinental rail growth, manufacturing, and corporate capitalism",
+          "Collapsed US industry back into barter trade",
+          "Ended European immigration immediately",
+          "Closed all Atlantic ports"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Unified national markets and free labor propelled the US to top industrial power.",
+        "topicTag": "US Civil War",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q15",
+        "prompt": "15. Which strategic waterway made Britain fiercely protective of Ottoman territorial integrity in the 19th century?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "The Dardanelles/Bosporus straits and the route toward India via the Suez Canal",
+          "The Panama Canal",
+          "The Bering Strait",
+          "The Rhine River"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Britain feared Russian warships exiting the Black Sea to threaten Mediterranean lifelines.",
+        "topicTag": "Eastern Question",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q16",
+        "prompt": "16. Why did Austria-Hungary strongly oppose Serbian expansion in the Balkans prior to 1914?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "It feared Slavic nationalism would ignite breakaway revolts inside its own multi-ethnic empire",
+          "Serbia bordered Portugal directly",
+          "Austria wished to join the Ottoman Empire",
+          "Serbia possessed massive aircraft carriers"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Uniting South Slavs threatened to shatter Austria-Hungary's fragile patchwork of peoples.",
+        "topicTag": "Eastern Question",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q17",
+        "prompt": "17. Which nationalist leader unified Romania's Danubian principalities of Moldavia and Wallachia in 1859?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Alexandru Ioan Cuza",
+          "Giuseppe Garibaldi",
+          "Otto von Bismarck",
+          "Alexander II"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Electing Cuza as prince in both territories created the core of modern Romania.",
+        "topicTag": "Eastern Question",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q18",
+        "prompt": "18. Why were the years 1870–1914 often called an era of 'armed peace' among European empires?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Industrialized powers expanded armies, navies, and rival alliances without fighting a direct continental war",
+          "All military forces were abolished globally",
+          "No weapons factories operated in Europe",
+          "The UN prevented every colonial war"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Massive arms races and entangled treaties raised catastrophic stakes before 1914.",
+        "topicTag": "Nationalism",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q19",
+        "prompt": "19. Which ideological current argued against rapid revolutionary change and defended monarchy and church?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Conservatism",
+          "Marxism",
+          "Anarchism",
+          "Radical Republicanism"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Conservatives led by Metternich sought to preserve traditional hierarchical stability after 1815.",
+        "topicTag": "Capitalism",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q20",
+        "prompt": "20. Which political idea championed constitutional limits, representative parliaments, and civil liberties?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Liberalism",
+          "Feudal absolutism",
+          "Mercantilist monopoly",
+          "Colonial apartheid"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Middle-class liberals pushed constitutions, rule of law, free press, and voting reforms.",
+        "topicTag": "Capitalism",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q21",
+        "prompt": "21. What common motive drove both Russia and Austria to seek influence over crumbling Ottoman provinces?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Competing strategic access to warm-water ports and Balkan territory",
+          "Mutual desire to restore Roman emperors",
+          "Interest in Arctic whale hunting",
+          "Shared isolationist withdrawal"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Each rival feared the other filling the vacuum left by Ottoman retreat.",
+        "topicTag": "Eastern Question",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q22",
+        "prompt": "22. Which labor action did industrial workers use to press owners for safer mines and higher wages?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Organized strikes",
+          "Feudal oaths of fealty",
+          "Naval blockades of colonies",
+          "Monarchic coronations"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Collective work stoppages gave workers leverage against powerful factory owners.",
+        "topicTag": "Capitalism",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q23",
+        "prompt": "23. Why did conservative leaders at the 1815 Congress of Vienna redraw borders ignoring ethnic identity?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "To build a stable balance of power containing France and protecting empires",
+          "To grant immediate independence to every nationality",
+          "To unify Germany and Italy instantly",
+          "To abolish European monarchies"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Dynastic legitimacy and anti-French balance outweighed nationalist aspirations in 1815.",
+        "topicTag": "Nationalism",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q24",
+        "prompt": "24. How did the growth of joint-stock corporations and banks support late-19th-century capitalism?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Pooled vast public savings to finance costly railways, steel mills, and global trade",
+          "Eliminated all paper currency",
+          "Outlawed industrial investment",
+          "Confined businesses strictly to family farms"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Limited-liability corporations mobilized unprecedented capital for large infrastructure.",
+        "topicTag": "Capitalism",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q25",
+        "prompt": "25. Which major historical lesson emerges from comparing Italian and German unification with Balkan nationalism?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Nationalism can either consolidate cohesive nation-states or fracture multi-ethnic empires",
+          "Nationalism solely operates in island nations",
+          "Nationalism always guarantees permanent peace",
+          "Nationalism played zero role after 1815"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "The same identity force united fragmented states in Central Europe while breaking apart Ottoman and Habsburg realms.",
+        "topicTag": "Nationalism",
+        "diagramId": null,
+        "contextPassage": null
+      }
+    ]
+  },
+  {
+    "id": "exam_mid_course_g10_hist_chunk_1",
+    "examId": "exam_mid_course_g10_hist",
+    "grade": 10,
+    "stream": "GENERAL",
+    "examType": "MID",
+    "chunkIndex": 1,
+    "questions": [
+      {
+        "id": "exam_mid_course_g10_hist_q26",
+        "prompt": "26. Why did European colonial expansion shift sharply from coastal forts to total inland conquest after 1880?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Industrial rivalries, Berlin's 'effective occupation' rule, quinine, and repeating weapons",
+          "Loss of interest in global trade",
+          "African armies requested permanent European taxation",
+          "Europe ran out of ships"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Economic competition plus technological/medical edges triggered swift territorial seizure.",
+        "topicTag": "Scramble",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q27",
+        "prompt": "27. Which pair of rival European nations nearly went to war at Fashoda (Sudan) in 1898 over intersecting colonial axes?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Britain and France",
+          "Italy and Spain",
+          "Portugal and Denmark",
+          "Sweden and Austria"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Britain's north–south axis crossed France's west–east axis at Fashoda.",
+        "topicTag": "Scramble",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q28",
+        "prompt": "28. What crucial weakness undercut French 'Assimilation' policy in practice across West Africa?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "France never granted equal rights or funding to assimilate the vast majority of Africans",
+          "Every African immediately became president in Paris",
+          "France banned French language teaching completely",
+          "It gave total independence by 1890"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Only a tiny elite (like Senegal's Four Communes) gained citizenship rights.",
+        "topicTag": "Colonial Rule",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q29",
+        "prompt": "29. Why did British Indirect Rule rely heavily on 'warrant chiefs' in stateless societies like the Igbo?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "No single paramount kings existed, so Britain appointed artificial chiefs—sparking backlash",
+          "Britain lacked paper to write treaties",
+          "Igbo elders unanimously ran Parliament in London",
+          "Indirect Rule applied solely to deserts"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Imposing artificial chiefs clashed with decentralized democratic traditions.",
+        "topicTag": "Colonial Rule",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q30",
+        "prompt": "30. Which forced-labor resource triggered horrific global scandal inside King Leopold II's Congo Free State?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Wild rubber",
+          "High-speed computer chips",
+          "Arctic whale oil",
+          "Synthetic nylon"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Quotas for wild rubber drove mass killings, mutilations, and demographic collapse.",
+        "topicTag": "Colonial Rule",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q31",
+        "prompt": "31. How did colonial 'land alienation' affect African peasants in settler colonies like Kenya and Southern Rhodesia?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Displaced communities onto crowded infertile 'native reserves', forcing cheap farm labor",
+          "Doubled peasant landholdings equitably",
+          "Eliminated European plantations entirely",
+          "Guaranteed equal voting rights"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Prime highland soils were reserved exclusively for European commercial farms.",
+        "topicTag": "Colonial Rule",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q32",
+        "prompt": "32. Why did colonial tax systems indirectly weaken indigenous food self-sufficiency?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Peasants had to shift land/labor from staple food crops to export cash crops",
+          "Cash crops required zero sunlight",
+          "Taxes were paid only with wild berries",
+          "Exports eliminated local famine permanently"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Focusing land on cocoa, cotton, or groundnuts left households vulnerable to hunger.",
+        "topicTag": "Colonial Rule",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q33",
+        "prompt": "33. Which strategy helped Samori Touré slow down better-armed French columns for nearly two decades?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Mobile guerrilla tactics, diplomatic shifts, and arming troops with locally repaired rifles",
+          "Fighting strictly fixed trench battles along beaches",
+          "Refusing all firearms on principle",
+          "Allied invasion of Paris"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Samori's flexible logistics and gunsmith workshops sustained remarkable resistance.",
+        "topicTag": "Resistance",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q34",
+        "prompt": "34. Why was the Maji Maji Rebellion (1905–1907) historically significant despite its military defeat?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "It united over 20 distinct ethnic groups in collective anti-colonial solidarity",
+          "It expelled Germany from Europe permanently",
+          "It took place inside Algeria",
+          "It ended WWI immediately"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Trans-ethnic cooperation inspired later Tanzanian nationalism under Julius Nyerere.",
+        "topicTag": "Resistance",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q35",
+        "prompt": "35. What harsh counterinsurgency tactic crushed the Maji Maji uprising in German East Africa?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Scorched-earth destruction of crops and villages causing devastating famine",
+          "Offering immediate independence",
+          "Doubling peasant cotton prices",
+          "Building public hospitals in every village"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Starving rebellious regions inflicted catastrophic civilian casualties.",
+        "topicTag": "Resistance",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q36",
+        "prompt": "36. Which Southern African people suffered near-extermination orders under German General von Trotha (1904–1908)?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "The Herero and Nama",
+          "The Maasai and Kikuyu",
+          "The Wolof and Hausa",
+          "The Berber and Tuareg"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "German campaigns in South-West Africa (Namibia) committed the 20th century's first genocide.",
+        "topicTag": "Resistance",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q37",
+        "prompt": "37. What sacred symbol ignited the 1900 Asante war led by Yaa Asantewaa?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "The Golden Stool (symbol of the Asante nation's soul)",
+          "A Portuguese silver anchor",
+          "A French silk banner",
+          "A Roman marble bust"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "British demands to sit on the sacred Golden Stool provoked fierce unified defiance.",
+        "topicTag": "Resistance",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q38",
+        "prompt": "38. Which Egyptian colonel led a nationalist movement opposing Anglo-French debt control before Britain occupied Egypt in 1882?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Ahmed Urabi (Urabi Pasha)",
+          "Kwame Nkrumah",
+          "Nelson Mandela",
+          "Patrice Lumumba"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Britain bombarded Alexandria and crushed Urabi's forces to secure the Suez Canal.",
+        "topicTag": "Resistance",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q39",
+        "prompt": "39. What common illusion undermined African hopes when signing early 'protection treaties' with European explorers?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "European and African texts often carried wildly different meanings about sovereignty",
+          "Africans wanted instant abolition of trade",
+          "Treaties never mentioned land",
+          "Explorers lacked translators completely"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Fraudulent phrasing (as in the Wuchale Treaty's Article 17) masked loss of sovereignty.",
+        "topicTag": "Scramble",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q40",
+        "prompt": "40. Why did European powers carve Africa into small export-dependent enclaves rather than integrated regions?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Competing empires aimed to monopolize raw materials and block rival access",
+          "Africa lacked rivers or valleys",
+          "Europe lacked shipping fuel",
+          "Africans banned roads between towns"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Rival colonial tariffs and rail gauges fragmented natural African trade zones.",
+        "topicTag": "Colonial Rule",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q41",
+        "prompt": "41. Which economic concept describes extracting wealth from colonies to enrich the European 'mother country'?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Metropolitan exploitation / unequal exchange",
+          "Inclusive industrial parity",
+          "Regional cooperative federalism",
+          "Universal welfare sharing"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Cheap raw exports returned home as pricey European manufactured imports.",
+        "topicTag": "Colonial Rule",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q42",
+        "prompt": "42. Which unintended outcome of missionary and colonial schools helped fuel 20th-century liberation?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Educated Africans read Western concepts of liberty and organized nationalist parties",
+          "Schools banned literacy permanently",
+          "Missionaries abolished colonial borders",
+          "Every graduate moved forever to London"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "New elites used literacy, newspapers, and legal arguments to challenge foreign rule.",
+        "topicTag": "Colonial Legacy",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q43",
+        "prompt": "43. Which East African king of Buganda initially leveraged diplomacy and rivalries before British Protectorate rule consolidated?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Kabaka Mwanga II (and earlier Mutesa I)",
+          "Emperor Wilhelm II",
+          "King Leopold II",
+          "Tsar Nicholas II"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Internal religious factions enabled Britain to extend protectorate authority over Uganda.",
+        "topicTag": "Resistance",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q44",
+        "prompt": "44. What did Britain gain from Germany in the 1890 Heligoland–Zanzibar Treaty?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Recognition of British claims over Zanzibar and East Africa in exchange for Heligoland island",
+          "Control of Berlin",
+          "Annexation of Namibia",
+          "Ownership of Madagascar"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "European powers routinely traded African lands among themselves like diplomatic chips.",
+        "topicTag": "Scramble",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q45",
+        "prompt": "45. Which statement summarizes the social impact of European colonial racism?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Enforced racial hierarchies, segregated neighborhoods, and denigrated African cultures",
+          "Treated all subjects as full legal equals",
+          "Preserved every indigenous court unchanged",
+          "Abolished labor discrimination immediately"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Racial segregation underpinned unequal wages, schooling, and justice across colonies.",
+        "topicTag": "Colonial Legacy",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q46",
+        "prompt": "46. Why did Portugal hold onto colonies like Angola and Mozambique longer than Britain or France?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Portugal's dictatorship depended economically on colonies and fought bitter colonial wars until 1974",
+          "Angola contained zero natural resources",
+          "Britain forced Portugal to stay forever",
+          "No African liberation movements formed there"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Only Portugal's 1974 Carnation Revolution ended brutal wars in Lusophone Africa.",
+        "topicTag": "Colonial Legacy",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q47",
+        "prompt": "47. Which African colony was uniquely handed to Britain and France as League of Nations mandates after Germany lost WWI?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Tanganyika, Togo, Cameroon, and South-West Africa (to SA)",
+          "Nigeria and Gold Coast",
+          "Algeria and Tunisia",
+          "Egypt and Sudan"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Versailles redistributed defeated Germany's African holdings as mandates.",
+        "topicTag": "Scramble",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q48",
+        "prompt": "48. What form of non-violent economic resistance did African cash-crop farmers sometimes deploy against colonial monopolies?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Cocoa hold-ups / trade boycotts (e.g., Gold Coast farmers)",
+          "Buying extra Maxim guns",
+          "Raising colonial hut taxes voluntarily",
+          "Closing village wells"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Withholding export harvests disrupted colonial trading firms' profits.",
+        "topicTag": "Resistance",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q49",
+        "prompt": "49. Why does the historian's distinction between 'primary' and 'secondary' resistance matter?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Primary fought initial conquest; secondary organized later anti-colonial rebellions and nationalism",
+          "Primary used ships; secondary used planes only",
+          "Primary occurred in Europe; secondary in Asia",
+          "They refer to identical 1990s elections"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Resistance evolved continuously from early kingdoms' defense into modern mass nationalism.",
+        "topicTag": "Resistance",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_hist_q50",
+        "prompt": "50. How did Ethiopia's sovereignty after 1896 reshape colonial strategy across the Horn?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "European powers signed treaties recognizing Ethiopian borders while surrounding it with their colonies",
+          "Italy immediately conquered Addis Ababa in 1897",
+          "Britain surrendered Kenya to Ethiopia",
+          "All European diplomats abandoned Africa"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Victory at Adwa forced Britain, France, and Italy to negotiate diplomatically with Emperor Menelik II.",
+        "topicTag": "Resistance",
+        "diagramId": null,
+        "contextPassage": null
+      }
+    ]
+  }
+]

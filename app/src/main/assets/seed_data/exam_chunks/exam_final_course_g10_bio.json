@@ -1,0 +1,1402 @@
+[
+  {
+    "id": "exam_final_course_g10_bio_chunk_0",
+    "examId": "exam_final_course_g10_bio",
+    "grade": 10,
+    "stream": "GENERAL",
+    "examType": "FINAL",
+    "chunkIndex": 0,
+    "questions": [
+      {
+        "id": "exam_final_course_g10_bio_q1",
+        "prompt": "1. Why is water's role as a polar solvent critical to vertebrate blood circulation?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Dissolved ions, glucose, amino acids, and urea ride smoothly in aqueous plasma between organs",
+          "Water melts red blood cells completely",
+          "Nonpolar triglycerides dissolve instantaneously without carriers",
+          "Plasma stops oxygen binding completely"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Polar/charged biomolecules dissolve in water for systemic delivery.",
+        "topicTag": "Unit 3: Biochemical Molecules",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q2",
+        "prompt": "2. Which combination of deficiency symptom and missing inorganic ion is medically accurate?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Goiter → Iodine (I⁻); Anemia → Iron (Fe²⁺); Rickets → Calcium (Ca²⁺)",
+          "Anemia → Magnesium; Goiter → Calcium; Rickets → Nitrate",
+          "Chlorosis → Sodium; Anemia → Phosphorus; Goiter → Oxygen",
+          "Scurvy → Iron; Rickets → Glucose; Anemia → Potassium"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Essential trace minerals regulate thyroid hormone, hemoglobin, and bone mineralization.",
+        "topicTag": "Unit 3: Inorganic Ions",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q3",
+        "prompt": "3. How many water molecules are released when joining 10 glucose monomers into one linear malto-decasaccharide by condensation?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "9 water molecules",
+          "10 water molecules",
+          "20 water molecules",
+          "1 water molecule"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Linking n monomers forms (n − 1) covalent glycosidic bonds, releasing (n − 1) H₂O molecules.",
+        "topicTag": "Unit 3: Carbohydrates",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q4",
+        "prompt": "4. Why do hibernating bears and migrating birds store energy predominantly as fat rather than glycogen?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Lipids provide roughly double the energy per gram without attracting heavy bound hydration water",
+          "Glycogen is toxic to liver cells",
+          "Fats perform photosynthesis during sleep",
+          "Carbohydrates cannot be oxidized inside mitochondria"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "High energy density (~38 kJ/g) and anhydrous storage make lipids ideal for long-term reserves.",
+        "topicTag": "Unit 3: Lipids",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q5",
+        "prompt": "5. Why does heating an unknown solution with dilute HCl and neutralizing with NaHCO₃ turn a negative Benedict's result for sucrose positive?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Acid hydrolysis breaks sucrose's glycosidic bond into reducing monomers glucose and fructose",
+          "Acid converts salt into copper powder",
+          "Bicarbonate synthesizes fresh starch",
+          "Heating turns lipids into proteins"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Only reducing sugars bearing free reactive groups reduce Benedict's Cu²⁺ ions.",
+        "topicTag": "Unit 3: Food Tests",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q6",
+        "prompt": "6. Which bond type stabilizes the α-helix and β-pleated sheet folds of a protein's secondary structure?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Hydrogen bonds between backbone C=O and N–H groups",
+          "Disulfide covalent bridges between sugars",
+          "Ester bonds linking glycerol chains",
+          "Metallic bonds between calcium atoms"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Regularly spaced backbone H-bonds create durable coiled helices and pleated sheets.",
+        "topicTag": "Unit 3: Proteins",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q7",
+        "prompt": "7. Why does sickle-cell hemoglobin distort red blood cell shape even though only ONE amino acid out of 146 changes?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Substituting nonpolar valine for polar glutamic acid creates a hydrophobic patch causing abnormal polymerization",
+          "It deletes all iron atoms from the body",
+          "It converts hemoglobin into liquid cellulose",
+          "It multiplies chromosome count by four"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Primary sequence precision governs tertiary/quaternary structure and solubility.",
+        "topicTag": "Unit 3: Proteins",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q8",
+        "prompt": "8. Why does the Biuret test detect proteins accurately even after gentle denaturation?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Denaturation unfolds 3D shape but leaves primary covalent peptide bonds intact for Biuret Cu²⁺ binding",
+          "Biuret reacts exclusively with glucose rings",
+          "Boiling creates new amino acids from water",
+          "Biuret measures only DNA base pairs"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Any chain containing two or more peptide bonds produces a violet Biuret complex.",
+        "topicTag": "Unit 3: Food Tests",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q9",
+        "prompt": "9. Which structural difference separates RNA nucleotides from DNA nucleotides?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "RNA contains ribose sugar and uracil; DNA contains deoxyribose sugar and thymine",
+          "RNA contains glycerol and lipid tails",
+          "DNA contains glucose and amino acids",
+          "DNA uses sodium instead of phosphate"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "One extra 2'-OH oxygen on ribose plus uracil substitution distinguish RNA chemically.",
+        "topicTag": "Unit 3: Nucleic Acids",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q10",
+        "prompt": "10. Why are unsaturated vegetable oils healthier in moderation than diets rich in solid trans/saturated fats?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Double-bond kinks help reduce atherosclerotic plaque buildup and keep cell membranes fluid",
+          "Oils contain zero calories whatsoever",
+          "Saturated fats dissolve directly in blood plasma",
+          "Unsaturated oils turn into vitamins automatically"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Cardiovascular risk drops when unsaturated plant oils replace excess saturated fats.",
+        "topicTag": "Unit 3: Lipids",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q11",
+        "prompt": "11. A student tests crushed maize seeds with iodine (blue-black), Biuret (light purple), ethanol emulsion (faint cloudy), and Benedict's heated (greenish). What does maize mainly contain?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Abundant starch with smaller amounts of protein, lipid, and reducing sugar",
+          "Pure distilled water only",
+          "Exclusively saturated butter",
+          "Pure DNA with zero carbohydrates"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Combining all four tests reveals complete macronutrient profiles of seeds.",
+        "topicTag": "Unit 3: Food Tests",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q12",
+        "prompt": "12. Why does amylase stop working when boiled prior to mixing with starch?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "High heat denatures amylase's globular 3D active site so starch no longer fits for hydrolysis",
+          "Boiling turns starch permanently into fat",
+          "Starch destroys water molecules at 100 °C",
+          "Iodine neutralizes enzyme genes"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Enzymes act as delicate protein catalysts requiring native conformation.",
+        "topicTag": "Unit 3: Proteins",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q13",
+        "prompt": "13. If a DNA strand contains 28% Adenine (A) bases, what percentage of Guanine (G) bases must it hold?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "22%",
+          "28%",
+          "44%",
+          "56%"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Chargaff's rule: A=T=28% (56% total), leaving 44% split equally between C and G (22% each).",
+        "topicTag": "Unit 3: Nucleic Acids",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q14",
+        "prompt": "14. Which biological function highlights water's high cohesion and adhesion rather than its specific heat?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Rising uninterrupted inside narrow plant xylem columns during transpiration",
+          "Cooling runners as sweat evaporates",
+          "Floating polar sea ice above liquid water",
+          "Buffering blood pH near 7.4"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Cohesion binds water molecules together while adhesion anchors them to hydrophilic xylem walls.",
+        "topicTag": "Unit 3: Water",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q15",
+        "prompt": "15. Why is glycogen more branched than straight-chain amylose starch?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Extra branches create numerous terminal ends where enzymes rapidly release glucose during intense exercise",
+          "Branching converts glycogen into waterproof wax",
+          "Branches block enzyme binding completely",
+          "Animals lack any hydrolytic enzymes"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "High-metabolism animals mobilize energy quickly from branched glycogen endpoints.",
+        "topicTag": "Unit 3: Carbohydrates",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q16",
+        "prompt": "16. Which food group serves simultaneously as structural keratin (hair/nails), transport hemoglobin, immune antibodies, and metabolic enzymes?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Proteins",
+          "Triglycerides",
+          "Monosaccharides",
+          "Inorganic salts"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Versatile R-group chemistry enables proteins to perform most cellular work.",
+        "topicTag": "Unit 3: Proteins",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q17",
+        "prompt": "17. Which biochemical molecule supplies the primary energy currency transferred directly to drive active transport pumps?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "ATP (adenosine triphosphate)",
+          "Cellulose fiber",
+          "Glycogen granules",
+          "Cholesterol rings"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Hydrolyzing ATP's terminal phosphate releases immediate usable cellular energy.",
+        "topicTag": "Unit 3: Nucleic Acids",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q18",
+        "prompt": "18. What distinguishes *essential* amino acids in human nutrition from non-essential amino acids?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Human cells cannot synthesize essential amino acids, so they must be obtained from dietary protein",
+          "Essential amino acids contain no nitrogen atoms",
+          "Non-essential ones are harmful toxins",
+          "Essential amino acids occur only in rocks"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Balanced diets supply all essential amino acids for tissue repair and growth.",
+        "topicTag": "Unit 3: Proteins",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q19",
+        "prompt": "19. How does water participate directly as a chemical reactant in digestion?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Water molecules split covalently during hydrolysis to cap broken bonds of starch, protein, and fat monomers",
+          "Water strictly lubricates chewing without reacting",
+          "Water polymerizes sugars inside the stomach",
+          "Water freezes lipids into solid stones"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Every hydrolytic cleavage consumes one H₂O molecule per bond broken.",
+        "topicTag": "Unit 3: Biochemical Reactions",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q20",
+        "prompt": "20. Which organic molecule class includes cholesterol, testosterone, and estrogen?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Steroid lipids",
+          "Globular proteins",
+          "Disaccharides",
+          "Nucleic acids"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Steroids share a characteristic four fused carbon-ring hydrophobic skeleton.",
+        "topicTag": "Unit 3: Lipids",
+        "diagramId": null,
+        "contextPassage": null
+      }
+    ]
+  },
+  {
+    "id": "exam_final_course_g10_bio_chunk_1",
+    "examId": "exam_final_course_g10_bio",
+    "grade": 10,
+    "stream": "GENERAL",
+    "examType": "FINAL",
+    "chunkIndex": 1,
+    "questions": [
+      {
+        "id": "exam_final_course_g10_bio_q21",
+        "prompt": "21. In an onion root-tip microscopic slide, why are far more cells visible in Interphase than in Anaphase?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Interphase consumes ~90% of total cell-cycle duration, whereas Anaphase lasts only minutes",
+          "Root tips never execute Anaphase",
+          "Anaphase cells dissolve instantly in air",
+          "Interphase creates four nuclei simultaneously"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Relative frequency of observed stages reflects time spent in each phase.",
+        "topicTag": "Unit 4: Cell Cycle",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q22",
+        "prompt": "22. Why is DNA replication semi-conservative during S phase before mitosis?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Each newly formed double helix retains one original parent strand paired with one newly synthesized strand",
+          "Both daughter strands discard all parent DNA",
+          "DNA splits into RNA and lipid chains",
+          "Only maternal DNA duplicates"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Template pairing preserves exact base sequences across somatic generations.",
+        "topicTag": "Unit 4: Cell Cycle",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q23",
+        "prompt": "23. What structural consequence would occur if a dividing animal cell completed Mitosis (PMAT) WITHOUT cytokinesis?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "A single large multinucleated cell containing two complete diploid nuclei would form",
+          "Two tiny cells with zero DNA would appear",
+          "All chromosomes would vanish",
+          "Cell plate walls would form outside the animal"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Skipping cytoplasmic division yields syncytial multinucleated cells (like skeletal muscle fibers).",
+        "topicTag": "Unit 4: Mitosis",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q24",
+        "prompt": "24. Why does crossing over happen between NON-sister chromatids of homologous pairs rather than identical sister chromatids?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Sister chromatids are exact copies, so exchanging them would not create any new allele combinations",
+          "Sister chromatids lack any genes",
+          "Homologous pairs reside in different nuclei",
+          "Crossing over happens only in skin cells"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Non-sister homologues carry different parental alleles (e.g., A vs a), yielding genuine recombination.",
+        "topicTag": "Unit 4: Meiosis",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q25",
+        "prompt": "25. How many unique chromosome arrangements can independent assortment alone produce in a diploid organism with 2n = 8 (n = 4)?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "2⁴ = 16 combinations",
+          "4 combinations",
+          "8 combinations",
+          "64 combinations"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Each of the n=4 homologous pairs aligns independently in 2 ways (2ⁿ = 16).",
+        "topicTag": "Unit 4: Meiosis",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q26",
+        "prompt": "26. Which critical mistake happens in the textbook statement 'Meiosis I resembles mitosis'?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "It is actually FALSE—Meiosis II resembles mitosis because sister chromatids separate; Meiosis I splits homologous pairs",
+          "It is true because Meiosis I makes four identical clones",
+          "It is true because mitosis splits tetrads",
+          "Both Meiosis I and mitosis produce haploid gametes"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Direct check from Grade 10 Biology Unit 4 review item #1.",
+        "topicTag": "Unit 4: Meiosis",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q27",
+        "prompt": "27. If a human oogonium enters Meiosis I and suffers nondisjunction of chromosome pair 21, what gamete counts can result?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Some gametes carry 24 chromosomes (n+1) while others carry 22 chromosomes (n−1)",
+          "All gametes carry exactly 46 chromosomes",
+          "All gametes die immediately with 23 chromosomes",
+          "Gametes double to 92 chromosomes"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Failure to separate leaves one pole with an extra copy and the opposite pole lacking one.",
+        "topicTag": "Unit 4: Meiosis",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q28",
+        "prompt": "28. Why do rapid-cycling chemotherapy drugs often trigger hair loss and mouth ulcers as side effects?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "They target rapidly dividing mitotic cells—affecting tumors as well as normal hair follicles and gut lining",
+          "They halt meiosis solely in fingernails",
+          "They convert hair into cellulose",
+          "They dissolve adult skull bones"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Any fast-dividing somatic tissue temporarily suffers alongside cancer cells.",
+        "topicTag": "Unit 4: Cell Cycle",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q29",
+        "prompt": "29. Compare genetic outcome of mitotic cloning (potato cutting) versus sexual seed production after meiosis:",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Mitosis preserves exact uniform parental traits; sexual reproduction produces variable offspring better able to survive shifting pests/climate",
+          "Mitosis causes instant mutation of every gene",
+          "Meiosis creates identical clones identical to one parent",
+          "Seeds carry zero DNA from pollen"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Farmers value clonal uniformity for market crops yet conserve sexual diversity for resilience.",
+        "topicTag": "Unit 4: Variation",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q30",
+        "prompt": "30. During which exact phase do homologous chromosomes first condense as visible pairs (synapsis forming tetrads)?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Prophase I",
+          "Metaphase II",
+          "Telophase I",
+          "G₁ interphase"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Homologue pairing sets the stage for crossing over inside Prophase I.",
+        "topicTag": "Unit 4: Meiosis",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q31",
+        "prompt": "31. Why do daughter cells after Meiosis I still possess duplicated X-shaped chromosomes even though they are already haploid (n)?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Because Meiosis I separated whole homologous pairs without splitting centromeres of sister chromatids",
+          "Because DNA replicated twice inside Anaphase I",
+          "Because Meiosis I merged two nuclei together",
+          "Because plant walls block centromere division"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Sister chromatids finally part during Meiosis II.",
+        "topicTag": "Unit 4: Meiosis",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q32",
+        "prompt": "32. Which organelle helps anchor spindle fibers at opposite poles of dividing ANIMAL cells (absent in most flowering plants)?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Centrosome / centrioles",
+          "Large central vacuole",
+          "Chloroplast thylakoid",
+          "Cellulose middle lamella"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Flowering plants organize spindles without discrete paired centrioles.",
+        "topicTag": "Unit 4: Mitosis",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q33",
+        "prompt": "33. Which error in evaluating *prokaryotic* cell division must students avoid?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Assuming bacteria divide by mitosis; prokaryotes execute binary fission without spindles or nuclear envelopes",
+          "Assuming bacteria contain DNA",
+          "Assuming bacteria produce daughter cells",
+          "Assuming bacteria grow before dividing"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Direct check from Unit 4 review item #5.",
+        "topicTag": "Unit 4: Cell Cycle",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q34",
+        "prompt": "34. Why did Dr. Melaku Worede reject replacing ALL diverse Ethiopian landrace seeds with a single uniform hybrid variety?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Uniform monocultures wipe out natural resistance genes, leaving harvests catastrophic during drought or new pest outbreaks",
+          "Hybrids cannot undergo photosynthesis",
+          "Landraces grow only in Antarctica",
+          "Single crops double soil nitrogen forever"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Seed biodiversity safeguards long-term agricultural security.",
+        "topicTag": "Unit 4: Ethiopian Geneticist",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q35",
+        "prompt": "35. At the Metaphase checkpoint, what physical condition must every chromosome satisfy before Anaphase begins?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Every sister chromatid kinetochore must be properly attached to opposite spindle poles",
+          "Cells must exit interphase G₁",
+          "DNA must be broken into fragments",
+          "Cytokinesis must finish pinching completely"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Premature anaphase without bipolar spindle tension causes unequal chromosome loss.",
+        "topicTag": "Unit 4: Cell Cycle",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q36",
+        "prompt": "36. If a skin cell starts G₁ with mass '2C' of DNA, what DNA content does it hold at G₂ and after completed mitosis respectively?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "4C at G₂; 2C in each daughter cell after mitosis",
+          "2C at G₂; 1C after mitosis",
+          "8C at G₂; 4C after mitosis",
+          "1C at G₂; 2C after mitosis"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "S phase doubles DNA (2C → 4C), then mitotic division halves back cleanly to 2C.",
+        "topicTag": "Unit 4: Cell Cycle",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q37",
+        "prompt": "37. In flowering plants, what ploidy level describes root cells, pollen sperm nuclei, and endosperm tissue respectively?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Root = 2n (diploid); sperm = n (haploid); endosperm = 3n (triploid)",
+          "Root = n; sperm = 2n; endosperm = n",
+          "All three strictly 2n",
+          "All three strictly n"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Double fertilization fuses one sperm (n) with two polar nuclei (n+n) giving triploid endosperm (3n).",
+        "topicTag": "Unit 4: Meiosis",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q38",
+        "prompt": "38. Why is telophase often called 'reverse prophase' in classroom microscopy?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Chromosomes uncoil back into chromatin, spindles disassemble, and nuclear envelopes reform",
+          "DNA replicates three times rapidly",
+          "Centromeres snap apart toward poles",
+          "Chromosomes migrate onto the midline equator"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Telophase undoes condensation/spindle setup restoring interphase architecture.",
+        "topicTag": "Unit 4: Mitosis",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q39",
+        "prompt": "39. Which biological event makes gametes genetically unique EVEN BEFORE fertilization occurs?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Crossing over plus random alignment of maternal and paternal homologues during Meiosis I",
+          "Exact mitotic duplication of stem bark",
+          "Binary fission inside E. coli",
+          "Starch testing with iodine"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Every gamete contains a freshly shuffled genome.",
+        "topicTag": "Unit 4: Variation",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q40",
+        "prompt": "40. Why is apoptosis essential during normal embryonic finger development and cancer defense?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Controlled cell death sculpts tissues cleanly and removes dangerously mutated cells before tumors grow",
+          "Apoptosis triggers uncontrolled cell division",
+          "It multiplies chromosome counts indefinitely",
+          "It replaces lung gas exchange"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Programmed elimination maintains healthy organ architecture.",
+        "topicTag": "Unit 4: Cell Cycle",
+        "diagramId": null,
+        "contextPassage": null
+      }
+    ]
+  },
+  {
+    "id": "exam_final_course_g10_bio_chunk_2",
+    "examId": "exam_final_course_g10_bio",
+    "grade": 10,
+    "stream": "GENERAL",
+    "examType": "FINAL",
+    "chunkIndex": 2,
+    "questions": [
+      {
+        "id": "exam_final_course_g10_bio_q41",
+        "prompt": "41. Why is bile vital for digesting dietary lipids even though bile contains ZERO enzymes?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Large insoluble fat globs have minimal surface area; emulsification shatters them into tiny droplets so lipase works rapidly",
+          "Bile changes fats into amino acids spontaneously",
+          "Bile converts stomach HCl into glucose",
+          "Lipase dissolves only inside solid fat bars"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Emulsification dramatically boosts enzyme–substrate contact rate.",
+        "topicTag": "Unit 5: Digestion",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q42",
+        "prompt": "42. Why does the stomach lining avoid digesting itself under intense HCl and active pepsin?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Thick alkaline mucus protects mucosal walls, pepsin releases as inactive pepsinogen, and rapid mitosis replaces shed cells",
+          "Stomach walls consist purely of steel plates",
+          "Pepsin digests only plant cellulose",
+          "Acid only stays inside the esophagus"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Failure of protective mucus leads to painful gastric ulcers.",
+        "topicTag": "Unit 5: Digestion",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q43",
+        "prompt": "43. Which pathway carries newly absorbed glucose from intestinal villi FIRST to the liver before general circulation?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Hepatic portal vein",
+          "Pulmonary artery",
+          "Coronary vein",
+          "Renal ureter"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "The liver immediately regulates absorbed blood sugar, storing excess as glycogen.",
+        "topicTag": "Unit 5: Digestion",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q44",
+        "prompt": "44. Why does a patient with severe left-side heart failure frequently suffer fluid buildup (edema) inside the lungs?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Weak left-ventricle pumping backs pressure up through pulmonary veins into delicate lung capillaries",
+          "The trachea stops holding cartilage",
+          "Right ventricle pumps urine into lungs",
+          "Platelets dissolve alveoli walls"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Pulmonary congestion reflects serial plumbing linking heart chambers to lung beds.",
+        "topicTag": "Unit 5: Circulation",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q45",
+        "prompt": "45. Why does oxygenated blood NOT mix with deoxygenated blood inside a healthy human four-chambered heart?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "A complete muscular septum divides right and left heart halves strictly separating both loops",
+          "Red cells repel oxygen molecules",
+          "Arteries run directly through the stomach",
+          "Valves freeze shut permanently"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Complete separation sustains high metabolic oxygenation in warm-blooded mammals.",
+        "topicTag": "Unit 5: Circulation",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q46",
+        "prompt": "46. A Type B person is in urgent need of red blood cells. Which donor types are safe (ignoring Rh)?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Type B or Type O",
+          "Type A or Type AB",
+          "Type A only",
+          "Type AB only"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Type B plasma contains anti-A antibodies, so donor blood must lack A antigens.",
+        "topicTag": "Unit 5: Blood Donation",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q47",
+        "prompt": "47. Why do long-haul immobile airplane flights raise the risk of dangerous blood clots (DVT) in leg veins?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Without calf-muscle squeezing against one-way venous valves, slow stagnant leg blood pools and clots more readily",
+          "High altitude removes valves inside arteries",
+          "Seatbelts stop oxygen reaching the brain",
+          "Platelets disappear inside airplanes"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Skeletal muscle pumps cooperate with venous valves to push blood uphill toward the heart.",
+        "topicTag": "Unit 5: Circulation",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q48",
+        "prompt": "48. If a sharp knife puncture opens the airtight pleural cavity around the right lung (pneumothorax), why does that lung collapse?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Atmospheric air rushes into the pleural space, removing the sub-atmospheric vacuum needed to expand the lung",
+          "Rib muscles turn into liquid immediately",
+          "Carbon dioxide freezes inside alveoli",
+          "Cartilage rings snap open"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Negative intrapleural pressure couples lung stretch directly to chest-wall expansion.",
+        "topicTag": "Unit 5: Breathing",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q49",
+        "prompt": "49. Why does vigorous sprinting dramatically speed up human breathing rate even before oxygen drops sharply?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Rising blood CO₂ lowers plasma pH (carbonic acid), triggering brain medulla chemoreceptors to breathe faster",
+          "Lungs run out of nitrogen instantly",
+          "Kidneys pump air up the throat",
+          "Stomach signals stop breathing entirely"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Respiratory centers are exquisitely sensitive to CO₂/pH buildup.",
+        "topicTag": "Unit 5: Breathing",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q50",
+        "prompt": "50. Which mechanism allows cigarette smoke tar and carbon monoxide to damage gas exchange so severely?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Tar coats alveoli and paralyzes cilia while CO binds irreversibly to hemoglobin blocking O₂ transport",
+          "Smoke turns alveoli into wooden cartilage",
+          "CO increases blood oxygen capacity tenfold",
+          "Tar improves mucus clearance"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Chronic smoking causes emphysema, chronic bronchitis, and severe hypoxia.",
+        "topicTag": "Unit 5: Breathing",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q51",
+        "prompt": "51. Why must ultrafiltration inside Bowman's capsule happen under HIGH arterial blood pressure?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "The afferent arteriole is wider than the efferent arteriole, forcing water and small solutes across the filtration membrane",
+          "Gravity alone drags urine upward",
+          "Bladder muscles suck blood backward",
+          "Glucose repels water inside veins"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Differential arteriole diameter establishes the hydrostatic pressure gradient driving filtration.",
+        "topicTag": "Unit 5: Excretion",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q52",
+        "prompt": "52. Why does drinking excessive alcohol or strong coffee raise urine output rapidly?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Both inhibit pituitary ADH release, reducing collecting-duct water reabsorption and producing dilute urine",
+          "Both turn water directly into urea",
+          "Both double glomerular size instantaneously",
+          "Both plug the renal artery completely"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Suppressed ADH lowers aquaporin insertion, causing diuretic water loss.",
+        "topicTag": "Unit 5: Excretion",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q53",
+        "prompt": "53. Why does the normal urine of a healthy athlete show ZERO red blood cells and ZERO large plasma albumin?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Glomerular capillary pores and basement membrane physically block cells and large macromolecules",
+          "Bladder digests red cells into water",
+          "Kidneys never receive blood cells",
+          "Albumin evaporates inside collecting ducts"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Hematuria or proteinuria flags injury or infection inside glomerular filters.",
+        "topicTag": "Unit 5: Excretion",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q54",
+        "prompt": "54. Which key medical intervention artificially replaces missing nephron filtration in end-stage kidney failure?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Hemodialysis across a semi-permeable membrane matching healthy plasma balance",
+          "Oral salivary amylase syrup",
+          "High-salt drinking water",
+          "Blood clotting factor infusions"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Dialysis removes urea and excess ions down concentration gradients safely.",
+        "topicTag": "Unit 5: Excretion",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q55",
+        "prompt": "55. Why does a patient survive their second encounter with measles almost without noticing symptoms?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Memory B- and T-lymphocytes formed during the first infection launch rapid, high-titer antibody clearance",
+          "Skin becomes solid bone after measles",
+          "Measles permanently eliminates stomach acid",
+          "Platelets swallow viruses instantly"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Secondary adaptive responses peak far faster and stronger than primary exposure.",
+        "topicTag": "Unit 5: Immunity",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q56",
+        "prompt": "56. Compare B-lymphocyte *plasma cells* with *cytotoxic T-cells* in defending against viruses:",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Plasma cells secrete free antibodies tagging extracellular invaders; cytotoxic T-cells kill infected host cells directly",
+          "Both secrete digestive stomach lipase",
+          "Cytotoxic T-cells produce red blood cells",
+          "Plasma cells only repair broken bones"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Coordinated humoral and cell-mediated arms clear both free and hidden intracellular pathogens.",
+        "topicTag": "Unit 5: Immunity",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q57",
+        "prompt": "57. Why do swollen tender neck lymph nodes often accompany a bacterial throat infection?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Lymph nodes trap draining pathogens while lymphocytes multiply rapidly inside them mounting immune attack",
+          "Bacteria convert lymph into solid muscle",
+          "Bones move upward toward the throat",
+          "Stomach juice leaks into neck veins"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Lymphadenopathy reflects active defensive proliferation.",
+        "topicTag": "Unit 5: Lymphatic System",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q58",
+        "prompt": "58. Why is antibiotic misuse (stopping doses early or treating viral colds) fueling global drug resistance?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Incomplete dosing spares mutant resistant bacteria that reproduce freely while wiping out susceptible competitors",
+          "Antibiotics turn human cells into viruses",
+          "Bacteria forget how to divide in light",
+          "Early stopping removes all mutations forever"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Strict stewardship preserves antibiotic effectiveness for critical bacterial infections.",
+        "topicTag": "Unit 5: Immunity",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q59",
+        "prompt": "59. How do *lymphatic lacteals* differ from ordinary *blood capillaries* inside small-intestinal villi?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Lacteals transport absorbed fatty droplets via milky lymph into thoracic veins; capillaries carry sugars/amino acids to liver",
+          "Capillaries carry only solid feces",
+          "Lacteals deliver oxygen straight to heart valves",
+          "Both pump urine out to bladder"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Parallel routes match hydrophobic lipid vs hydrophilic solute chemistry.",
+        "topicTag": "Unit 5: Digestion & Lymph",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q60",
+        "prompt": "60. What common legacy connects Prof. Asrat Woldeyes and Dr. Widad KidaneMariam in Ethiopian history?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Trailblazing modern medical education, surgery, and women's representation in Ethiopian healthcare",
+          "Discovering Endod molluscicide in Gondar",
+          "Winning the Nobel Prize for DNA X-rays",
+          "Mapping Ethiopia's vascular plant flora"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Both shaped founding pillars of modern Ethiopian clinical medicine.",
+        "topicTag": "Unit 5: Ethiopian Physicians",
+        "diagramId": null,
+        "contextPassage": null
+      }
+    ]
+  },
+  {
+    "id": "exam_final_course_g10_bio_chunk_3",
+    "examId": "exam_final_course_g10_bio",
+    "grade": 10,
+    "stream": "GENERAL",
+    "examType": "FINAL",
+    "chunkIndex": 3,
+    "questions": [
+      {
+        "id": "exam_final_course_g10_bio_q61",
+        "prompt": "61. Why do vegetarian staple diets (e.g., teff, beans, enset) support far more people per hectare than beef-heavy diets?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Eating directly at trophic level 2 avoids losing ~90% of chemical energy inside livestock metabolism",
+          "Plants carry zero mass compared to cattle",
+          "Cattle perform photosynthesis backwards",
+          "Humans lack enzymes for starch"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Shortening the food chain captures roughly 10× more original solar energy.",
+        "topicTag": "Unit 6: Energy Flow",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q62",
+        "prompt": "62. What crucial ecological crisis would erupt within weeks if all decomposers (fungi and bacteria) vanished overnight?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Dead bodies would pile up locking finite carbon, nitrogen, and phosphorus away until producers starved",
+          "All rivers would flow uphill",
+          "Carnivores would instantly turn into plants",
+          "Oxygen would double immediately"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Decomposers close every nutrient cycle linking mortality back to soil fertility.",
+        "topicTag": "Unit 6: Food Webs",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q63",
+        "prompt": "63. Why must a student draw dry-mass (rather than wet-mass) measurements when constructing an accurate Pyramid of Biomass?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Variable water content inflates wet weights artificially without reflecting real stored chemical energy",
+          "Water weighs zero grams inside plants",
+          "Wet mass ignores carbon completely",
+          "Animals contain zero water"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Dry oven mass isolates genuine organic compounds across organisms.",
+        "topicTag": "Unit 6: Pyramids",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q64",
+        "prompt": "64. In a coastal lake food chain, which trophic level receives the HIGHEST concentration of persistent pesticide DDT?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Fish-eating eagles (tertiary consumers)",
+          "Submerged aquatic algae (producers)",
+          "Herbivorous water fleas",
+          "Dissolved lake water"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Biomagnification amplifies fat-soluble persistent pollutants at every upward feeding step.",
+        "topicTag": "Unit 6: Human Impact",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q65",
+        "prompt": "65. Why does a massive drought-stricken savanna tree supporting 500 beetles represent an inverted Pyramid of Numbers yet an UPRIGHT Pyramid of Energy?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Individual count puts 1 tree beneath 500 beetles, while total tree chemical energy still vastly exceeds beetle energy",
+          "Beetles generate energy out of thin air",
+          "Trees weigh less than single beetles",
+          "Pyramids of energy invert during dry seasons"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Size mismatch affects counts, never thermodynamic energy loss.",
+        "topicTag": "Unit 6: Pyramids",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q66",
+        "prompt": "66. How does heavy lightning during Ethiopian summer *kiremt* thunderstorms naturally aid soil nitrogen?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "High electrical energy breaks N≡N triple bonds, forming nitrogen oxides that wash down with rain as nitrates",
+          "Lightning melts quartz into glucose",
+          "Storms remove all oxygen from soil",
+          "Thunder turns carbon into phosphorus"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Atmospheric fixation complements biological Rhizobium fixation.",
+        "topicTag": "Unit 6: Nitrogen Cycle",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q67",
+        "prompt": "67. Why does draining and aerating waterlogged highland farm soils boost crop nitrogen availability?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Oxygen inhibits anaerobic denitrifying bacteria while supporting aerobic Nitrosomonas and Nitrobacter nitrification",
+          "Air destroys all legume root nodules",
+          "Water evaporates nitrates cleanly into pure rock",
+          "Oxygen converts rock straight into protein"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Good drainage keeps valuable nitrate from escaping as N₂ gas.",
+        "topicTag": "Unit 6: Nitrogen Cycle",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q68",
+        "prompt": "68. Why is phosphorus often the sharpest limiting nutrient in tropical freshwater lakes?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Because phosphorus enters slowly via mineral rock weathering and lacks an abundant atmospheric gas reservoir",
+          "Because lakes absorb pure phosphorus gas daily",
+          "Because fish destroy phosphorus with sunlight",
+          "Because plants need zero phosphorus for ATP"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Tight sedimentary cycling makes phosphorus scarce until fertilizer runoff spikes blooms.",
+        "topicTag": "Unit 6: Phosphorus Cycle",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q69",
+        "prompt": "69. Which chain of events accurately describes freshwater *eutrophication* near over-fertilized farms?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Fertilizer runoff → rapid algal bloom → algae die & sink → bacterial decomposition drains dissolved O₂ → fish suffocate",
+          "Fertilizer runoff → water freezes → fish multiply rapidly → oxygen hits 100%",
+          "Pesticide → plants dissolve → rocks float",
+          "Algae absorb salt → lake dries in 1 hour"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Oxygen starvation (hypoxia) from bacterial decay causes classic fish kills.",
+        "topicTag": "Unit 6: Human Impact",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q70",
+        "prompt": "70. Why does reforestation help counteract rising atmospheric carbon dioxide from fossil-fuel combustion?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Growing trees absorb atmospheric CO₂ during photosynthesis and lock carbon long-term inside woody trunks and roots",
+          "Trees exhale pure methane exclusively",
+          "Forests release ancient petroleum gas",
+          "Roots convert CO₂ directly into water"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Forests act as vital terrestrial carbon sinks.",
+        "topicTag": "Unit 6: Carbon Cycle",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q71",
+        "prompt": "71. Which exact biological role connects *Azotobacter* and *Rhizobium* inside the nitrogen cycle?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Both perform nitrogen fixation (N₂ → NH₄⁺), though Azotobacter lives free in soil while Rhizobium lives symbiotically inside legume nodules",
+          "Both convert nitrate back into N₂ gas",
+          "Both eat dead birds",
+          "Both weather phosphate rocks"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Free-living and symbiotic diazotrophs unlock atmospheric nitrogen.",
+        "topicTag": "Unit 6: Nitrogen Cycle",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q72",
+        "prompt": "72. If a marine food chain passes through 4 steps (phytoplankton → zooplankton → sardine → tuna) transferring 10% energy per step, what fraction of original producer energy reaches the tuna?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "0.1% (1/1,000)",
+          "10% (1/10)",
+          "1% (1/100)",
+          "40% (4/10)"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "0.10 × 0.10 × 0.10 = 0.001 = 0.1%.",
+        "topicTag": "Unit 6: Energy Flow",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q73",
+        "prompt": "73. Why are primary consumers (herbivores) absent from the very bottom bar of any terrestrial Pyramid of Energy?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Herbivores cannot capture solar light energy; only autotrophic producers occupy trophic level 1",
+          "Herbivores weigh more than soil",
+          "Energy enters through carnivores first",
+          "Plants eat herbivores directly"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "All food webs rest strictly on primary production.",
+        "topicTag": "Unit 6: Pyramids",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q74",
+        "prompt": "74. Why does clear-cutting steep Ethiopian hillsides accelerate BOTH flooding and nutrient loss simultaneously?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Removing roots halts rainwater infiltration/transpiration, speeding surface runoff that strips nitrogen- and phosphorus-rich topsoil",
+          "Trees cause all rainstorms to fall downward twice",
+          "Bare soil absorbs ten times more water than forest humus",
+          "Loss of shade freezes rivers instantly"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Vegetative cover couples the water cycle directly to soil conservation.",
+        "topicTag": "Unit 6: Water Cycle",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q75",
+        "prompt": "75. In the nitrogen cycle, what exact role is executed by saprophytic fungi turning fallen leaves into ammonium (NH₄⁺)?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Ammonification",
+          "Nitrification",
+          "Denitrification",
+          "Photosynthesis"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Organic protein nitrogen must be mineralized back to ammonium before nitrifiers act.",
+        "topicTag": "Unit 6: Nitrogen Cycle",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q76",
+        "prompt": "76. Why does the global carbon cycle differ sharply in timescale between *respiration* and *fossil-fuel burning*?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Respiration cycles carbon exchanged in days/years; fossil fuels lock carbon underground for millions of years before sudden release",
+          "Both cycle completely inside one hour",
+          "Fossil fuels absorb CO₂ out of the air",
+          "Respiration takes millions of years"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Rapid combustion overwhelms slow geological carbon sinks.",
+        "topicTag": "Unit 6: Carbon Cycle",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q77",
+        "prompt": "77. What common biological elements depend directly on soil *phosphate* (PO₄³⁻) ions in living cells?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "DNA/RNA nucleotide backbones, ATP energy currency, and plasma-membrane phospholipids",
+          "Pure water and oxygen gas",
+          "Atmospheric nitrogen gas",
+          "Table salt crystals"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Without phosphorus, cells cannot build genes, energy molecules, or membranes.",
+        "topicTag": "Unit 6: Phosphorus Cycle",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q78",
+        "prompt": "78. In a simple savanna web where lions eat both zebras and antelopes, what happens initially if anthrax wipes out zebras?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Antelope predation intensifies temporarily while lions avoid immediate total starvation",
+          "All grasses instantly turn into trees",
+          "Lions begin performing photosynthesis",
+          "Cheetahs turn into decomposers"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Diet switching inside interconnected webs preserves partial ecosystem stability.",
+        "topicTag": "Unit 6: Food Webs",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q79",
+        "prompt": "79. Which ecological term describes the *non-living* physical and chemical factors (soil pH, rainfall, temperature, sunlight) of a habitat?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Abiotic factors",
+          "Biotic factors",
+          "Autotrophs",
+          "Primary consumers"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Biotic describes living organisms; abiotic describes physical/chemical context.",
+        "topicTag": "Unit 6: Ecosystems",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_bio_q80",
+        "prompt": "80. What vital service do plant roots and fallen leaf litter provide to the *water cycle* inside forests?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Slow surface runoff, hold soil porosity, and channel rainwater down into groundwater aquifers (infiltration)",
+          "Stop evaporation completely worldwide",
+          "Convert groundwater straight into nitrogen gas",
+          "Prevent clouds from ever condensing"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Healthy forested catchments sustain steady dry-season springs and rivers.",
+        "topicTag": "Unit 6: Water Cycle",
+        "diagramId": null,
+        "contextPassage": null
+      }
+    ]
+  }
+]

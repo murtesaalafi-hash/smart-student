@@ -1,0 +1,373 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Global default deny catch-all
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Helper functions
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() > 0 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-\\.]+$');
+    }
+
+    function isDesignatedAdminToken() {
+      return isSignedIn() && (
+        request.auth.uid == 'I5C1KAT2fvRelUaxNCXntDeKmFs1' ||
+        ('email' in request.auth.token &&
+          request.auth.token.email is string &&
+          request.auth.token.email.lower() in [
+            '251906229717@phone.smartstudent.app',
+            'admin@student',
+            'admin@student.com',
+            'admin@smartstudent.app'
+          ]) ||
+        ('phone_number' in request.auth.token &&
+          request.auth.token.phone_number is string &&
+          (request.auth.token.phone_number == '+251906229717' ||
+           request.auth.token.phone_number == '0906229717' ||
+           request.auth.token.phone_number == '251906229717'))
+      );
+    }
+
+    function isAdmin() {
+      return isSignedIn() && (
+        isDesignatedAdminToken() ||
+        ('role' in request.auth.token &&
+          request.auth.token.role is string &&
+          request.auth.token.role == 'admin') ||
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid)) ||
+        (exists(/databases/$(database)/documents/users/$(request.auth.uid)) &&
+         get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin')
+      );
+    }
+
+    function isValidUserPayload(data) {
+      return data.firstName is string && data.firstName.size() <= 80 &&
+             data.lastName is string && data.lastName.size() <= 80 &&
+             data.name is string && data.name.size() <= 160 &&
+             (!('email' in data) || (data.email is string && data.email.size() <= 160)) &&
+             (!('phoneNumber' in data) || (data.phoneNumber is string && data.phoneNumber.size() <= 32)) &&
+             data.grade is int && data.grade >= 9 && data.grade <= 12 &&
+             data.stream in ['GENERAL', 'NATURAL_SCIENCE', 'SOCIAL_SCIENCE'] &&
+             data.gender in ['MALE', 'FEMALE'] &&
+             data.schoolName is string && data.schoolName.size() <= 160 &&
+             data.role in ['student', 'admin'] &&
+             data.paymentStatus in ['NONE', 'PENDING', 'APPROVED', 'REJECTED'] &&
+             (!('subscriptionPackage' in data) || data.subscriptionPackage in ['BASIC', 'PREMIUM']) &&
+             (!('referralCode' in data) || (data.referralCode is string && data.referralCode.size() <= 32)) &&
+             (!('basicUnlockedByReferrals' in data) || data.basicUnlockedByReferrals is bool);
+    }
+
+    function isValidPaymentRequestCreate(data) {
+      return data.userId is string && data.userId == request.auth.uid &&
+             data.method in ['EBIRR', 'TELEBIRR', 'BANK_TRANSFER'] &&
+             data.amountBirr is int && data.amountBirr > 0 && data.amountBirr <= 100000 &&
+             data.transactionRef is string && data.transactionRef.size() >= 2 && data.transactionRef.size() <= 120 &&
+             data.status == 'PENDING' &&
+             (!('studentName' in data) || (data.studentName is string && data.studentName.size() <= 160)) &&
+             (!('phoneNumber' in data) || (data.phoneNumber is string && data.phoneNumber.size() <= 32)) &&
+             (!('subscriptionPackage' in data) || (data.subscriptionPackage is string && data.subscriptionPackage.size() <= 40)) &&
+             (!('bankName' in data) || (data.bankName is string && data.bankName.size() <= 120)) &&
+             (!('bankAccountNumber' in data) || (data.bankAccountNumber is string && data.bankAccountNumber.size() <= 80)) &&
+             (!('screenshotBase64' in data) || (data.screenshotBase64 is string && data.screenshotBase64.size() <= 700000)) &&
+             (!('screenshotFileName' in data) || (data.screenshotFileName is string && data.screenshotFileName.size() <= 200)) &&
+             (!('referredByCode' in data) || (data.referredByCode is string && data.referredByCode.size() <= 32)) &&
+             (!('referredByName' in data) || (data.referredByName is string && data.referredByName.size() <= 160)) &&
+             (!('commissionBirr' in data) || (data.commissionBirr is int && data.commissionBirr == 0)) &&
+             data.createdAt is timestamp && data.createdAt <= request.time;
+    }
+
+    function isValidPaymentSettings(data) {
+      return data.paymentEnabled is bool &&
+             data.amountBirr is int && data.amountBirr >= 0 && data.amountBirr <= 100000 &&
+             data.ebirrEnabled is bool &&
+             (!('ebirrAccount' in data) || (data.ebirrAccount is string && data.ebirrAccount.size() <= 120)) &&
+             data.telebirrEnabled is bool &&
+             (!('telebirrAccount' in data) || (data.telebirrAccount is string && data.telebirrAccount.size() <= 120)) &&
+             (!('bankAccounts' in data) || (data.bankAccounts is list && data.bankAccounts.size() <= 50));
+    }
+
+    function isValidAppControls(data) {
+      return (!('paymentsEnabled' in data) || data.paymentsEnabled is bool) &&
+             (!('registrationEnabled' in data) || data.registrationEnabled is bool) &&
+             (!('freePreviewEnabled' in data) || data.freePreviewEnabled is bool) &&
+             (!('quizzesEnabled' in data) || data.quizzesEnabled is bool) &&
+             (!('examsEnabled' in data) || data.examsEnabled is bool) &&
+             (!('textbooksEnabled' in data) || data.textbooksEnabled is bool) &&
+             (!('notesAndFlashcardsEnabled' in data) || data.notesAndFlashcardsEnabled is bool) &&
+             (!('aiAssistantEnabled' in data) || data.aiAssistantEnabled is bool) &&
+             (!('studyPlannerEnabled' in data) || data.studyPlannerEnabled is bool) &&
+             (!('telegramAutoJoinOnRegister' in data) || data.telegramAutoJoinOnRegister is bool) &&
+             (!('showTelegramBannerOnAuth' in data) || data.showTelegramBannerOnAuth is bool) &&
+             (!('telegramChannelHandle' in data) || (data.telegramChannelHandle is string && data.telegramChannelHandle.size() <= 120)) &&
+             (!('telegramChannelUrl' in data) || (data.telegramChannelUrl is string && data.telegramChannelUrl.size() <= 300)) &&
+             (!('maintenanceBannerMessage' in data) || (data.maintenanceBannerMessage is string && data.maintenanceBannerMessage.size() <= 1000));
+    }
+
+    function isValidReferralSettings(data) {
+      return (!('enabled' in data) || data.enabled is bool) &&
+             (!('commissionPercent' in data) || (data.commissionPercent is int && data.commissionPercent >= 1 && data.commissionPercent <= 50)) &&
+             (!('durationDays' in data) || (data.durationDays is int && data.durationDays >= 1 && data.durationDays <= 365)) &&
+             (!('rewardPaidInvitesTarget' in data) || (data.rewardPaidInvitesTarget is int && data.rewardPaidInvitesTarget >= 1 && data.rewardPaidInvitesTarget <= 500));
+    }
+
+    function isValidUserProgress(data, userId) {
+      return data.userId == userId &&
+             (!('completedLessonKeys' in data) || (data.completedLessonKeys is list && data.completedLessonKeys.size() <= 5000)) &&
+             (!('readNoteKeys' in data) || (data.readNoteKeys is list && data.readNoteKeys.size() <= 5000)) &&
+             (!('bookmarkedNoteKeys' in data) || (data.bookmarkedNoteKeys is list && data.bookmarkedNoteKeys.size() <= 5000)) &&
+             (!('knownFlashcardKeys' in data) || (data.knownFlashcardKeys is list && data.knownFlashcardKeys.size() <= 5000)) &&
+             (!('revisionFlashcardKeys' in data) || (data.revisionFlashcardKeys is list && data.revisionFlashcardKeys.size() <= 5000)) &&
+             (!('completedVideoKeys' in data) || (data.completedVideoKeys is list && data.completedVideoKeys.size() <= 2000)) &&
+             (!('favoriteCourseIds' in data) || (data.favoriteCourseIds is list && data.favoriteCourseIds.size() <= 500)) &&
+             (!('enrolledCourseIds' in data) || (data.enrolledCourseIds is list && data.enrolledCourseIds.size() <= 500)) &&
+             (!('dayStreak' in data) || (data.dayStreak is int && data.dayStreak >= 0 && data.dayStreak <= 10000)) &&
+             (!('selectedLanguage' in data) || (data.selectedLanguage is string && data.selectedLanguage.size() <= 20)) &&
+             (!('themeMode' in data) || (data.themeMode is string && data.themeMode.size() <= 20)) &&
+             (!('studyTasks' in data) || (data.studyTasks is list && data.studyTasks.size() <= 500));
+    }
+
+    // Server-side-only authentication & reset collections
+    match /auth_credentials/{uid} {
+      allow read, write: if false;
+    }
+
+    match /phone_index/{phone} {
+      allow read, write: if false;
+    }
+
+    match /password_resets/{phone} {
+      allow read, write: if false;
+    }
+
+    // Admin allowlist (managed by trusted backend / existing admins)
+    match /admins/{uid} {
+      allow get: if isValidId(uid) && (isOwner(uid) || isAdmin());
+      allow list, write: if isAdmin();
+    }
+
+    // User profiles (PII protected to owner and admin; role/payment verification protected)
+    match /users/{userId} {
+      allow get: if isValidId(userId) && (isOwner(userId) || isAdmin());
+      allow list: if isAdmin();
+      allow create: if isValidId(userId) && (
+        isAdmin() ||
+        (isOwner(userId) &&
+         incoming().uid == userId &&
+         incoming().role == 'student' &&
+         incoming().paymentStatus == 'NONE' &&
+         (!('basicUnlockedByReferrals' in incoming()) || incoming().basicUnlockedByReferrals == false) &&
+         isValidUserPayload(incoming()))
+      );
+      allow update: if isValidId(userId) && (
+        isAdmin() ||
+        (isOwner(userId) &&
+         incoming().uid == existing().uid &&
+         incoming().role == existing().role &&
+         incoming().paymentStatus == existing().paymentStatus &&
+         incoming().get('subscriptionPackage', 'BASIC') == existing().get('subscriptionPackage', 'BASIC') &&
+         (!('basicUnlockedByReferrals' in incoming()) ||
+          incoming().basicUnlockedByReferrals == existing().get('basicUnlockedByReferrals', false)) &&
+         isValidUserPayload(incoming()) &&
+         incoming().diff(existing()).affectedKeys().hasOnly([
+           'firstName', 'lastName', 'name', 'grade', 'stream', 'gender', 'schoolName', 'email', 'referralCode', 'updatedAt'
+         ]))
+      );
+      allow delete: if isValidId(userId) && (isAdmin() || isOwner(userId));
+    }
+
+    // Public global non-PII app config & catalog metadata (readable by all visitors, written by admins)
+    match /app_config/{docId} {
+      allow get: if isValidId(docId);
+      allow list: if true;
+      allow create, update, delete: if isValidId(docId) && isAdmin();
+    }
+
+    // Payment requests (owner creates PENDING & reads own; admin reviews & updates status)
+    match /payment_requests/{requestId} {
+      allow get: if isValidId(requestId) && isSignedIn() && (resource.data.userId == request.auth.uid || isAdmin());
+      allow list: if isSignedIn() && (resource.data.userId == request.auth.uid || isAdmin());
+      allow create: if isValidId(requestId) && isSignedIn() && (isAdmin() || isValidPaymentRequestCreate(incoming()));
+      allow update, delete: if isValidId(requestId) && isAdmin();
+    }
+
+    // Primary educational curriculum catalog
+    // Published, non-private courses are publicly readable; draft/private courses require admin.
+    match /courses/{courseId} {
+      allow get: if isValidId(courseId) && (
+        isAdmin() ||
+        (resource != null &&
+         resource.data.get('isPublished', true) == true &&
+         resource.data.get('isAdminPrivate', false) == false)
+      );
+      allow list: if isAdmin() || (
+        resource.data.isPublished == true &&
+        resource.data.isAdminPrivate == false
+      );
+      allow create, update, delete: if isValidId(courseId) && isAdmin();
+    }
+
+    match /course_content_chunks/{chunkId} {
+      allow get: if isValidId(chunkId);
+      allow list: if true;
+      allow create, update, delete: if isValidId(chunkId) && isAdmin();
+    }
+
+    match /exams/{examId} {
+      allow get: if isValidId(examId);
+      allow list: if true;
+      allow create, update, delete: if isValidId(examId) && isAdmin();
+    }
+
+    match /exam_question_chunks/{chunkId} {
+      allow get: if isValidId(chunkId);
+      allow list: if true;
+      allow create, update, delete: if isValidId(chunkId) && isAdmin();
+    }
+
+    match /textbooks/{bookId} {
+      allow get: if isValidId(bookId);
+      allow list: if true;
+      allow create, update, delete: if isValidId(bookId) && isAdmin();
+    }
+
+    match /textbook_units/{unitId} {
+      allow get: if isValidId(unitId);
+      allow list: if true;
+      allow create, update, delete: if isValidId(unitId) && isAdmin();
+    }
+
+    match /ai_knowledge/{entryId} {
+      allow get: if isValidId(entryId);
+      allow list: if true;
+      allow create, update, delete: if isValidId(entryId) && isAdmin();
+    }
+
+    // Announcements (active announcements readable by all; admin manages all)
+    match /announcements/{announcementId} {
+      allow get: if isValidId(announcementId) && (
+        isAdmin() ||
+        (resource != null && resource.data.get('isActive', true) == true)
+      );
+      allow list: if isAdmin() || resource.data.isActive == true;
+      allow create, update, delete: if isValidId(announcementId) && isAdmin();
+    }
+
+    // Notifications (user reads/updates own or reads ALL broadcast; admin manages all)
+    match /notifications/{notificationId} {
+      allow get: if isValidId(notificationId) && isSignedIn() && (
+        resource.data.userId == request.auth.uid ||
+        resource.data.userId == 'ALL' ||
+        isAdmin()
+      );
+      allow list: if isSignedIn() && (
+        resource.data.userId == request.auth.uid ||
+        resource.data.userId == 'ALL' ||
+        isAdmin()
+      );
+      allow create: if isValidId(notificationId) && isSignedIn() && (
+        isAdmin() ||
+        (incoming().userId == request.auth.uid && incoming().get('source', 'student') != 'admin_broadcast')
+      );
+      allow update: if isValidId(notificationId) && isSignedIn() && (
+        isAdmin() ||
+        (resource.data.userId == request.auth.uid &&
+         incoming().diff(existing()).affectedKeys().hasOnly(['isUnread', 'readAt', 'updatedAt']))
+      );
+      allow delete: if isValidId(notificationId) && isSignedIn() && (
+        isAdmin() || resource.data.userId == request.auth.uid
+      );
+    }
+
+    // Student exam results & analytics (private to owning student & admin)
+    match /exam_results/{resultId} {
+      allow get: if isValidId(resultId) && isSignedIn() && (
+        resource.data.userId == request.auth.uid || isAdmin()
+      );
+      allow list: if isSignedIn() && (
+        resource.data.userId == request.auth.uid || isAdmin()
+      );
+      allow create: if isValidId(resultId) && isSignedIn() &&
+                       incoming().userId == request.auth.uid &&
+                       incoming().percentage is int &&
+                       incoming().percentage >= 0 &&
+                       incoming().percentage <= 100;
+      allow update: if isValidId(resultId) && isSignedIn() && (
+        isAdmin() ||
+        (resource.data.userId == request.auth.uid && incoming().userId == existing().userId)
+      );
+      allow delete: if isValidId(resultId) && isSignedIn() && (
+        isAdmin() || resource.data.userId == request.auth.uid
+      );
+    }
+
+    // Per-student learning progress, bookmarks, streak, study tasks & preferences (private to owner & admin)
+    match /user_progress/{userId} {
+      allow get: if isValidId(userId) && (isOwner(userId) || isAdmin());
+      allow list: if isAdmin();
+      allow create, update: if isValidId(userId) && (isOwner(userId) || isAdmin()) &&
+                               isValidUserProgress(incoming(), userId);
+      allow delete: if isValidId(userId) && (isAdmin() || isOwner(userId));
+    }
+
+    // Referral ledger (referrer/referred read own; student creates unpaid signup entry; admin approves/manages)
+    match /referrals/{referralId} {
+      allow get: if isValidId(referralId) && isSignedIn() && (
+        resource.data.ownerAccountId == request.auth.uid ||
+        resource.data.referredAccountId == request.auth.uid ||
+        isAdmin()
+      );
+      allow list: if isSignedIn() && (
+        resource.data.ownerAccountId == request.auth.uid ||
+        resource.data.referredAccountId == request.auth.uid ||
+        isAdmin()
+      );
+      allow create: if isValidId(referralId) && isSignedIn() && (
+        isAdmin() ||
+        (incoming().referredAccountId == request.auth.uid &&
+         incoming().isApprovedAndPaid == false &&
+         incoming().commissionBirr == 0 &&
+         incoming().paidAmountBirr == 0)
+      );
+      allow update, delete: if isValidId(referralId) && isAdmin();
+    }
+
+    // Legacy custom curriculum collections (kept public-read & admin-write for seamless migration)
+    match /custom_courses/{courseId} {
+      allow get: if isValidId(courseId);
+      allow list: if true;
+      allow create, update, delete: if isValidId(courseId) && isAdmin();
+
+      match /lessons/{lessonId} {
+        allow get: if isValidId(courseId) && isValidId(lessonId);
+        allow list: if isValidId(courseId);
+        allow create, update, delete: if isValidId(courseId) && isValidId(lessonId) && isAdmin();
+      }
+    }
+
+    match /custom_exams/{examId} {
+      allow get: if isValidId(examId);
+      allow list: if true;
+      allow create, update, delete: if isValidId(examId) && isAdmin();
+    }
+  }
+}

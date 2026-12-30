@@ -1,0 +1,1052 @@
+[
+  {
+    "id": "exam_g12_model_math_nat_chunk_0",
+    "examId": "exam_g12_model_math_nat",
+    "grade": 12,
+    "stream": "NATURAL_SCIENCE",
+    "examType": "MODEL",
+    "chunkIndex": 0,
+    "questions": [
+      {
+        "id": "q_exam_g12_model_math_nat_1",
+        "prompt": "1. If the system of linear equations { 8x + ay = 2, 12x + 6y = b } has no solution, then which one of the following is true about the values of a and b?",
+        "format": "MCQ",
+        "options": [
+          "a ≠ 4, b = 3",
+          "a = 4, b ≠ 3",
+          "a ≠ 4, b ≠ 3",
+          "a = 4, b ∈ ℝ"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "For no solution, 8/12 = a/6 ≠ 2/b. Thus 2/3 = a/6 gives a = 4, and 2/b ≠ 2/3 gives b ≠ 3.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_2",
+        "prompt": "2. What is the solution of the equation (1/128)^x = ⁴√(256^(2x − 3))?",
+        "format": "MCQ",
+        "options": [
+          "6/11",
+          "3/4",
+          "3/5",
+          "−3/2"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Rewrite in base 2: 2^(−7x) = 2^(8(2x − 3)/4) = 2^(4x − 6). Equating exponents: −7x = 4x − 6, so 11x = 6 and x = 6/11.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_3",
+        "prompt": "3. Suppose A and B are sets such that A ∪ B has 26 elements, A ∩ B has 6 elements, and the number of elements in A exceeds half the number of elements in B by 5. What is the number of elements in A?",
+        "format": "MCQ",
+        "options": [
+          "32",
+          "19",
+          "14",
+          "27"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Let n(A) = x, so x = n(B)/2 + 5 ⇒ n(B) = 2x − 10. Using n(A ∪ B) = n(A) + n(B) − n(A ∩ B): 26 = x + (2x − 10) − 6 = 3x − 16 ⇒ 3x = 42 ⇒ x = 14.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_4",
+        "prompt": "4. Which one of the following statements is NOT true?",
+        "format": "MCQ",
+        "options": [
+          "A circle is symmetrical about every diameter.",
+          "A diameter perpendicular to a chord bisects the chord.",
+          "Line segments that are tangent to a circle from an outside point are equal.",
+          "Equal chords of a circle are parallel."
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Equal chords are equidistant from the center of a circle, but they do not have to be parallel; they can intersect or point in different directions.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_5",
+        "prompt": "5. What is the length of the side of a regular hexagon inscribed in a circle of radius r = √3 cm?",
+        "format": "MCQ",
+        "options": [
+          "√3 cm",
+          "2√3 cm",
+          "(√3)/2 cm",
+          "3 cm"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "A regular hexagon splits into six equilateral triangles around the center, so its side length equals the circumradius: s = r = √3 cm.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_6",
+        "prompt": "6. If the measure of each central angle of a regular polygon is 30°, how many lines of symmetry does the polygon have?",
+        "format": "MCQ",
+        "options": [
+          "11",
+          "9",
+          "12",
+          "18"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "The number of sides is n = 360° / 30° = 12. A regular n-gon has exactly n lines of symmetry, so it has 12.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_7",
+        "prompt": "7. If the perimeter of an equilateral triangle is numerically equal to its area, what is the length of each side?",
+        "format": "MCQ",
+        "options": [
+          "2√3 units",
+          "6 units",
+          "4√3 units",
+          "6√3 units"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Set 3s = (√3 / 4)s². Dividing by s > 0 gives s = 12 / √3 = 4√3 units.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_8",
+        "prompt": "8. Let ABCDE and FGHIJ be two similar pentagons. The lengths of the sides of ABCDE are 5, 6, 8, 11, and 20 units. If the perimeter of FGHIJ is 75 units, what is the length of the largest side of FGHIJ?",
+        "format": "MCQ",
+        "options": [
+          "30 units",
+          "15 units",
+          "45 units",
+          "13.3 units"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "The perimeter of ABCDE is 5 + 6 + 8 + 11 + 20 = 50. The similarity scale factor is 75/50 = 1.5, so the largest side of FGHIJ is 20 × 1.5 = 30 units.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_9",
+        "prompt": "9. Given two vectors u = 2i − j and v = 5i + 2j, what is the value of λ such that λu + v is parallel to w = −3i + 6j?",
+        "format": "MCQ",
+        "options": [
+          "−2",
+          "−8",
+          "4",
+          "−4"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "λu + v = (2λ + 5)i + (−λ + 2)j. For it to be parallel to (−3, 6), (−λ + 2)/(2λ + 5) = 6/(−3) = −2 ⇒ −λ + 2 = −4λ − 10 ⇒ 3λ = −12 ⇒ λ = −4.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_10",
+        "prompt": "10. Let A = {0, 1, 2, 3} and let R be a relation from A to A given by R = {(x, y) : y = x − 1, for x, y ∈ A}. Which one of the following is true about R?",
+        "format": "MCQ",
+        "options": [
+          "The domain of R is {0, 1, 2, 3}.",
+          "The range of R is {−1, 0, 1, 2}.",
+          "The range of R is {0, 1, 2}.",
+          "(0, −1) ∈ R"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Since both x and y must belong to A = {0, 1, 2, 3}, R = {(1, 0), (2, 1), (3, 2)}. Its domain is {1, 2, 3} and its range is {0, 1, 2}.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_11",
+        "prompt": "11. Let f(x) = ax² + bx + c, with (−1, 0), (1, 0), and (0, −5) as x- and y-intercepts of the graph of f. What is the value of a?",
+        "format": "MCQ",
+        "options": [
+          "10",
+          "2",
+          "5",
+          "−5"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "From the x-intercepts, f(x) = a(x + 1)(x − 1) = a(x² − 1). Substituting (0, −5) gives −a = −5, so a = 5.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_12",
+        "prompt": "12. Which one of the following is NOT true about the polynomial function f(x) = 2x³ − 3x² − 3x + 2?",
+        "format": "MCQ",
+        "options": [
+          "f has necessarily a zero (root) in [0, 1].",
+          "x + 2 is a factor of f.",
+          "When f(x) is divided by x − 1, the remainder is −2.",
+          "x + 1 is a factor of f."
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Evaluate f(−2) = 2(−8) − 3(4) − 3(−2) + 2 = −16 − 12 + 6 + 2 = −20 ≠ 0, so x + 2 is NOT a factor. Meanwhile f(0) = 2, f(1) = −2, and f(−1) = 0.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_13",
+        "prompt": "13. Which one of the following statements is WRONG about the given exponential functions?",
+        "format": "MCQ",
+        "options": [
+          "If f(x) = 2^x, then f(x + 3) = 8f(x).",
+          "If g(x) = 5^x, then g(x − 2) = (1/25)g(x).",
+          "If f(x) = 3^x, then (f(x + 2) − f(2)) / 2 = 4(3^x).",
+          "If h(x) = 4^x, then (h(x + 1) − h(1)) / 2 = 2(h(x) − 1)."
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "For f(x) = 3^x, (f(x + 2) − f(2))/2 = (9·3^x − 9)/2 ≠ 4(3^x). (It would equal 4(3^x) only if f(2) were f(x).) All other statements hold identically.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_14",
+        "prompt": "14. Given log₁₀ 2 = a, then log₄ 5 is equal to:",
+        "format": "MCQ",
+        "options": [
+          "(1 − a) / (2a)",
+          "(a − 1) / (2a)",
+          "(1 + a) / (2a)",
+          "(1 − a) / 2"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Using change of base: log₄ 5 = log₁₀ 5 / log₁₀ 4 = log₁₀(10/2) / (2 log₁₀ 2) = (1 − a) / (2a).",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_15",
+        "prompt": "15. For an acute angle θ, if cos 2θ = sin(3θ − 10°), which one of the following statements is NOT true?",
+        "format": "MCQ",
+        "options": [
+          "sec θ = 1 / cos 20°",
+          "tan θ = cot 20°",
+          "cos θ = −cos 20°",
+          "sin θ = sin 160°"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Since 2θ + (3θ − 10°) = 90°, we get 5θ = 100° and θ = 20°. Because cos 20° > 0, cos θ = −cos 20° is false (note: option B printed 1/tan 20° = cot 20° in the booklet).",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_16",
+        "prompt": "16. A 14 m long ladder leans against a vertical wall and makes an angle of 30° with the wall. How high (h) is the top of the ladder from the foot of the wall on the ground?",
+        "format": "MCQ",
+        "options": [
+          "14√3 m",
+          "7√3 m",
+          "7 m",
+          "10√3 m"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "The height is adjacent to the 30° angle with the wall, so h = 14 cos 30° = 14 × (√3/2) = 7√3 m.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_17",
+        "prompt": "17. Let AB be a diameter and O be the center of a circle with point C on the circle. If m(∠COB) = 106°, what is the measure of the inscribed angle x = ∠CAB?",
+        "format": "MCQ",
+        "options": [
+          "106°",
+          "53°",
+          "64°",
+          "74°"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Both inscribed angle ∠CAB and central angle ∠COB intercept arc CB, so x = (1/2)m(∠COB) = 106° / 2 = 53°.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Circle diagram: AB is a diameter passing through center O; C lies on the upper semicircle; ∠COB = 106° and ∠CAB = x°."
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_18",
+        "prompt": "18. Which one of the following is the equation of the line perpendicular to y − x + 5 = 0 and passing through (0, −1)?",
+        "format": "MCQ",
+        "options": [
+          "y − x + 1 = 0",
+          "y + x − 1 = 0",
+          "y − 3x + 1 = 0",
+          "y + x + 1 = 0"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "The given line y = x − 5 has slope 1, so a perpendicular line has slope −1. Through (0, −1): y = −x − 1, i.e., y + x + 1 = 0.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_19",
+        "prompt": "19. Which one of the following functions is equal to its own inverse?",
+        "format": "MCQ",
+        "options": [
+          "f(x) = (x − 1)/(x + 1), x ≠ −1",
+          "f(x) = (x + 1)/(x − 1), x ≠ 1",
+          "f(x) = (2x − 1)/(3x + 1), x ≠ −1/3",
+          "f(x) = (x² − 1)/(x − 1), x ≠ 1"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "For f(x) = (x + 1)/(x − 1), setting y = (x + 1)/(x − 1) gives yx − y = x + 1 ⇒ x(y − 1) = y + 1 ⇒ x = (y + 1)/(y − 1), so f⁻¹ = f.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_20",
+        "prompt": "20. Which one of the following pairs of functions are inverses of each other?",
+        "format": "MCQ",
+        "options": [
+          "f(x) = ∛(e^x + 1) and g(x) = ln(x³ + 1)",
+          "f(x) = log₂ x and g(x) = logₓ(1/2)",
+          "f(x) = (2x + 1)/(x − 3) and g(x) = (3x + 1)/(x + 2)",
+          "f(x) = e^(x + 1) and g(x) = ln(x) − 1"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "If y = e^(x + 1), taking natural logs gives ln(y) = x + 1 ⇒ x = ln(y) − 1, so g(x) = ln(x) − 1 is the inverse of f(x).",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_21",
+        "prompt": "21. Which one of the following is NOT true about the signum and absolute value functions?",
+        "format": "MCQ",
+        "options": [
+          "x² sgn(x) = x|x| for all x ∈ ℝ",
+          "|x| = x sgn(x) for all x ∈ ℝ",
+          "x³ sgn(−x) = −x²|x| for all x ∈ ℝ",
+          "|x| = sgn(x) for all x ≥ 0"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "For x = 2, |2| = 2 while sgn(2) = 1, so |x| = sgn(x) is false for x ≥ 0. Statements A, B, and C hold for all real x.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_22",
+        "prompt": "22. If ⌊x⌋² + 6⌊x⌋ + 9 = 0, what is the set of values of x?",
+        "format": "MCQ",
+        "options": [
+          "(−4, −3]",
+          "[−3, −2)",
+          "[3, 4)",
+          "(−3, −2]"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Factoring gives (⌊x⌋ + 3)² = 0 ⇒ ⌊x⌋ = −3. By definition of the greatest integer (floor) function, −3 ≤ x < −2, i.e., x ∈ [−3, −2).",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_23",
+        "prompt": "23. Which one of the following is the solution of the rational equation 25x²/(5x − 4) + 16/(4 − 5x) = x?",
+        "format": "MCQ",
+        "options": [
+          "x = 1",
+          "x = −1",
+          "x = −1/5",
+          "x = 1/5"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Since 16/(4 − 5x) = −16/(5x − 4), the left side is (25x² − 16)/(5x − 4) = 5x + 4 (for x ≠ 4/5). Solving 5x + 4 = x gives 4x = −4 ⇒ x = −1.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_24",
+        "prompt": "24. Which one of the following is true about the graph of the rational function f(x) = (x² + 3x − 10) / (15 + 8x + x²)?",
+        "format": "MCQ",
+        "options": [
+          "It is symmetrical about the origin.",
+          "y = 0 is its horizontal asymptote.",
+          "x = −3 and x = −5 are its vertical asymptotes.",
+          "Point (−5, 3.5) is its hole."
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Factor: f(x) = ((x + 5)(x − 2)) / ((x + 5)(x + 3)) = (x − 2)/(x + 3) for x ≠ −5. At the removable discontinuity x = −5, y = (−7)/(−2) = 3.5.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_25",
+        "prompt": "25. At what point(s) does the graph of f(x) = (x² − 1)/x³ cross its horizontal asymptote?",
+        "format": "MCQ",
+        "options": [
+          "(0, 0)",
+          "(−2, 0)",
+          "(−1, 0) and (1, 0)",
+          "(2, 0)"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Because degree of numerator < degree of denominator, the horizontal asymptote is y = 0. Setting (x² − 1)/x³ = 0 gives x = ±1, i.e., (−1, 0) and (1, 0).",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      }
+    ]
+  },
+  {
+    "id": "exam_g12_model_math_nat_chunk_1",
+    "examId": "exam_g12_model_math_nat",
+    "grade": 12,
+    "stream": "NATURAL_SCIENCE",
+    "examType": "MODEL",
+    "chunkIndex": 1,
+    "questions": [
+      {
+        "id": "q_exam_g12_model_math_nat_26",
+        "prompt": "26. If point P = (1, 0.5) is a hole and x = −1 is the vertical asymptote, which rational function best describes the graph?",
+        "format": "MCQ",
+        "options": [
+          "f(x) = (x − 1) / ((x − 1)(x + 1))",
+          "f(x) = (x + 1) / ((x − 1)(x + 1))",
+          "f(x) = (x − 1) / (x + 1)²",
+          "f(x) = 1 / (x + 1)"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "f(x) = (x − 1)/((x − 1)(x + 1)) simplifies to 1/(x + 1) for x ≠ 1, giving a vertical asymptote at x = −1, y-intercept (0, 1), and a hole at (1, 0.5).",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Graph shows a hyperbola with vertical asymptote x = −1, horizontal asymptote y = 0, passing through (0, 1), and an open circle (hole) at P = (1, 0.5)."
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_27",
+        "prompt": "27. Chaltu can clean her class in 25 minutes and Fraol can clean the same class in 15 minutes. How many minutes does it take them to clean the class if they work together?",
+        "format": "MCQ",
+        "options": [
+          "40",
+          "10",
+          "10.71",
+          "9.375"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Combined rate = 1/25 + 1/15 = (3 + 5)/75 = 8/75 class/min. Time = 75/8 = 9.375 minutes.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_28",
+        "prompt": "28. Let A be a square matrix such that A² = A. What is the simplified form of (I + A)³ − 7A?",
+        "format": "MCQ",
+        "options": [
+          "I",
+          "3I",
+          "I − A",
+          "A"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Expand: (I + A)³ − 7A = I + 3A + 3A² + A³ − 7A. Since A² = A and A³ = A, this becomes I + 3A + 3A + A − 7A = I.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_29",
+        "prompt": "29. Suppose A = [[4, 0], [1, 1]] and B = [[2, 2], [6, −4]]. If X is a 2×2 matrix such that X + (1/2)Bᵀ = AB, then X is equal to:",
+        "format": "MCQ",
+        "options": [
+          "[[7, 5], [7, 0]]",
+          "[[4, 12], [2, −2]]",
+          "[[7, 5], [7, −4]]",
+          "[[8, 8], [8, −2]]"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "AB = [[8, 8], [8, −2]] and (1/2)Bᵀ = (1/2)[[2, 6], [2, −4]] = [[1, 3], [1, −2]]. Thus X = AB − (1/2)Bᵀ = [[7, 5], [7, 0]].",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_30",
+        "prompt": "30. For what value of k does the system { x + 2y − z = 12, 2x − y − 2z = 2, x − 3y + kz = 11 } have no solution?",
+        "format": "MCQ",
+        "options": [
+          "−1",
+          "0",
+          "1",
+          "5"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Eliminating x: eq2 − 2·eq1 gives −5y = −22, and eq3 − eq1 gives −5y + (k + 1)z = −1. When k = −1, this becomes −5y = −1, contradicting −5y = −22, so no solution exists.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_31",
+        "prompt": "31. Let A = [[1, −1, 0], [0, −2, 1]], B = [[1, 0], [−2, 1], [0, 3]], and C = AB. Which one of the following is NOT true?",
+        "format": "MCQ",
+        "options": [
+          "Minor of C₁₂ = 4",
+          "Cofactor of C₁₁ = 1",
+          "|C| = −7",
+          "C⁻¹ = [[1/7, 1/7], [−4/7, 3/7]]"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "C = AB = [[3, −1], [4, 1]]. Its determinant is |C| = (3)(1) − (−1)(4) = 3 + 4 = +7, NOT −7. All other statements are true.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_32",
+        "prompt": "32. If A is a 2×2 matrix such that A·[1, 1]ᵀ = [3, 5]ᵀ and A·[1, 2]ᵀ = [1, −2]ᵀ, which one of the following is A?",
+        "format": "MCQ",
+        "options": [
+          "[[3, 1], [5, −2]]",
+          "[[1, 1], [1, 2]]",
+          "[[−7, 7], [12, −4]]",
+          "[[5, −2], [12, −7]]"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Subtracting the first equation from the second gives A·[0, 1]ᵀ = [−2, −7]ᵀ (column 2). Then column 1 = [3, 5]ᵀ − [−2, −7]ᵀ = [5, 12]ᵀ. Hence A = [[5, −2], [12, −7]].",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_33",
+        "prompt": "33. If A and B are 3×3 matrices such that det(A) = −1 and det(B) = 3, what is det(2A⁻¹Bᵀ)?",
+        "format": "MCQ",
+        "options": [
+          "−24",
+          "−8/3",
+          "−6",
+          "24"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "For 3×3 matrices, det(2A⁻¹Bᵀ) = 2³ · (1/det(A)) · det(B) = 8 × (−1) × 3 = −24.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_34",
+        "prompt": "34. Let PQ be a vector with initial point P(−5, 2) and terminal point Q(1, 4). If V = 5xi − j is parallel to PQ, what is the value of x?",
+        "format": "MCQ",
+        "options": [
+          "5/3",
+          "−5/3",
+          "−3/5",
+          "−2"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "PQ = (1 − (−5), 4 − 2) = (6, 2). Parallel vectors satisfy 5x/6 = −1/2 ⇒ 5x = −3 ⇒ x = −3/5.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_35",
+        "prompt": "35. If u = (−2, 1), v = (0, 1), and w = 2u + v, which one of the following is the unit vector in the direction of w?",
+        "format": "MCQ",
+        "options": [
+          "(−4i + 3j) / 5",
+          "(4i − 3j) / 5",
+          "(−4i − 3j) / 5",
+          "(4i + 3j) / 5"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "w = 2(−2, 1) + (0, 1) = (−4, 3). Its magnitude is √(16 + 9) = 5, so the unit vector is (−4i + 3j)/5.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_36",
+        "prompt": "36. A point A(x, y) is rotated 90° counterclockwise about the origin to A′, and then A′ is reflected across the x-axis to A″. If A″ is (4, 5), what are the coordinates of A?",
+        "format": "MCQ",
+        "options": [
+          "(5, 4)",
+          "(−4, 5)",
+          "(−5, −4)",
+          "(4, −5)"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "90° CCW rotation maps (x, y) → (−y, x). Reflection across the x-axis maps (−y, x) → (−y, −x) = (4, 5). Thus y = −4 and x = −5, so A = (−5, −4).",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_37",
+        "prompt": "37. What is the image of the circle x² + y² − 2x − 3 = 0 under the translation that takes (2, 3) to (1, 4) followed by reflection through the line x = 0?",
+        "format": "MCQ",
+        "options": [
+          "x² + (y + 1)² = 4",
+          "x² + (y − 1)² = 4",
+          "(x − 1)² + y² = 4",
+          "(x + 1)² + y² = 4"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Completing the square gives (x − 1)² + y² = 4 (center (1, 0), radius 2). Translating by (−1, +1) shifts the center to (0, 1). Reflecting across x = 0 leaves (0, 1) unchanged: x² + (y − 1)² = 4.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_38",
+        "prompt": "38. A random experiment consists of tossing 3 fair coins. What is the probability of getting exactly two heads?",
+        "format": "MCQ",
+        "options": [
+          "1/8",
+          "3/8",
+          "1/2",
+          "3/4"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "There are 2³ = 8 equally likely outcomes. Exactly two heads occur in C(3, 2) = 3 ways (HHT, HTH, THH), so P = 3/8.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_39",
+        "prompt": "39. How many three-digit even natural numbers can be formed from the digits 4, 5, 7, and 9 if each digit is used once only?",
+        "format": "MCQ",
+        "options": [
+          "6",
+          "12",
+          "16",
+          "24"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "For the number to be even, the units digit must be 4 (1 choice). The remaining 2 positions are filled from {5, 7, 9} without repetition in 3 × 2 = 6 ways. (Note: original booklet printed 8 instead of 6.)",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_40",
+        "prompt": "40. The sum of the first five terms of an arithmetic sequence is 55 and the sum of the last three terms is 78. If the 1st term is 5, what is the sum of all the terms?",
+        "format": "MCQ",
+        "options": [
+          "153",
+          "133",
+          "185",
+          "163"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "S₅ = (5/2)(10 + 4d) = 55 ⇒ d = 3. The middle of the last three terms is a_{n−1} = 78/3 = 26 ⇒ 5 + 3(n − 2) = 26 ⇒ n = 9. Thus S₉ = (9/2)(10 + 24) = 153.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_41",
+        "prompt": "41. In a geometric sequence, the sum of the first two terms is 3 and the sum of the first four terms is 15. If the common ratio is positive, what is the sixth term?",
+        "format": "MCQ",
+        "options": [
+          "48",
+          "32",
+          "64",
+          "96"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "a(1 + r) = 3 and a(1 + r)(1 + r²) = 15 ⇒ 1 + r² = 5 ⇒ r = 2 (since r > 0) and a = 1. Thus a₆ = 1 · 2⁵ = 32.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_42",
+        "prompt": "42. Which one of the following is the value of the sum Σ (k=1 to n) 1 / ((2k − 1)(2k + 1))?",
+        "format": "MCQ",
+        "options": [
+          "n / (2n + 1)",
+          "2n / (2n + 1)",
+          "1 / (2n + 1)",
+          "(n + 1) / (2n + 1)"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "By partial fractions, 1/((2k − 1)(2k + 1)) = (1/2)(1/(2k − 1) − 1/(2k + 1)). The telescoping sum equals (1/2)(1 − 1/(2n + 1)) = n / (2n + 1).",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_43",
+        "prompt": "43. For what values of x does the infinite geometric series 1 + (x − 2) + (x − 2)² + (x − 2)³ + ⋯ converge?",
+        "format": "MCQ",
+        "options": [
+          "x < 3",
+          "1 < x < 3",
+          "−1 < x < 3",
+          "0 < x < 3"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "A geometric series converges when |r| < 1. Here |x − 2| < 1 ⇔ −1 < x − 2 < 1 ⇔ 1 < x < 3.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_44",
+        "prompt": "44. A ball is dropped from a height of 10 meters. Each time it hits the ground, it bounces to 3/4 of its previous height. What is the total distance traveled by the ball before coming to rest?",
+        "format": "MCQ",
+        "options": [
+          "40 m",
+          "70 m",
+          "80 m",
+          "30 m"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Total distance = 10 + 2[10(3/4) / (1 − 3/4)] = 10 + 2(30) = 70 m.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_45",
+        "prompt": "45. What is the derivative of the function f(x) = 1 / (3x² − 5)⁴?",
+        "format": "MCQ",
+        "options": [
+          "−24x / (3x² − 5)⁵",
+          "24x / (3x² − 5)⁵",
+          "−24x / (3x² − 5)³",
+          "−4 / (3x² − 5)⁵"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Write f(x) = (3x² − 5)⁻⁴. By the chain rule, f′(x) = −4(3x² − 5)⁻⁵ · (6x) = −24x / (3x² − 5)⁵.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_46",
+        "prompt": "46. If f(x) is differentiable such that f(2) = 3 and f′(2) = −1, what is the derivative of g(x) = x² / f(x) at x = 2?",
+        "format": "MCQ",
+        "options": [
+          "16/3",
+          "8/9",
+          "4/3",
+          "16/9"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "By the quotient rule, g′(2) = [2(2)f(2) − 2²f′(2)] / [f(2)]² = [4(3) − 4(−1)] / 9 = (12 + 4)/9 = 16/9.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_47",
+        "prompt": "47. Which one of the following is the equation of the normal line to the curve y = √(x² + 7) at the point where x = 3?",
+        "format": "MCQ",
+        "options": [
+          "y − 4 = −(4/3)(x − 3)",
+          "y − 4 = (4/3)(x − 3)",
+          "y − 4 = −(3/4)(x − 3)",
+          "y − 4 = (3/4)(x − 3)"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "At x = 3, y = √16 = 4. The tangent slope is y′ = x / √(x² + 7) = 3/4, so the normal slope is −4/3. Equation: y − 4 = −(4/3)(x − 3).",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_48",
+        "prompt": "48. Given the graph of the derivative y = f′(x) with x-intercepts at −1, 1, and 3 (negative for x < −1 and 1 < x < 3, positive for −1 < x < 1 and x > 3), which statement is true about f?",
+        "format": "MCQ",
+        "options": [
+          "It increases on (−∞, 0] ∪ [2, ∞).",
+          "It attains its maximum at x = 0.",
+          "It attains its minimum at x = 2.",
+          "It decreases on (−∞, −1] ∪ [1, 3]."
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "A function f decreases where f′(x) ≤ 0. From the graph, f′(x) ≤ 0 on (−∞, −1] and on [1, 3].",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Graph of y = f′(x): crosses the x-axis from below to above at x = −1, peaks at x = 0, crosses from above to below at x = 1, bottoms out at x = 2, and crosses from below to above at x = 3."
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_49",
+        "prompt": "49. A spherical balloon is inflated so that its volume increases at a rate of 100 cm³/s. How fast is the radius increasing when the diameter is 20 cm?",
+        "format": "MCQ",
+        "options": [
+          "25π cm/s",
+          "1 / (4π) cm/s",
+          "1 / π cm/s",
+          "1 / (400π) cm/s"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "V = (4/3)πr³ ⇒ dV/dt = 4πr²(dr/dt). When diameter = 20 cm, r = 10 cm, so 100 = 400π(dr/dt) ⇒ dr/dt = 1/(4π) cm/s.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_50",
+        "prompt": "50. What is the area of the region bounded by the curves y = x² and y = √x?",
+        "format": "MCQ",
+        "options": [
+          "1/3",
+          "1",
+          "1/2",
+          "2/3"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "The curves intersect at x = 0 and x = 1, with √x ≥ x² on [0, 1]. Area = ∫₀¹ (√x − x²) dx = [ (2/3)x^(3/2) − (1/3)x³ ]₀¹ = 2/3 − 1/3 = 1/3.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      }
+    ]
+  },
+  {
+    "id": "exam_g12_model_math_nat_chunk_2",
+    "examId": "exam_g12_model_math_nat",
+    "grade": 12,
+    "stream": "NATURAL_SCIENCE",
+    "examType": "MODEL",
+    "chunkIndex": 2,
+    "questions": [
+      {
+        "id": "q_exam_g12_model_math_nat_51",
+        "prompt": "51. A particle moves with velocity v(t) = 3t² − 6t. What is the total distance traveled from t = 0 to t = 3?",
+        "format": "MCQ",
+        "options": [
+          "4",
+          "12",
+          "0",
+          "8"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "v(t) = 3t(t − 2) changes sign at t = 2. Total distance = |∫₀² (3t² − 6t)dt| + |∫₂³ (3t² − 6t)dt| = |8 − 12| + |(27 − 27) − (8 − 12)| = 4 + 4 = 8.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_52",
+        "prompt": "52. For the grouped data { 0–10: 5, 10–20: 8, 20–30: 10, 30–40: 7 }, which one of the following is correct?",
+        "format": "MCQ",
+        "options": [
+          "Median is 24 and mode is 22.",
+          "Mean is 21.33 and median is 22.",
+          "Mean is 22 and median is 15.",
+          "Mode is 24 and mean is 22."
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "N = 30. Mean = (5×5 + 8×15 + 10×25 + 7×35)/30 = 640/30 = 21.33. Median class is 20–30: 20 + ((15 − 13)/10)×10 = 22.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Frequency distribution: 0–10 (f=5), 10–20 (f=8), 20–30 (f=10), 30–40 (f=7)."
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_53",
+        "prompt": "53. Marks of 60 students are summarized as: 10–14 (8), 15–19 (12), 20–24 (f₃), 25–29 (10), 30–34 (7), 35–39 (f₆). If 25% of the students score 20–24, which statement is true (to 2 decimal places)?",
+        "format": "MCQ",
+        "options": [
+          "The modal value is 24.95.",
+          "The median is 21.77.",
+          "The mean value is 23.66.",
+          "The first quartile is 15."
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "f₃ = 0.25 × 60 = 15, so f₆ = 60 − (8+12+15+10+7) = 8. Mean = (8×12 + 12×17 + 15×22 + 10×27 + 7×32 + 8×37)/60 = 1420/60 ≈ 23.67 (matching printed 23.66). Median is 22.83, mode is 21.38, Q₁ is 17.42.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Grouped marks table (N = 60): 10–14 (8), 15–19 (12), 20–24 (f₃), 25–29 (10), 30–34 (7), 35–39 (f₆)."
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_54",
+        "prompt": "54. In a grouped distribution, if the variance is 64 and the mean is 40, what is the coefficient of variation?",
+        "format": "MCQ",
+        "options": [
+          "1.6%",
+          "66.67%",
+          "20%",
+          "16%"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Standard deviation s = √64 = 8. Coefficient of variation = (s / mean) × 100% = (8 / 40) × 100% = 20%.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_55",
+        "prompt": "55. Which data set is more stable (consistent) based on its mean and standard deviation given respectively?",
+        "format": "MCQ",
+        "options": [
+          "50 & 5",
+          "100 & 8",
+          "20 & 4",
+          "80 & 6"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Lower coefficient of variation (s/mean) means higher stability: A = 10%, B = 8%, C = 20%, D = 6/80 = 7.5%. Thus D is most stable.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_56",
+        "prompt": "56. A company produces two products x and y with labor constraint 2x + 3y ≤ 12, raw material constraint x + y ≤ 5, and x, y ≥ 0. If profit is P = 4x + 5y, which vertex maximizes profit?",
+        "format": "MCQ",
+        "options": [
+          "(0, 4)",
+          "(3, 2)",
+          "(5, 0)",
+          "(0, 0)"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Evaluate P at feasible vertices: P(0, 0) = 0, P(5, 0) = 20, P(0, 4) = 20, and intersection P(3, 2) = 4(3) + 5(2) = 22 (maximum).",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_57",
+        "prompt": "57. What is the maximum value of Z = 3x + 2y subject to x + y ≤ 6, x + 2y ≤ 8, x ≥ 0, y ≥ 0?",
+        "format": "MCQ",
+        "options": [
+          "16",
+          "18",
+          "20",
+          "22"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Corner points are (0, 0) → 0, (6, 0) → 18, (0, 4) → 8, and (4, 2) → 16. The maximum value of Z is 18.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_58",
+        "prompt": "58. A sum of money is divided between Bula, Aster, Ali, and Chaltu in the ratio 4:3:1:2. If Aster receives Birr 843.00, what is the original sum?",
+        "format": "MCQ",
+        "options": [
+          "Birr 2,810.00",
+          "Birr 2,529.00",
+          "Birr 3,653.00",
+          "Birr 2,510.00"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Total parts = 4 + 3 + 1 + 2 = 10. Aster's 3 parts = 843, so 1 part = 281 and the total sum is 10 × 281 = Birr 2,810.00.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_59",
+        "prompt": "59. Birr 2,000.00 is deposited in a high-earning account paying 10% compounded annually. What is the compound interest at the end of two years?",
+        "format": "MCQ",
+        "options": [
+          "Birr 400.00",
+          "Birr 2,420.00",
+          "Birr 420.00",
+          "Birr 200.00"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Amount A = 2000(1.10)² = 2,420.00. Compound interest = A − P = 2,420.00 − 2,000.00 = Birr 420.00.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_math_nat_60",
+        "prompt": "60. A machine costs 20,000 ETB and has a salvage value of 2,000 ETB after 5 years. Using the declining balance method at a rate of 30%, what is the depreciation expense for the second year?",
+        "format": "MCQ",
+        "options": [
+          "9,800 ETB",
+          "14,000 ETB",
+          "6,000 ETB",
+          "4,200 ETB"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Year 1 depreciation = 30% × 20,000 = 6,000 ETB, leaving book value 14,000 ETB. Year 2 depreciation = 30% × 14,000 = 4,200 ETB.",
+        "topicTag": "Mathematics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      }
+    ]
+  }
+]

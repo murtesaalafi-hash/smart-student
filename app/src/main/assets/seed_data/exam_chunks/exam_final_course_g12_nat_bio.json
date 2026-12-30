@@ -1,0 +1,1052 @@
+[
+  {
+    "id": "exam_final_course_g12_nat_bio_chunk_0",
+    "examId": "exam_final_course_g12_nat_bio",
+    "grade": 12,
+    "stream": "NATURAL_SCIENCE",
+    "examType": "FINAL",
+    "chunkIndex": 0,
+    "questions": [
+      {
+        "id": "q_exam_final_course_g12_nat_bio_1",
+        "prompt": "1. What is the primary function of the Archaea (methanogens) in a biogas fermenter?",
+        "format": "MCQ",
+        "options": [
+          "Convert organic waste to alcohol",
+          "Produce methane gas",
+          "Break down raw organic waste into acids",
+          "Filter the liquid feedstock"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Methanogenic Archaea convert acetate, H₂, and CO₂ anaerobically into methane (CH₄), the main fuel component of biogas. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_2",
+        "prompt": "2. Which of the following is considered a non-renewable natural resource?",
+        "format": "MCQ",
+        "options": [
+          "Petroleum",
+          "Geothermal energy",
+          "Biomass",
+          "Timber"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Petroleum is a fossil fuel formed over millions of years and cannot be replenished on human timescales. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_3",
+        "prompt": "3. What is the primary goal of bio-fortification in agricultural biology?",
+        "format": "MCQ",
+        "options": [
+          "To increase the shelf life of harvested vegetables.",
+          "To make plants resistant to high-temperature stress.",
+          "To produce bio-pesticides using natural soil bacteria.",
+          "To reduce hidden hunger by increasing micronutrient levels in staple crops."
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Bio-fortification breeds or engineers staple crops (like golden rice) to raise vitamin and mineral content and combat micronutrient deficiency. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_4",
+        "prompt": "4. A scientist is trying to remove a fatty stain from a delicate silk garment. Which enzyme should be included in the detergent?",
+        "format": "MCQ",
+        "options": [
+          "Protease",
+          "Pectinase",
+          "Lipase",
+          "Amylase"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Lipases catalyze the breakdown of lipids/fats into soluble glycerol and fatty acids without damaging protein silk fibers. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_5",
+        "prompt": "5. If a dairy producer wants to make yogurt, which combination of bacteria is required?",
+        "format": "MCQ",
+        "options": [
+          "Streptococcus thermophiles and Lactobacillus bulgaricus",
+          "Streptococcus cremoris and Lactobacillus acidophilus",
+          "Propionic bacteria and Saccharomyces",
+          "Pediococcus cerevisiae and Penicillium"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Commercial yogurt fermentation uses Streptococcus thermophilus and Lactobacillus bulgaricus to convert lactose into lactic acid. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_6",
+        "prompt": "6. What is the main role of Saccharomyces cerevisiae in bread making?",
+        "format": "MCQ",
+        "options": [
+          "It kills pathogenic bacteria that cause bread mold.",
+          "It respires to produce CO₂, which leavens the dough.",
+          "It adds protein to the flour, which raises the dough.",
+          "It prevents the dough from becoming elastic."
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Baker's yeast (Saccharomyces cerevisiae) releases CO₂ gas that forms bubbles and causes bread dough to rise. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_7",
+        "prompt": "7. Which statement best describes Bio-mining (Biohydrometallurgy)?",
+        "format": "MCQ",
+        "options": [
+          "Using heavy machinery to extract ores",
+          "Analyzing soil for chemical pollution",
+          "Turning food waste into compost",
+          "Using microbes to leach metals from ores"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Bio-mining uses acidophilic bacteria such as Thiobacillus ferrooxidans to extract valuable metals from low-grade ores. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_8",
+        "prompt": "8. What is the relationship between Biochemical Oxygen Demand (BOD) and water pollution?",
+        "format": "MCQ",
+        "options": [
+          "Low BOD indicates high organic content and low oxygen, showing high pollution.",
+          "High BOD indicates the water is safe for drinking.",
+          "High BOD indicates high organic content and low oxygen, signaling pollution.",
+          "BOD has no relationship with pollution levels."
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "High BOD means microbes consume large amounts of dissolved oxygen breaking down abundant organic pollutants. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_9",
+        "prompt": "9. How does distillation affect the alcohol content in spirits compared to beer?",
+        "format": "MCQ",
+        "options": [
+          "It lowers its alcohol content to 5%",
+          "It keeps it the same as wine",
+          "It raises its alcohol content to 40%–50%",
+          "It removes all ethanol from the drink"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Distillation separates ethanol based on its lower boiling point, concentrating alcohol from ~5% (beer) up to 40%–50% in spirits. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_10",
+        "prompt": "10. Why is Bio-transformation considered a better alternative to traditional chemical waste disposal?",
+        "format": "MCQ",
+        "options": [
+          "It is more expensive but faster to degrade pollutant substances.",
+          "It uses organisms to degrade toxic pollutants into harmless substances.",
+          "It creates more waste that can be recycled.",
+          "It only works on non-biodegradable materials."
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Biotransformation/bioremediation uses living microbes or enzymes to convert toxic wastes into non-toxic products cleanly. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_11",
+        "prompt": "11. Imagine you are a conservation biologist tasked with restoring a degraded local ecosystem. Which combination of strategies would best ensure long-term sustainability?",
+        "format": "MCQ",
+        "options": [
+          "Introducing exotic species to increase variety and using chemical fertilizers.",
+          "Establishing a gene bank for local seeds and implementing habitat restoration programs.",
+          "Clearing all old vegetation and replacing it with fast-growing GM timber.",
+          "Building a fence around the area and preventing any human interaction or education."
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Preserving native genetic diversity via seed banks alongside active habitat restoration supports sustainable ecosystem recovery. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_12",
+        "prompt": "12. Which bacterial structure is used primarily for attachment to surfaces?",
+        "format": "MCQ",
+        "options": [
+          "Flagella",
+          "Capsule",
+          "Pili (fimbriae)",
+          "Plasmid"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Pili (fimbriae) are short hair-like projections that enable bacteria to adhere to host tissues and surfaces. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_13",
+        "prompt": "13. Which domain consists of organisms that often live in extreme environments like volcanic vents?",
+        "format": "MCQ",
+        "options": [
+          "Eukarya",
+          "Bacteria",
+          "Archaea",
+          "Protozoa"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Archaea include extremophiles such as thermophiles, halophiles, and methanogens thriving in harsh habitats. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_14",
+        "prompt": "14. What type of symmetry does the Tobacco Mosaic Virus (TMV) have?",
+        "format": "MCQ",
+        "options": [
+          "Helical",
+          "Icosahedral",
+          "Complex",
+          "Spherical"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "TMV is a classic rod-shaped virus with helical capsid symmetry arranged around its RNA core. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_15",
+        "prompt": "15. Given feeding habits: I. Photosynthesis, II. Absorbing dissolved nutrients from surroundings, III. Obtaining food living on/in other organisms. Which methods do fungi employ?",
+        "format": "MCQ",
+        "options": [
+          "I and III only",
+          "I and II only",
+          "II and III only",
+          "I, II and III"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Fungi are heterotrophic absorbers (saprobes or parasites/symbionts) and never perform photosynthesis. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_16",
+        "prompt": "16. Why are viruses considered to be on the border between living and non-living?",
+        "format": "MCQ",
+        "options": [
+          "They have a cell wall but no nucleus.",
+          "They are crystallizable and inert outside a host cell.",
+          "They can only reproduce asexually.",
+          "They consist of both DNA and RNA."
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Outside a host cell viruses are inert crystals with no metabolism, yet inside a host they replicate using genetic material. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_17",
+        "prompt": "17. How do Gram-positive bacteria differ from Gram-negative bacteria regarding their cell wall?",
+        "format": "MCQ",
+        "options": [
+          "Gram-positive have a thin peptidoglycan layer and an outer membrane.",
+          "Gram-negative have a thick peptidoglycan layer and an outer membrane.",
+          "Gram-positive have a thick peptidoglycan layer and lack an outer membrane.",
+          "Gram-negative have a thin peptidoglycan layer and lack an outer membrane."
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Gram-positive bacteria possess a thick peptidoglycan layer without an outer LPS membrane, retaining crystal violet stain. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_18",
+        "prompt": "18. What is the primary role of normal microbiota in protecting the host?",
+        "format": "MCQ",
+        "options": [
+          "They produce antibiotics that kill the host's cells.",
+          "They help in the replication of viruses.",
+          "They increase the host's body temperature.",
+          "They compete with pathogens for space and nutrients."
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Commensal flora inhibit pathogens by competitive exclusion for binding sites and nutrients and by producing antimicrobial substances. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_19",
+        "prompt": "19. What is the defining characteristic of obligate anaerobes?",
+        "format": "MCQ",
+        "options": [
+          "They require high levels of oxygen to survive.",
+          "They are killed by the presence of oxygen.",
+          "They can grow with or without the presence of oxygen.",
+          "They only grow in extreme acidic conditions."
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Obligate anaerobes lack enzymes such as catalase/SOD to detoxify reactive oxygen species and are poisoned by O₂. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_20",
+        "prompt": "20. What is the function of reverse transcriptase enzymes in retroviruses?",
+        "format": "MCQ",
+        "options": [
+          "Converts RNA to DNA",
+          "Converts DNA to RNA",
+          "Converts DNA to another DNA",
+          "Converts DNA to nucleotides"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Reverse transcriptase synthesizes complementary viral DNA from the retroviral RNA template. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_21",
+        "prompt": "21. A thermophilic organism like Thermus aquaticus is commercially valuable because it is a source of:",
+        "format": "MCQ",
+        "options": [
+          "Antibiotics resistant to high temperatures.",
+          "Enzymes stable at high temperatures for use in PCR.",
+          "Detergents that function in acidic conditions.",
+          "Methane gas for alternative energy."
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Thermus aquaticus yields Taq DNA polymerase, which remains stable through the high-temperature denaturation steps of PCR. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_22",
+        "prompt": "22. If you apply 5% bleach to a table to kill microbes, you are performing:",
+        "format": "MCQ",
+        "options": [
+          "Disinfection",
+          "Sanitization",
+          "Antisepsis",
+          "Sterilization"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Disinfection applies chemical agents (like dilute bleach) to inanimate surfaces to destroy vegetative pathogens. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_23",
+        "prompt": "23. A patient has a bloody cough and chest pain after exposure to moldy hay. What is the likely fungal infection?",
+        "format": "MCQ",
+        "options": [
+          "Thrush",
+          "Candidiasis",
+          "Aspergillosis",
+          "Ringworm"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Inhaling Aspergillus spores from moldy hay or grain can cause pulmonary aspergillosis with chest pain and hemoptysis. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_24",
+        "prompt": "24. Bacterial conjugation involves transfer of genetic material between two cells and is significant because it:",
+        "format": "MCQ",
+        "options": [
+          "Is the primary method of bacterial reproduction.",
+          "Leads to the formation of endospores.",
+          "Increases genetic diversity within a population.",
+          "Always results in the death of the donor cell."
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Conjugation transfers plasmids/genes (such as antibiotic resistance) horizontally, boosting genetic variation. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_25",
+        "prompt": "25. A scientist injects a healthy lab mouse with a pure culture of a suspected pathogen and the mouse subsequently develops the disease. Which of Koch's postulates is directly demonstrated by this step?",
+        "format": "MCQ",
+        "options": [
+          "Postulate I",
+          "Postulate II",
+          "Postulate III",
+          "Postulate IV"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Koch's third postulate states that a pure culture of the suspected pathogen must cause the same disease when inoculated into a healthy susceptible host. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      }
+    ]
+  },
+  {
+    "id": "exam_final_course_g12_nat_bio_chunk_1",
+    "examId": "exam_final_course_g12_nat_bio",
+    "grade": 12,
+    "stream": "NATURAL_SCIENCE",
+    "examType": "FINAL",
+    "chunkIndex": 1,
+    "questions": [
+      {
+        "id": "q_exam_final_course_g12_nat_bio_26",
+        "prompt": "26. Which argument correctly explains why \"Sanitization\" is different from \"Sterilization\"?",
+        "format": "MCQ",
+        "options": [
+          "They are exactly the same.",
+          "Sterilization is only for food; sanitization is only for tools.",
+          "Sanitization kills all life; sterilization reduces microbes to safe levels.",
+          "Sanitization reduces microbes to safe levels; sterilization kills all microbes."
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Sanitization lowers microbial counts to safe public-health levels, whereas sterilization destroys all living organisms including spores. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_27",
+        "prompt": "27. Predict what would happen to the global carbon cycle if all decomposer fungi and bacteria were removed from ecosystems.",
+        "format": "MCQ",
+        "options": [
+          "Carbon dioxide levels in the atmosphere would increase.",
+          "Carbon dioxide levels in the atmosphere would decrease.",
+          "Plants would grow faster due to high CO₂ in the atmosphere.",
+          "Nothing would change on CO₂ level in the atmosphere."
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Without decomposers releasing CO₂ from dead organic matter, carbon would stay locked in litter and atmospheric CO₂ would fall. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_28",
+        "prompt": "28. Which of the following is NOT a product of the Krebs cycle per turn?",
+        "format": "MCQ",
+        "options": [
+          "ATP (or GTP)",
+          "CO₂",
+          "Acetyl CoA",
+          "FADH₂"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Acetyl-CoA is the INPUT entering the Krebs cycle, not a product generated by it. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_29",
+        "prompt": "29. In the equation for aerobic respiration, C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O, the glucose molecule is:",
+        "format": "MCQ",
+        "options": [
+          "Reduced",
+          "Oxidized",
+          "Phosphorylated",
+          "Hydrolyzed"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Glucose loses hydrogen atoms/electrons as it is converted into CO₂, meaning it is oxidized. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_30",
+        "prompt": "30. A coupled reaction in metabolism involves:",
+        "format": "MCQ",
+        "options": [
+          "Two anabolic reactions occurring simultaneously.",
+          "Two catabolic reactions occurring simultaneously.",
+          "An exergonic reaction driving an endergonic reaction.",
+          "An endergonic reaction driving an exergonic reaction."
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Cells link energy-releasing (exergonic) reactions like ATP hydrolysis to power energy-requiring (endergonic) reactions. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_31",
+        "prompt": "31. Select the INCORRECT statement about glycolysis.",
+        "format": "MCQ",
+        "options": [
+          "Glycolysis occurs in the mitochondria.",
+          "Glycolysis is the first step in both aerobic and anaerobic respiration.",
+          "It ends up with production of 2 ATP (net), 2 NADH, and 2 pyruvate.",
+          "It can occur independently of the presence of oxygen."
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Glycolysis takes place in the cytoplasm (cytosol), NOT inside the mitochondria. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_32",
+        "prompt": "32. Which of the following metabolic processes is an example of a catabolic pathway?",
+        "format": "MCQ",
+        "options": [
+          "The conversion of glucose to pyruvate during glycolysis.",
+          "The formation of starch from glucose molecules.",
+          "The synthesis of proteins from amino acids.",
+          "The fixation of CO₂ into organic molecules."
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Catabolic pathways break complex molecules into simpler ones to release energy, such as breaking glucose into pyruvate. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_33",
+        "prompt": "33. In the context of the Krebs cycle, why is it also called the \"Citric Acid Cycle\"?",
+        "format": "MCQ",
+        "options": [
+          "Citric acid is the enzyme that starts the reaction.",
+          "Citric acid is the first stable 6-carbon compound formed.",
+          "The cycle only occurs in citrus fruits.",
+          "Citric acid is the waste product released at the end."
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Acetyl-CoA (2C) combines with oxaloacetate (4C) to form citrate (citric acid, 6C) as the first product. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_34",
+        "prompt": "34. What is the purpose of the Link Reaction?",
+        "format": "MCQ",
+        "options": [
+          "To produce 4 ATP molecules.",
+          "To split glucose into two 3-carbon sugars by generating ATP.",
+          "To regenerate NAD⁺ for continuity of glycolysis.",
+          "To convert pyruvate into Acetyl-CoA for entry into the Krebs cycle."
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Pyruvate oxidation (link reaction) decarboxylates pyruvate into Acetyl-CoA, generating NADH and CO₂. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_35",
+        "prompt": "35. Which of the following is the main difference between cyclic and noncyclic photophosphorylation?",
+        "format": "MCQ",
+        "options": [
+          "They use different electron acceptors.",
+          "Noncyclic photophosphorylation occurs in the stroma.",
+          "Only photosystem I is used during the cyclic process.",
+          "Noncyclic photophosphorylation does not produce ATP."
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Cyclic photophosphorylation uses only Photosystem I (producing ATP only), whereas noncyclic uses both PS II and PS I. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_36",
+        "prompt": "36. What distinguishes photorespiration from cellular respiration?",
+        "format": "MCQ",
+        "options": [
+          "Photorespiration produces ATP, whereas cellular respiration consumes it.",
+          "Photorespiration occurs in the light and does not produce ATP, unlike cellular respiration.",
+          "Photorespiration consumes CO₂ and releases O₂, the opposite of cellular respiration.",
+          "Photorespiration occurs in the mitochondria, while cellular respiration occurs in the chloroplasts."
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Photorespiration consumes O₂ and ATP in the light without synthesizing useful ATP or sugar. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_37",
+        "prompt": "37. What is the main function of the Electron Transport Chain (ETC) in cellular respiration?",
+        "format": "MCQ",
+        "options": [
+          "To break down glucose into pyruvate.",
+          "To facilitate the controlled release of energy from reduced cofactors.",
+          "To produce CO₂ through decarboxylation.",
+          "To synthesize glucose from CO₂ and H₂O."
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "The ETC releases energy stepwise from NADH and FADH₂ to pump protons across the inner membrane for ATP synthesis. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_38",
+        "prompt": "38. What happens during the reduction phase of the Calvin cycle?",
+        "format": "MCQ",
+        "options": [
+          "CO₂ is combined with RuBP.",
+          "RuBP is regenerated using ATP.",
+          "3-PGA is converted into G3P using ATP and NADPH.",
+          "Oxygen is released as a byproduct of water splitting."
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "During reduction, ATP phosphorylates and NADPH reduces 3-PGA into glyceraldehyde-3-phosphate (G3P). (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_39",
+        "prompt": "39. Why is the waxy cuticle important for a leaf's function?",
+        "format": "MCQ",
+        "options": [
+          "It captures light energy for the mesophyll cell of plants.",
+          "It prevents the leaf from drying out and protects against infection.",
+          "It allows for the exchange of CO₂ and O₂.",
+          "It houses the chlorophyll pigments that absorb light."
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "The hydrophobic waxy cuticle reduces excessive water loss by evaporation and blocks entry of pathogens. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_40",
+        "prompt": "40. What is the primary role of accessory pigments like carotenoids in photosynthesis?",
+        "format": "MCQ",
+        "options": [
+          "To fix carbon dioxide into glucose.",
+          "To reflect all wavelengths of light to protect the leaf.",
+          "To absorb light energy and pass it to chlorophyll.",
+          "To absorb light energy and CO₂ for starting reaction."
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Accessory pigments broaden the absorption spectrum and transfer captured light energy to chlorophyll a. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_41",
+        "prompt": "41. If a plant is kept in the dark for 24 hours, which process will stop first?",
+        "format": "MCQ",
+        "options": [
+          "The Calvin Cycle",
+          "The Light-Dependent Reactions",
+          "Glycolysis",
+          "Lactic Acid Fermentation"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Without photons striking photosystems, light-dependent reactions stop immediately, followed shortly by the Calvin cycle. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_42",
+        "prompt": "42. If a metabolic toxin specifically binds to and inhibits ATP Synthase in a cell, which result would be observed?",
+        "format": "MCQ",
+        "options": [
+          "The electron transport chain would stop pumping protons immediately.",
+          "The cell would be unable to produce ATP via oxidative phosphorylation.",
+          "The cell would be unable to produce ATP via substrate-level phosphorylation.",
+          "The pH of the mitochondrial matrix would decrease significantly."
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "ATP synthase drives oxidative phosphorylation via chemiosmosis; blocking it halts that ATP production while glycolysis substrate-level phosphorylation continues. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_43",
+        "prompt": "43. Which plant would most likely thrive in a hot, dry desert by opening its stomata only at night?",
+        "format": "MCQ",
+        "options": [
+          "Wheat",
+          "Maize",
+          "Rice",
+          "Pineapple"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Pineapple is a CAM plant that fixes CO₂ at night when stomata open, minimizing daytime water loss. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_44",
+        "prompt": "44. When fats are used for energy, into which stage of cellular respiration do two-carbon fragments (from beta-oxidation) enter?",
+        "format": "MCQ",
+        "options": [
+          "Glycolysis",
+          "Link reaction",
+          "Citric Acid Cycle",
+          "Electron Transport Chain"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Beta-oxidation converts fatty acids directly into 2-carbon Acetyl-CoA units that feed into the Citric Acid (Krebs) cycle. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_45",
+        "prompt": "45. If you were to measure the pH inside the thylakoid lumen during active photosynthesis, you would expect it to be:",
+        "format": "MCQ",
+        "options": [
+          "Highly acidic (low pH) due to the accumulation of protons.",
+          "Highly alkaline (high pH) due to loss of protons.",
+          "Neutral (pH 7.0) due to equal proton concentration.",
+          "Exactly the same as the stroma."
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Proton pumping and water splitting concentrate H⁺ inside the thylakoid lumen, lowering its pH. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_46",
+        "prompt": "46. What is the metabolic consequence for the citric acid cycle if the supply of oxaloacetate is depleted within the mitochondrial matrix?",
+        "format": "MCQ",
+        "options": [
+          "The cycle will continue by using pyruvate as the primary 4-carbon acceptor.",
+          "The cycle will cease because oxaloacetate is required to combine with Acetyl-CoA to form citric acid.",
+          "The cycle will speed up to produce more lactic acid from pyruvate.",
+          "The cycle will bypass the first step and directly produce FADH₂ from Acetyl-CoA."
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Oxaloacetate (4C) must condense with Acetyl-CoA (2C) to initiate each turn of the citric acid cycle. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_47",
+        "prompt": "47. How does the C4 pathway reduce photorespiration compared to the C3 pathway?",
+        "format": "MCQ",
+        "options": [
+          "It uses Rubisco to fix carbon at night.",
+          "It completely eliminates the need for the Calvin cycle.",
+          "It produces oxygen inside the bundle sheath cells than mesophyll cells.",
+          "It physically separates carbon fixation from the Calvin cycle using different cell types."
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "C4 plants fix CO₂ in mesophyll cells using PEP carboxylase and pump C4 acids into bundle-sheath cells where Rubisco works in high CO₂. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_48",
+        "prompt": "48. Which of the following is the correct movement of electrons during the light reaction of photosynthesis?",
+        "format": "MCQ",
+        "options": [
+          "NADP⁺ → PS-II → PS-I → H₂O",
+          "H₂O → PS-I → PS-II → NADP⁺",
+          "H₂O → PS-II → PS-I → NADP⁺",
+          "H₂O → NADP⁺ → PS-I → PS-II"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "In the Z-scheme, electrons flow from water photolysis → Photosystem II → Photosystem I → NADP⁺ (forming NADPH). (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_49",
+        "prompt": "49. In the ETC, which complex is responsible for the final reduction of oxygen to water?",
+        "format": "MCQ",
+        "options": [
+          "Complex I",
+          "Complex II",
+          "Complex III",
+          "Complex IV"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Complex IV (cytochrome c oxidase) transfers electrons to O₂ and combines it with H⁺ to form H₂O. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_50",
+        "prompt": "50. Compare alcoholic fermentation and lactic acid fermentation. What do they have in common?",
+        "format": "MCQ",
+        "options": [
+          "Both produce CO₂.",
+          "Both regenerate oxidized NAD⁺.",
+          "Both produce 36 ATP per glucose.",
+          "Both occur in the mitochondria."
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Both anaerobic pathways re-oxidize NADH back into NAD⁺ so glycolysis can continue producing 2 net ATP. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      }
+    ]
+  },
+  {
+    "id": "exam_final_course_g12_nat_bio_chunk_2",
+    "examId": "exam_final_course_g12_nat_bio",
+    "grade": 12,
+    "stream": "NATURAL_SCIENCE",
+    "examType": "FINAL",
+    "chunkIndex": 2,
+    "questions": [
+      {
+        "id": "q_exam_final_course_g12_nat_bio_51",
+        "prompt": "51. In an experiment, if O₂ levels are depleted in a eukaryotic cell, what is the most likely outcome for the Krebs cycle?",
+        "format": "MCQ",
+        "options": [
+          "It will speed up to compensate for lost energy.",
+          "It will stop because NAD⁺ and FAD cannot be regenerated by the ETC.",
+          "It will continue normally using CO₂ instead of O₂.",
+          "It will switch to producing glucose instead of breaking it down."
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Without O₂ as the final electron acceptor, the ETC halts, halting NAD⁺/FAD regeneration and shutting down the Krebs cycle. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_52",
+        "prompt": "52. Why is the inner mitochondrial membrane highly folded into \"cristae\"?",
+        "format": "MCQ",
+        "options": [
+          "To decrease the volume of the matrix.",
+          "To protect the DNA from oxygen.",
+          "To make the mitochondria look more complex.",
+          "To increase surface area of ETC for ATP production."
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Cristae dramatically expand the membrane surface area available for electron transport complexes and ATP synthase. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_53",
+        "prompt": "53. Which evidence supports that photorespiration is a wasteful process?",
+        "format": "MCQ",
+        "options": [
+          "It prevents the plant from absorbing light.",
+          "It only occurs in dead plants.",
+          "It consumes ATP and releases CO₂ without producing sugar.",
+          "It creates too much amino acid for the plant to store."
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Photorespiration burns energy (ATP) and releases fixed CO₂ without yielding sugar or ATP. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_54",
+        "prompt": "54. If you were to engineer a C3 crop (like wheat) to be more drought-resistant, which modification would be most effective?",
+        "format": "MCQ",
+        "options": [
+          "Removing all stomata from the leaves to reduce transpiration.",
+          "Decreasing the rate of photorespiration to save water.",
+          "Making the leaves larger to catch more rain.",
+          "Introducing the PEPCO enzyme and bundle sheath anatomy of C4 plants."
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Converting C3 rice/wheat toward C4 biochemistry (PEP carboxylase + Kranz bundle-sheath anatomy) boosts water-use efficiency and curbs photorespiration. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_55",
+        "prompt": "55. How would the Z-scheme of photosynthesis behave if Photosystem II were disabled by a toxin?",
+        "format": "MCQ",
+        "options": [
+          "The plant would only perform cyclic photophosphorylation using PS I.",
+          "The plant would produce more CO₂ without producing any ATP.",
+          "The plant would start using CO₂ to split water.",
+          "The Calvin cycle would work twice as fast."
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "With PS II blocked, noncyclic electron flow and O₂ evolution cease, leaving only PS I-driven cyclic photophosphorylation for ATP. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_56",
+        "prompt": "56. Which of the following is an example of a homologous structure?",
+        "format": "MCQ",
+        "options": [
+          "Human arm and whale flipper",
+          "Wing of a bird and wing of a mosquito",
+          "Eye of an octopus and eye of a human",
+          "Tail of a fish and tail of a scorpion"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Human arms and whale flippers share common ancestral pentadactyl bone anatomy despite diverging in function. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_57",
+        "prompt": "57. Which theory of the origin of life suggests that life arrived on Earth from outer space in the form of spores?",
+        "format": "MCQ",
+        "options": [
+          "Special Creation",
+          "Spontaneous Generation",
+          "Cosmozoan Theory (Panspermia)",
+          "Biochemical Theory"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "The cosmozoan (panspermia) hypothesis proposes life reached Earth from extraterrestrial spores or microbes. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_58",
+        "prompt": "58. Natural selection leads to evolution:",
+        "format": "MCQ",
+        "options": [
+          "By creating new mutations on demand.",
+          "By ensuring that all individuals in a population survive and reproduce more successfully.",
+          "By allowing individuals with favorable traits to survive and reproduce more successfully.",
+          "By changing the environment to fit the organisms to reproduce more successfully."
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Differential survival and reproduction of individuals with heritable advantageous traits gradually shifts allele frequencies. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_59",
+        "prompt": "59. Scientists use radiometric dating to determine the age of fossils. If a fossil contains a radioactive isotope with a half-life of 10,000 years, and only 25% of the original isotope remains, what is the approximate age of the fossil?",
+        "format": "MCQ",
+        "options": [
+          "10,000 years",
+          "20,000 years",
+          "30,000 years",
+          "40,000 years"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "25% remaining = (½)² = 2 half-lives → 2 × 10,000 = 20,000 years. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_final_course_g12_nat_bio_60",
+        "prompt": "60. In Redi's experiment, why did maggots not appear in the jar covered with cloth?",
+        "format": "MCQ",
+        "options": [
+          "The meat was poisoned.",
+          "Flies could not lay eggs on the meat.",
+          "The meat did not rot.",
+          "Air was completely excluded."
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Fine gauze/cloth allowed air in while physically blocking flies from laying eggs on the meat, disproving spontaneous generation. (Oromia Education Bureau 2018 E.C. G-12 Bio Sem 1).",
+        "topicTag": "Biology 1st Sem Final 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      }
+    ]
+  }
+]

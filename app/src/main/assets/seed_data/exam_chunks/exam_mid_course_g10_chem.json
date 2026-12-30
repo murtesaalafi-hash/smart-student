@@ -1,0 +1,872 @@
+[
+  {
+    "id": "exam_mid_course_g10_chem_chunk_0",
+    "examId": "exam_mid_course_g10_chem",
+    "grade": 10,
+    "stream": "GENERAL",
+    "examType": "MID",
+    "chunkIndex": 0,
+    "questions": [
+      {
+        "id": "exam_mid_course_g10_chem_q1",
+        "prompt": "1. In balancing KMnO₄ + HCl → KCl + MnCl₂ + Cl₂ + H₂O, what is the oxidation number change of manganese?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "+7 → +2 (reduced by 5 electrons)",
+          "+4 → +2 (reduced by 2 electrons)",
+          "0 → +7 (oxidized by 7 electrons)",
+          "+2 → +6 (oxidized by 4 electrons)"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "K=+1, O=−2×4=−8 → Mn=+7; in MnCl₂, Mn=+2.",
+        "topicTag": "Unit 1: Redox",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q2",
+        "prompt": "2. Why does placing an iron nail inside blue aqueous CuSO₄ gradually fade the blue color to pale green?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Fe displaces Cu²⁺ ions, forming pale green FeSO₄ and depositing reddish-brown metallic Cu",
+          "Cu dissolves iron into gaseous hydrogen",
+          "Sulfate freezes out as ice",
+          "Water converts copper into oxygen"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Higher activity iron reduces Cu²⁺ ions out of solution.",
+        "topicTag": "Unit 1: Reaction Types",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q3",
+        "prompt": "3. Which compound exhibits nitrogen in its highest possible oxidation state (+5)?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "HNO₃ (nitric acid)",
+          "NH₃ (ammonia)",
+          "N₂O (laughing gas)",
+          "NO₂ (nitrogen dioxide)"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "In HNO₃: +1 + x + 3(−2) = 0 → x = +5.",
+        "topicTag": "Unit 1: Redox",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q4",
+        "prompt": "4. When 10.0 g of CaCO₃ (M = 100) decomposes completely on strong heating, what volume of CO₂ evolves at STP?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "2.24 L",
+          "22.4 L",
+          "4.48 L",
+          "11.2 L"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "10/100 = 0.10 mol CaCO₃ → 0.10 mol CO₂ × 22.4 L/mol = 2.24 L.",
+        "topicTag": "Unit 1: Stoichiometry",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q5",
+        "prompt": "5. Why is identifying the limiting reactant mandatory before computing theoretical yield?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Product formation stops the instant the limiting reactant runs out regardless of excess reagent remaining",
+          "Excess reactants triple molar mass",
+          "Limiting reactants lower Avogadro's constant",
+          "Equations balance only with excess amounts"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Excess reagent cannot react without its missing stoichiometric partner.",
+        "topicTag": "Unit 1: Stoichiometry",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q6",
+        "prompt": "6. Which pair has the EXACT SAME empirical formula?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "C₂H₄ and C₄H₈ (both CH₂)",
+          "CO and CO₂",
+          "H₂O and H₂O₂",
+          "CH₄ and C₂H₆"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Dividing subscripts of C₂H₄ and C₄H₈ by their GCDs both reduce to CH₂.",
+        "topicTag": "Unit 1: Formulas",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q7",
+        "prompt": "7. What mass of iron metal (Fe = 56) exists inside 160 g of Fe₂O₃ (M = 160)?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "112 g",
+          "56 g",
+          "48 g",
+          "160 g"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "1 mol Fe₂O₃ holds 2 mol Fe = 2 × 56 = 112 g.",
+        "topicTag": "Unit 1: Mole Concept",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q8",
+        "prompt": "8. Why does a 100% pure sample of CH₄ (M=16) weigh less per mole than CO₂ (M=44) yet contain the EXACT same number of molecules?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "One mole always equals 6.02 × 10²³ molecules regardless of individual molecular mass",
+          "CO₂ holds twice Avogadro's number per mole",
+          "CH₄ molecules vanish in air",
+          "Molar volume ignores temperature"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Mole counts particles, just as a dozen bricks weighs more than a dozen feathers.",
+        "topicTag": "Unit 1: Mole Concept",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q9",
+        "prompt": "9. In the reaction 2Mg(s) + O₂(g) → 2MgO(s), which element is oxidized and which is the oxidizing agent?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Mg is oxidized; O₂ is the oxidizing agent",
+          "O₂ is oxidized; Mg is the oxidizing agent",
+          "MgO is oxidized; heat is reduced",
+          "Neither undergoes electron transfer"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Mg loses 2e⁻ (0→+2); O₂ gains electrons (0→−2).",
+        "topicTag": "Unit 1: Redox",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q10",
+        "prompt": "10. If 4 mol Al reacts with 6 mol O₂ (4Al + 3O₂ → 2Al₂O₃), how many moles of O₂ remain unreacted?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "3.0 mol O₂",
+          "0.0 mol O₂",
+          "1.5 mol O₂",
+          "4.0 mol O₂"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "4 mol Al needs only 3 mol O₂, leaving 6 − 3 = 3 mol O₂ in excess.",
+        "topicTag": "Unit 1: Stoichiometry",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q11",
+        "prompt": "11. A student calculates mole ratios of a compound as 1.00 mol P : 2.50 mol O. What empirical formula follows?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "P₂O₅",
+          "PO₂.₅",
+          "PO₃",
+          "P₂O₃"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Multiply fractional 2.50 by 2 to obtain lowest integers: P₂O₅.",
+        "topicTag": "Unit 1: Formulas",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q12",
+        "prompt": "12. Which gas volume occupies the MOST molecules at STP?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "44.8 L of H₂",
+          "22.4 L of O₂",
+          "11.2 L of CO₂",
+          "33.6 L of N₂"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "At STP, volume is directly proportional to moles; 44.8 L holds 2.0 mol (highest).",
+        "topicTag": "Unit 1: Mole Concept",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q13",
+        "prompt": "13. What distinguishes *percent yield* below 100% from violating the Law of Conservation of Mass?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Atoms are NOT destroyed; uncollected product stays behind in side products, spills, or incomplete equilibrium",
+          "Atoms actually disappear inside flasks",
+          "Heat destroys protons",
+          "Balances always weigh wrong"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Mass conservation governs the whole closed system including losses and side reactions.",
+        "topicTag": "Unit 1: Stoichiometry",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q14",
+        "prompt": "14. Which balanced reaction accurately represents thermal decomposition of potassium chlorate?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "2KClO₃ → 2KCl + 3O₂",
+          "KClO₃ → KCl + O₂",
+          "KClO₃ → K + Cl + O₃",
+          "2KCl + O₂ → 2KClO₃"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "2 K, 2 Cl, and 6 O atoms balance identically across both sides.",
+        "topicTag": "Unit 1: Equations",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q15",
+        "prompt": "15. How many total atoms (not molecules) are contained in 1.0 mol of glucose, C₆H₁₂O₆?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "24 × 6.02 × 10²³ atoms",
+          "6 × 6.02 × 10²³ atoms",
+          "1.0 × 6.02 × 10²³ atoms",
+          "12 × 6.02 × 10²³ atoms"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Each glucose molecule has 6 + 12 + 6 = 24 atoms.",
+        "topicTag": "Unit 1: Mole Concept",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q16",
+        "prompt": "16. In the compound Na₂SO₄, what is the oxidation state of Na, S, and O respectively?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "+1, +6, −2",
+          "+2, +4, −2",
+          "+1, +4, −1",
+          "0, +6, −2"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "2(+1) + S + 4(−2) = 0 → S = +6.",
+        "topicTag": "Unit 1: Redox",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q17",
+        "prompt": "17. Why can silver metal (Ag) NOT displace hydrogen gas from dilute HCl?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Silver sits below hydrogen in the reactivity series and cannot reduce H⁺ ions",
+          "HCl contains zero hydrogen atoms",
+          "Silver reacts only with noble gases",
+          "Chloride melts silver instantly"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Only metals above hydrogen liberate H₂ from non-oxidizing dilute acids.",
+        "topicTag": "Unit 1: Reaction Types",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q18",
+        "prompt": "18. In combustion analysis of an organic compound containing C, H, and O, the mass of CO₂ collected directly determines:",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "The mass of carbon present in the original sample",
+          "The exact molar mass of oxygen gas",
+          "The pH of the room",
+          "The atomic number of hydrogen"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "All carbon atoms convert quantitatively into CO₂; all H converts into H₂O.",
+        "topicTag": "Unit 1: Formulas",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q19",
+        "prompt": "19. Which species contains chlorine with oxidation state +3?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "HClO₂",
+          "HCl",
+          "HClO",
+          "HClO₄"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "+1 + Cl + 2(−2) = 0 → Cl = +3.",
+        "topicTag": "Unit 1: Redox",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q20",
+        "prompt": "20. Why does 2.0 mol of gaseous CO₂ occupy roughly 44.8 L at STP whereas 2.0 mol of liquid H₂O occupies only ~0.036 L?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Gas molecules sit vastly farther apart with empty space dominating total volume; liquid molecules pack closely",
+          "Gas atoms weigh 1,000 times more",
+          "Liquid water holds zero protons",
+          "STP applies only to liquids"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Molar volume 22.4 L/mol holds strictly for gases, never condensed solids/liquids.",
+        "topicTag": "Unit 1: Mole Concept",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q21",
+        "prompt": "21. Which coefficient balances O₂ when propane combusts completely: C₃H₈ + __O₂ → 3CO₂ + 4H₂O?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "5",
+          "3",
+          "4",
+          "7"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Products contain (3×2) + 4 = 10 O atoms → 5 O₂ molecules.",
+        "topicTag": "Unit 1: Equations",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q22",
+        "prompt": "22. A chemist mixes AgNO₃(aq) and NaCl(aq), instantly seeing white curdy AgCl(s). Which type of reaction occurred?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Double displacement (precipitation)",
+          "Redox combination",
+          "Thermal decomposition",
+          "Single displacement"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Silver and sodium ions swap chloride/nitrate partners with no ON change.",
+        "topicTag": "Unit 1: Reaction Types",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q23",
+        "prompt": "23. What defines a * spectator ion* in the net ionic equation of AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq)?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Na⁺(aq) and NO₃⁻(aq) remain dissolved unchanged on both sides",
+          "Ag⁺(aq) and Cl⁻(aq) precipitate together",
+          "Water boils off",
+          "AgCl turns back into gas"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Removing spectator ions exposes the true net change: Ag⁺(aq) + Cl⁻(aq) → AgCl(s).",
+        "topicTag": "Unit 1: Equations",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q24",
+        "prompt": "24. If 0.25 mol of a substance weighs 14.0 g, what is its molar mass?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "56.0 g/mol",
+          "3.5 g/mol",
+          "28.0 g/mol",
+          "112.0 g/mol"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "M = m / n = 14.0 / 0.25 = 56.0 g/mol.",
+        "topicTag": "Unit 1: Mole Concept",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q25",
+        "prompt": "25. In the reaction C + 2H₂SO₄ → CO₂ + 2SO₂ + 2H₂O, what happened to carbon and sulfur?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Carbon oxidized (0 → +4); sulfur reduced (+6 → +4)",
+          "Both oxidized simultaneously",
+          "Both stayed unchanged",
+          "Sulfur oxidized to +8"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Hot concentrated sulfuric acid acts as a strong oxidizing agent.",
+        "topicTag": "Unit 1: Redox",
+        "diagramId": null,
+        "contextPassage": null
+      }
+    ]
+  },
+  {
+    "id": "exam_mid_course_g10_chem_chunk_1",
+    "examId": "exam_mid_course_g10_chem",
+    "grade": 10,
+    "stream": "GENERAL",
+    "examType": "MID",
+    "chunkIndex": 1,
+    "questions": [
+      {
+        "id": "exam_mid_course_g10_chem_q26",
+        "prompt": "26. Which sample shows a bright cone of scattered light when a flashlight shines sideways across the beaker?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Starch-in-water colloid or diluted milk",
+          "Pure distilled water",
+          "Clear aqueous NaCl solution",
+          "Transparent ethanol"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Tyndall scattering diagnoses colloidal dispersions (1–1000 nm).",
+        "topicTag": "Unit 2: Colloids",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q27",
+        "prompt": "27. Why do ordinary laboratory filter papers catch mud particles yet fail to separate dissolved salt or milk fat droplets?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Mud particles exceed paper pore size (>1000 nm), while ions (<1 nm) and fine colloids pass straight through",
+          "Salt evaporates upon touching paper",
+          "Paper attracts mud magnetically",
+          "Milk dissolves filter cellulose"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Physical pore exclusion separates suspensions only.",
+        "topicTag": "Unit 2: Mixtures",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q28",
+        "prompt": "28. Which factor causes cold lake water in Ethiopian highlands to hold MORE dissolved oxygen than warm lowland ponds?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Lower temperature reduces gas kinetic energy so O₂ escapes into air less readily",
+          "Highland air contains 80% oxygen",
+          "Warm water freezes oxygen gas",
+          "Lowland fish produce methane instead"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Gas solubility drops monotonically as water warms.",
+        "topicTag": "Unit 2: Solubility",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q29",
+        "prompt": "29. Why does carbon tetrachloride (CCl₄, nonpolar) dissolve grease readily while water cannot?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Grease is nonpolar and bonds via compatible London dispersion forces with CCl₄ ('like dissolves like')",
+          "CCl₄ is strongly ionic",
+          "Water destroys grease atoms",
+          "Grease only dissolves in boiling metals"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Nonpolar solvents match nonpolar solutes energetically.",
+        "topicTag": "Unit 2: Solution Process",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q30",
+        "prompt": "30. What defines an *alloy* such as bronze (Cu + Sn) or brass (Cu + Zn) in solution classification?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "A homogeneous solid solution of metals",
+          "A cloudy liquid emulsion",
+          "A gas-in-solid suspension",
+          "An ionic salt crystal"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Solutions can exist in solid, liquid, or gaseous phases.",
+        "topicTag": "Unit 2: Mixtures",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q31",
+        "prompt": "31. How many moles of solute exist inside 2.0 L of 1.5 M CaCl₂, and how many moles of Cl⁻ ions?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "3.0 mol CaCl₂ and 6.0 mol Cl⁻",
+          "1.5 mol CaCl₂ and 1.5 mol Cl⁻",
+          "3.0 mol CaCl₂ and 3.0 mol Cl⁻",
+          "0.75 mol CaCl₂ and 1.5 mol Cl⁻"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Each formula unit releases 2 Cl⁻ ions upon dissociation.",
+        "topicTag": "Unit 2: Concentration",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q32",
+        "prompt": "32. What total final volume results if 100 mL of 4.0 M NaOH is diluted down to 0.50 M NaOH?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "800 mL",
+          "200 mL",
+          "400 mL",
+          "500 mL"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "V₂ = (4.0 × 100) / 0.50 = 800 mL (add 700 mL water).",
+        "topicTag": "Unit 2: Dilution",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q33",
+        "prompt": "33. Why must a chemist record *solution* volume AFTER dissolving solid NaCl inside a volumetric flask rather than adding solid to 1.00 L of water?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Dissolved solute volume shifts total final volume slightly away from 1.00 L, distorting exact molarity",
+          "Salt freezes water below 0 °C immediately",
+          "Volumetric flasks hold only gases",
+          "Molarity depends only on solute mass"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Fill to the calibration mark after full dissolution for precise M = n/V(solution).",
+        "topicTag": "Unit 2: Concentration",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q34",
+        "prompt": "34. Which particle motion prevents tiny colloidal particles from settling down to the container floor over days?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Brownian motion caused by constant random bombardment from solvent molecules",
+          "Nuclear attraction to glass lids",
+          "Gravity flipping upward",
+          "Magnetic earth poles"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Thermal collisions keep 1–1000 nm particles suspended indefinitely.",
+        "topicTag": "Unit 2: Colloids",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q35",
+        "prompt": "35. In an instant sports heat pack containing supersaturated sodium acetate, clicking a metal disc starts crystallization and releases warmth. The solution changes from:",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Supersaturated metastable state to saturated equilibrium, releasing exothermic heat",
+          "Unsaturated to gaseous plasma",
+          "Suspension to colloidal foam",
+          "Dilute to frozen ice"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Exothermic crystallization dumps latent energy safely as heat.",
+        "topicTag": "Unit 2: Solubility",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q36",
+        "prompt": "36. What happens to the molarity of 1.0 L of aqueous sugar solution when left uncovered so half the water evaporates?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Molarity doubles (2× original) because solute moles remain constant in half the volume",
+          "Molarity halves",
+          "Molarity drops to zero",
+          "Sugar evaporates along with water"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "M₁V₁ = M₂V₂ works in reverse during evaporation.",
+        "topicTag": "Unit 2: Concentration",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q37",
+        "prompt": "37. Which concentration measurement is standardly printed on municipal drinking-water lab reports for trace lead or fluoride?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Parts per million (ppm) or ppb",
+          "Kilograms per milliliter",
+          "Moles per cubic kilometer",
+          "Percent volume only"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Trace toxicants require millionth/billionth precision scales.",
+        "topicTag": "Unit 2: Concentration",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q38",
+        "prompt": "38. How many grams of water must be added to 20 g of table sugar to make a 10% (m/m) sugar solution?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "180 g water (total 200 g solution)",
+          "200 g water (total 220 g solution)",
+          "100 g water",
+          "80 g water"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "20 / (20 + m_water) = 0.10 → total = 200 g → m_water = 180 g.",
+        "topicTag": "Unit 2: Concentration",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q39",
+        "prompt": "39. Why is *molality* rather than *molarity* chosen when studying boiling-point elevation or freezing-point depression?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Extreme temperature shifts alter liquid volume (changing M) while keeping solvent mass (m) exact",
+          "Molality measures pressure instead of moles",
+          "Molarity ignores solutes completely",
+          "Freezing stops mass from existing"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Colligative formulas rely on temperature-invariant molality.",
+        "topicTag": "Unit 2: Concentration",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q40",
+        "prompt": "40. What is the approximate mole fraction of water in a mixture of 0.5 mol NaCl dissolved in 9.5 mol H₂O?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "0.95",
+          "0.05",
+          "0.50",
+          "1.00"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "χ_water = 9.5 / (0.5 + 9.5) = 0.95.",
+        "topicTag": "Unit 2: Concentration",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q41",
+        "prompt": "41. If 25.0 mL of 0.40 M H₂SO₄ is diluted to 250 mL total, what is the new molarity?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "0.040 M",
+          "0.40 M",
+          "4.0 M",
+          "0.10 M"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Tenfold volume increase yields tenfold lower concentration.",
+        "topicTag": "Unit 2: Dilution",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q42",
+        "prompt": "42. Why does crushing a rock salt crystal into fine table salt speed dissolving WITHOUT changing its maximum solubility in water?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Surface area multiplies contact rate (kinetics) while thermodynamic equilibrium saturation limit depends only on T",
+          "Fine salt contains fewer ions",
+          "Crushing changes ionic bonds into covalent",
+          "Water boils around fine salt"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Kinetics governs speed; thermodynamics governs saturation limit.",
+        "topicTag": "Unit 2: Solubility",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q43",
+        "prompt": "43. When a diver ascends too rapidly from deep ocean pressure, painful 'bends' occur because:",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Sudden drop in water pressure reduces solubility of dissolved blood N₂, forming gas bubbles per Henry's Law",
+          "Body temperature jumps to 100 °C",
+          "Oxygen solidifies inside veins",
+          "Salt precipitates out of lungs"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Gradual decompression lets excess N₂ exhale smoothly.",
+        "topicTag": "Unit 2: Solubility",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q44",
+        "prompt": "44. Which chemical mixture represents a classic *liquid-in-liquid emulsion* colloid?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Milk (butterfat droplets dispersed in water) or mayonnaise",
+          "Salt dissolved in tea",
+          "Air inside a balloon",
+          "Sand resting at a lake floor"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Emulsifiers stabilize tiny immiscible liquid droplets.",
+        "topicTag": "Unit 2: Colloids",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q45",
+        "prompt": "45. How many grams of H₂SO₄ (M = 98 g/mol) sit inside 500 mL of 2.0 M H₂SO₄?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "98 g",
+          "49 g",
+          "196 g",
+          "24.5 g"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "n = 2.0 × 0.50 = 1.0 mol × 98 g/mol = 98 g.",
+        "topicTag": "Unit 2: Concentration",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q46",
+        "prompt": "46. When adding ethanol (polar, H-bonding) to water, the two liquids form one clear uniform phase because they are:",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Miscible in all proportions",
+          "Immiscible",
+          "A suspension",
+          "An ionic crystal"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Compatible OH hydrogen bonding unites ethanol and water seamlessly.",
+        "topicTag": "Unit 2: Solution Process",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q47",
+        "prompt": "47. Which solution dissolves the MOST ions per liter of water?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "0.5 M AlCl₃ (yields 2.0 M total ions)",
+          "0.5 M NaCl (yields 1.0 M ions)",
+          "0.5 M glucose (0 M ions, molecular)",
+          "0.5 M CaCl₂ (yields 1.5 M ions)"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Each AlCl₃ dissociates into 1 Al³⁺ + 3 Cl⁻ = 4 ions × 0.5 = 2.0 M.",
+        "topicTag": "Unit 2: Concentration",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q48",
+        "prompt": "48. In the exothermic enthalpy balance for dissolving NaOH in water, why does the beaker get noticeably hot?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Released hydration energy exceeds the lattice energy needed to pull Na⁺ and OH⁻ apart",
+          "Water spontaneously decomposes into steam",
+          "Air molecules freeze on glass",
+          "Lattice energy is zero always"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Net negative ΔH_soln releases excess heat to the water.",
+        "topicTag": "Unit 2: Solution Process",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q49",
+        "prompt": "49. Which statement accurately describes the **solvent** inside a 70% ethanol / 30% water rubbing alcohol bottle?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Ethanol is the solvent because it is the component present in the larger amount",
+          "Water is always the solvent even at 0.1%",
+          "Both are gases",
+          "Rubbing alcohol is a suspension"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "By convention, the component in greater proportion is defined as the solvent.",
+        "topicTag": "Unit 2: Mixtures",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_chem_q50",
+        "prompt": "50. What mass of AgCl (M = 143.5) precipitates when 100 mL of 0.20 M AgNO₃ reacts with excess NaCl?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "2.87 g",
+          "14.35 g",
+          "1.44 g",
+          "28.7 g"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "n(AgNO₃) = 0.20 × 0.10 = 0.020 mol → 0.020 × 143.5 = 2.87 g.",
+        "topicTag": "Unit 2: Stoichiometry",
+        "diagramId": null,
+        "contextPassage": null
+      }
+    ]
+  }
+]

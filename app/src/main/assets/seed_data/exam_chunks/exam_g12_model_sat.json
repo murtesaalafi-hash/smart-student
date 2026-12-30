@@ -1,0 +1,1086 @@
+[
+  {
+    "id": "exam_g12_model_sat_chunk_0",
+    "examId": "exam_g12_model_sat",
+    "grade": 12,
+    "stream": null,
+    "examType": "MODEL",
+    "chunkIndex": 0,
+    "questions": [
+      {
+        "id": "q_exam_g12_model_sat_1",
+        "prompt": "1. ANARCHY : DISORDER",
+        "format": "MCQ",
+        "options": [
+          "accurate : precise",
+          "war : peace",
+          "ancestor : descendant",
+          "concerned : indifferent"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Anarchy is a synonym for disorder, just as accurate is a synonym for precise.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_sat_2",
+        "prompt": "2. PROLIFERATE : NUMBER",
+        "format": "MCQ",
+        "options": [
+          "climb : flight",
+          "redirect : heading",
+          "turn : elasticity",
+          "expand : volume"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "To proliferate is to increase in number; to expand is to increase in volume.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_sat_3",
+        "prompt": "3. BANDAGE : WOUND",
+        "format": "MCQ",
+        "options": [
+          "collar : dog",
+          "stamp : envelope",
+          "gloves : hands",
+          "cast : fracture"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "A bandage is used to cover and heal a wound; a cast is used to immobilize and heal a fracture.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_sat_4",
+        "prompt": "4. HARMONIZE : VOICES",
+        "format": "MCQ",
+        "options": [
+          "realize : dreams",
+          "synchronize : movements",
+          "remit : payments",
+          "prolong : intervals"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Harmonizing coordinates voices together; synchronizing coordinates movements together.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_sat_5",
+        "prompt": "5. LUMBER : ELEPHANT",
+        "format": "MCQ",
+        "options": [
+          "soar : eagle",
+          "scamper : mice",
+          "dive : sea",
+          "waddle : duck"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "To lumber is the characteristic heavy, awkward gait of an elephant; to waddle is the characteristic rocking gait of a duck.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_sat_6",
+        "prompt": "6. Choose the word most nearly OPPOSITE in meaning to: INDULGENCE",
+        "format": "MCQ",
+        "options": [
+          "austerity",
+          "leniency",
+          "forbearance",
+          "luxury"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Indulgence means giving in to desires or luxury; its antonym is austerity (strict self-denial and simplicity).",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_sat_7",
+        "prompt": "7. Choose the word most nearly OPPOSITE in meaning to: TACITURN",
+        "format": "MCQ",
+        "options": [
+          "reserved",
+          "reticent",
+          "silent",
+          "chatty"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Taciturn means habitually silent or uncommunicative; its opposite is chatty (talkative).",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_sat_8",
+        "prompt": "8. Choose the word most nearly OPPOSITE in meaning to: PREHENSION",
+        "format": "MCQ",
+        "options": [
+          "grasp",
+          "clutch",
+          "hold",
+          "confusion"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Prehension means grasping physically or mentally (understanding); its opposite among the choices is confusion.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_sat_9",
+        "prompt": "9. Choose the word most nearly SIMILAR in meaning to: CONCILIATE",
+        "format": "MCQ",
+        "options": [
+          "pacify",
+          "provoke",
+          "irritate",
+          "antagonize"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "To conciliate means to stop someone from being angry or to placate/pacify them.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_sat_10",
+        "prompt": "10. Choose the word most nearly SIMILAR in meaning to: PROCRASTINATE",
+        "format": "MCQ",
+        "options": [
+          "advance",
+          "expedite",
+          "hasten",
+          "defer"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "To procrastinate means to delay or put off doing something; defer is its synonym.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_sat_11",
+        "prompt": "11. Choose the word most nearly SIMILAR in meaning to: PRUDENT",
+        "format": "MCQ",
+        "options": [
+          "reckless",
+          "impulsive",
+          "futile",
+          "judicious"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Prudent means showing careful judgment and foresight, which matches judicious.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_sat_12",
+        "prompt": "12. _____ of human missions to Mars must address whether, in the long term, missions up there are likely to _____ any of the problems down here.",
+        "format": "MCQ",
+        "options": [
+          "Champions / reconcile",
+          "Proponent / placate",
+          "Advocates / mitigate",
+          "Accomplices / assuage"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Advocates (supporters) must address whether Mars missions will mitigate (lessen) Earth's problems.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_sat_13",
+        "prompt": "13. To determine whether someone is emotionally committed to a relationship, guaranteeing the _____ of his promises, one should _____ how he thinks: whether he holds your interests sacred or constantly weighs them against the profits to be made by selling you out.",
+        "format": "MCQ",
+        "options": [
+          "maxim / contrive",
+          "rectitude / assume",
+          "veracity / ascertain",
+          "candour / corroborate"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Veracity means truthfulness (of promises), and ascertain means to find out for certain (how he thinks).",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_sat_14",
+        "prompt": "14. For centuries, the seven islands of Mumbai came under the control of successive _____ empires before being _____ to the Portuguese and subsequently to the British East India Company.",
+        "format": "MCQ",
+        "options": [
+          "indigenous / ceded",
+          "primeval / seceded",
+          "inherent / conceded",
+          "autochthonous / receded"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Indigenous means native/local empires, and ceded means formally handed over/surrendered territory.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_sat_15",
+        "prompt": "15. In paragraph 1, why does the author include 'Walruses are known to adopt orphaned members of the same species'?",
+        "format": "MCQ",
+        "options": [
+          "To imply that walruses sometimes adopt members of other species.",
+          "To identify a species with unique parenting habits.",
+          "To indicate the large numbers of orphaned walruses.",
+          "To provide an example of altruism in the animal kingdom."
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Paragraph 1 lists several species (insects, spiders, birds, walruses, dogs, dolphins, bonobos) as concrete examples of altruism.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Altruism in Various Species\n\nInstances of altruism are widespread in the animal kingdom, especially among species with cooperative social structures. For example, in insect colonies, non-reproductive bee and ant workers devote their entire lives to enhance the reproductive capacity of their queens. Ethnologists define altruistic behavior as any action that improves the fitness of the beneficiary while at the same time reducing the fitness of the actor. An extreme case would be that of certain species of the Stegodyphus spider. Briefly after giving birth, the mother is eaten by her offspring. In other examples, a variety of bird species rely on the assistance of helper birds in raising their young. Walruses are known to adopt orphaned members of the same species. Likewise, dogs commonly adopt orphaned cats and, in some instances, tigers. Dolphins care for wounded animals by swimming underneath them for extended periods, while intermittently raising them to the surface to facilitate breathing. Similarly, bonobos, a type of chimpanzee, commonly provide assistance to injured kin.\n\nBy definition, altruism reduces an animal's chances for survival. Therefore, it would seem to contradict Darwin's theory of evolution and natural selection, which includes the axiom: the survival of the fittest. This puzzle has led researchers to propose a number of reasons for the prevalence of altruism in such a wide variety of species.\n\nFirst, Darwin himself proposed that the mechanism of natural selection need not take place on an individual scale but could, instead, relate to group selection. In this way, altruism could be explained as evolutionarily advantageous. For instance, a species containing altruists who sacrifice their own needs for the welfare of the group may have a survival advantage over a group consisting solely of self-serving animals. Whereas individual altruists may have less reproductive success than their selfish cohorts, their groups as an entity will fare better than one containing no altruists. Accordingly, groups with altruists would be naturally selected as fitter, and those without altruism would become extinct.\n\nSecond, recent research has highlighted the fact that altruism is hardwired into the primitive brain. Specifically, in experiments employing brain-imaging data, altruism has been found to activate the mesolimbic reward pathway, which responds positively to such stimuli as food and sex. In other words, altruistic acts activate the pleasure centers of the brain. Furthermore, altruistic behavior stimulates related brain regions responsible for social attachment and bonding. It seems therefore that the tenet 'it is better to give than to receive' has a neurological basis."
+      },
+      {
+        "id": "q_exam_g12_model_sat_16",
+        "prompt": "16. The author includes 'similarly' in paragraph 1 in order to:",
+        "format": "MCQ",
+        "options": [
+          "draw a conclusion similar to the previous statement.",
+          "give a reason similar to the one just given.",
+          "make a comparison between dolphins and bonobos.",
+          "emphasize that bonobos can swim under some circumstances."
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Dolphins help wounded animals, and 'similarly' compares that caring behavior to bonobos assisting injured kin.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Altruism in Various Species\n\nInstances of altruism are widespread in the animal kingdom, especially among species with cooperative social structures. For example, in insect colonies, non-reproductive bee and ant workers devote their entire lives to enhance the reproductive capacity of their queens. Ethnologists define altruistic behavior as any action that improves the fitness of the beneficiary while at the same time reducing the fitness of the actor. An extreme case would be that of certain species of the Stegodyphus spider. Briefly after giving birth, the mother is eaten by her offspring. In other examples, a variety of bird species rely on the assistance of helper birds in raising their young. Walruses are known to adopt orphaned members of the same species. Likewise, dogs commonly adopt orphaned cats and, in some instances, tigers. Dolphins care for wounded animals by swimming underneath them for extended periods, while intermittently raising them to the surface to facilitate breathing. Similarly, bonobos, a type of chimpanzee, commonly provide assistance to injured kin.\n\nBy definition, altruism reduces an animal's chances for survival. Therefore, it would seem to contradict Darwin's theory of evolution and natural selection, which includes the axiom: the survival of the fittest. This puzzle has led researchers to propose a number of reasons for the prevalence of altruism in such a wide variety of species.\n\nFirst, Darwin himself proposed that the mechanism of natural selection need not take place on an individual scale but could, instead, relate to group selection. In this way, altruism could be explained as evolutionarily advantageous. For instance, a species containing altruists who sacrifice their own needs for the welfare of the group may have a survival advantage over a group consisting solely of self-serving animals. Whereas individual altruists may have less reproductive success than their selfish cohorts, their groups as an entity will fare better than one containing no altruists. Accordingly, groups with altruists would be naturally selected as fitter, and those without altruism would become extinct.\n\nSecond, recent research has highlighted the fact that altruism is hardwired into the primitive brain. Specifically, in experiments employing brain-imaging data, altruism has been found to activate the mesolimbic reward pathway, which responds positively to such stimuli as food and sex. In other words, altruistic acts activate the pleasure centers of the brain. Furthermore, altruistic behavior stimulates related brain regions responsible for social attachment and bonding. It seems therefore that the tenet 'it is better to give than to receive' has a neurological basis."
+      },
+      {
+        "id": "q_exam_g12_model_sat_17",
+        "prompt": "17. In paragraph 2, why does the author include 'the survival of the fittest'?",
+        "format": "MCQ",
+        "options": [
+          "To define the term axiom.",
+          "To highlight the inconsistency between Darwin's theory and the definition of altruism.",
+          "To demonstrate how Darwin's Theory of Evolution includes the concept of altruism.",
+          "To explain the puzzle behind Darwin's Theory of Evolution."
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Because altruism reduces the actor's own survival chances, it appears to contradict 'survival of the fittest' in Darwin's theory.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Altruism in Various Species\n\nInstances of altruism are widespread in the animal kingdom, especially among species with cooperative social structures. For example, in insect colonies, non-reproductive bee and ant workers devote their entire lives to enhance the reproductive capacity of their queens. Ethnologists define altruistic behavior as any action that improves the fitness of the beneficiary while at the same time reducing the fitness of the actor. An extreme case would be that of certain species of the Stegodyphus spider. Briefly after giving birth, the mother is eaten by her offspring. In other examples, a variety of bird species rely on the assistance of helper birds in raising their young. Walruses are known to adopt orphaned members of the same species. Likewise, dogs commonly adopt orphaned cats and, in some instances, tigers. Dolphins care for wounded animals by swimming underneath them for extended periods, while intermittently raising them to the surface to facilitate breathing. Similarly, bonobos, a type of chimpanzee, commonly provide assistance to injured kin.\n\nBy definition, altruism reduces an animal's chances for survival. Therefore, it would seem to contradict Darwin's theory of evolution and natural selection, which includes the axiom: the survival of the fittest. This puzzle has led researchers to propose a number of reasons for the prevalence of altruism in such a wide variety of species.\n\nFirst, Darwin himself proposed that the mechanism of natural selection need not take place on an individual scale but could, instead, relate to group selection. In this way, altruism could be explained as evolutionarily advantageous. For instance, a species containing altruists who sacrifice their own needs for the welfare of the group may have a survival advantage over a group consisting solely of self-serving animals. Whereas individual altruists may have less reproductive success than their selfish cohorts, their groups as an entity will fare better than one containing no altruists. Accordingly, groups with altruists would be naturally selected as fitter, and those without altruism would become extinct.\n\nSecond, recent research has highlighted the fact that altruism is hardwired into the primitive brain. Specifically, in experiments employing brain-imaging data, altruism has been found to activate the mesolimbic reward pathway, which responds positively to such stimuli as food and sex. In other words, altruistic acts activate the pleasure centers of the brain. Furthermore, altruistic behavior stimulates related brain regions responsible for social attachment and bonding. It seems therefore that the tenet 'it is better to give than to receive' has a neurological basis."
+      },
+      {
+        "id": "q_exam_g12_model_sat_18",
+        "prompt": "18. The author mentions 'a number of reasons' in paragraph 2 in order to:",
+        "format": "MCQ",
+        "options": [
+          "illustrate the complexity of the puzzle.",
+          "make a prediction about the solution of the puzzle.",
+          "provide concrete evidence regarding the prevalence of altruism.",
+          "signal the organization of the rest of the passage."
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Mentioning 'a number of reasons' previews paragraphs 3 and 4, which begin with 'First...' and 'Second...'.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Altruism in Various Species\n\nInstances of altruism are widespread in the animal kingdom, especially among species with cooperative social structures. For example, in insect colonies, non-reproductive bee and ant workers devote their entire lives to enhance the reproductive capacity of their queens. Ethnologists define altruistic behavior as any action that improves the fitness of the beneficiary while at the same time reducing the fitness of the actor. An extreme case would be that of certain species of the Stegodyphus spider. Briefly after giving birth, the mother is eaten by her offspring. In other examples, a variety of bird species rely on the assistance of helper birds in raising their young. Walruses are known to adopt orphaned members of the same species. Likewise, dogs commonly adopt orphaned cats and, in some instances, tigers. Dolphins care for wounded animals by swimming underneath them for extended periods, while intermittently raising them to the surface to facilitate breathing. Similarly, bonobos, a type of chimpanzee, commonly provide assistance to injured kin.\n\nBy definition, altruism reduces an animal's chances for survival. Therefore, it would seem to contradict Darwin's theory of evolution and natural selection, which includes the axiom: the survival of the fittest. This puzzle has led researchers to propose a number of reasons for the prevalence of altruism in such a wide variety of species.\n\nFirst, Darwin himself proposed that the mechanism of natural selection need not take place on an individual scale but could, instead, relate to group selection. In this way, altruism could be explained as evolutionarily advantageous. For instance, a species containing altruists who sacrifice their own needs for the welfare of the group may have a survival advantage over a group consisting solely of self-serving animals. Whereas individual altruists may have less reproductive success than their selfish cohorts, their groups as an entity will fare better than one containing no altruists. Accordingly, groups with altruists would be naturally selected as fitter, and those without altruism would become extinct.\n\nSecond, recent research has highlighted the fact that altruism is hardwired into the primitive brain. Specifically, in experiments employing brain-imaging data, altruism has been found to activate the mesolimbic reward pathway, which responds positively to such stimuli as food and sex. In other words, altruistic acts activate the pleasure centers of the brain. Furthermore, altruistic behavior stimulates related brain regions responsible for social attachment and bonding. It seems therefore that the tenet 'it is better to give than to receive' has a neurological basis."
+      },
+      {
+        "id": "q_exam_g12_model_sat_19",
+        "prompt": "19. In paragraph 3, why does the author include 'In this way, altruism could be explained as evolutionarily advantageous'?",
+        "format": "MCQ",
+        "options": [
+          "To compare the mechanism of natural selection with the theory of evolution.",
+          "To give an example of natural selection and why it is evolutionarily beneficial.",
+          "To explain that altruism makes sense according to Darwin's theory if natural selection happens on a group basis.",
+          "To state an opinion regarding altruism on an individual or group scale and Darwin's Theory of Evolution."
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "The sentence links Darwin's group-selection idea directly to explaining how altruism can confer an evolutionary advantage.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Altruism in Various Species\n\nInstances of altruism are widespread in the animal kingdom, especially among species with cooperative social structures. For example, in insect colonies, non-reproductive bee and ant workers devote their entire lives to enhance the reproductive capacity of their queens. Ethnologists define altruistic behavior as any action that improves the fitness of the beneficiary while at the same time reducing the fitness of the actor. An extreme case would be that of certain species of the Stegodyphus spider. Briefly after giving birth, the mother is eaten by her offspring. In other examples, a variety of bird species rely on the assistance of helper birds in raising their young. Walruses are known to adopt orphaned members of the same species. Likewise, dogs commonly adopt orphaned cats and, in some instances, tigers. Dolphins care for wounded animals by swimming underneath them for extended periods, while intermittently raising them to the surface to facilitate breathing. Similarly, bonobos, a type of chimpanzee, commonly provide assistance to injured kin.\n\nBy definition, altruism reduces an animal's chances for survival. Therefore, it would seem to contradict Darwin's theory of evolution and natural selection, which includes the axiom: the survival of the fittest. This puzzle has led researchers to propose a number of reasons for the prevalence of altruism in such a wide variety of species.\n\nFirst, Darwin himself proposed that the mechanism of natural selection need not take place on an individual scale but could, instead, relate to group selection. In this way, altruism could be explained as evolutionarily advantageous. For instance, a species containing altruists who sacrifice their own needs for the welfare of the group may have a survival advantage over a group consisting solely of self-serving animals. Whereas individual altruists may have less reproductive success than their selfish cohorts, their groups as an entity will fare better than one containing no altruists. Accordingly, groups with altruists would be naturally selected as fitter, and those without altruism would become extinct.\n\nSecond, recent research has highlighted the fact that altruism is hardwired into the primitive brain. Specifically, in experiments employing brain-imaging data, altruism has been found to activate the mesolimbic reward pathway, which responds positively to such stimuli as food and sex. In other words, altruistic acts activate the pleasure centers of the brain. Furthermore, altruistic behavior stimulates related brain regions responsible for social attachment and bonding. It seems therefore that the tenet 'it is better to give than to receive' has a neurological basis."
+      },
+      {
+        "id": "q_exam_g12_model_sat_20",
+        "prompt": "20. The author mentions 'the pleasure centers of the brain' in paragraph 4 in order to:",
+        "format": "MCQ",
+        "options": [
+          "explain stimuli such as food and sex.",
+          "restate 'the mesolimbic reward pathway' in layman's terms.",
+          "introduce a reason why altruism is important.",
+          "identify the brain regions responsible for social bonding."
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Preceded by 'In other words', the phrase paraphrases the technical term 'mesolimbic reward pathway' in plain language.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Altruism in Various Species\n\nInstances of altruism are widespread in the animal kingdom, especially among species with cooperative social structures. For example, in insect colonies, non-reproductive bee and ant workers devote their entire lives to enhance the reproductive capacity of their queens. Ethnologists define altruistic behavior as any action that improves the fitness of the beneficiary while at the same time reducing the fitness of the actor. An extreme case would be that of certain species of the Stegodyphus spider. Briefly after giving birth, the mother is eaten by her offspring. In other examples, a variety of bird species rely on the assistance of helper birds in raising their young. Walruses are known to adopt orphaned members of the same species. Likewise, dogs commonly adopt orphaned cats and, in some instances, tigers. Dolphins care for wounded animals by swimming underneath them for extended periods, while intermittently raising them to the surface to facilitate breathing. Similarly, bonobos, a type of chimpanzee, commonly provide assistance to injured kin.\n\nBy definition, altruism reduces an animal's chances for survival. Therefore, it would seem to contradict Darwin's theory of evolution and natural selection, which includes the axiom: the survival of the fittest. This puzzle has led researchers to propose a number of reasons for the prevalence of altruism in such a wide variety of species.\n\nFirst, Darwin himself proposed that the mechanism of natural selection need not take place on an individual scale but could, instead, relate to group selection. In this way, altruism could be explained as evolutionarily advantageous. For instance, a species containing altruists who sacrifice their own needs for the welfare of the group may have a survival advantage over a group consisting solely of self-serving animals. Whereas individual altruists may have less reproductive success than their selfish cohorts, their groups as an entity will fare better than one containing no altruists. Accordingly, groups with altruists would be naturally selected as fitter, and those without altruism would become extinct.\n\nSecond, recent research has highlighted the fact that altruism is hardwired into the primitive brain. Specifically, in experiments employing brain-imaging data, altruism has been found to activate the mesolimbic reward pathway, which responds positively to such stimuli as food and sex. In other words, altruistic acts activate the pleasure centers of the brain. Furthermore, altruistic behavior stimulates related brain regions responsible for social attachment and bonding. It seems therefore that the tenet 'it is better to give than to receive' has a neurological basis."
+      },
+      {
+        "id": "q_exam_g12_model_sat_21",
+        "prompt": "21. What is the author's purpose in paragraph 4?",
+        "format": "MCQ",
+        "options": [
+          "To relate Darwin's theory with recent brain research.",
+          "To contrast two different ways of explaining altruism.",
+          "To give a second example of how altruism affects the brain.",
+          "To provide another reason why altruism is a common phenomenon."
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Paragraph 4 introduces the 'Second' explanation for the prevalence of altruism across species: its neurological reward basis.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Altruism in Various Species\n\nInstances of altruism are widespread in the animal kingdom, especially among species with cooperative social structures. For example, in insect colonies, non-reproductive bee and ant workers devote their entire lives to enhance the reproductive capacity of their queens. Ethnologists define altruistic behavior as any action that improves the fitness of the beneficiary while at the same time reducing the fitness of the actor. An extreme case would be that of certain species of the Stegodyphus spider. Briefly after giving birth, the mother is eaten by her offspring. In other examples, a variety of bird species rely on the assistance of helper birds in raising their young. Walruses are known to adopt orphaned members of the same species. Likewise, dogs commonly adopt orphaned cats and, in some instances, tigers. Dolphins care for wounded animals by swimming underneath them for extended periods, while intermittently raising them to the surface to facilitate breathing. Similarly, bonobos, a type of chimpanzee, commonly provide assistance to injured kin.\n\nBy definition, altruism reduces an animal's chances for survival. Therefore, it would seem to contradict Darwin's theory of evolution and natural selection, which includes the axiom: the survival of the fittest. This puzzle has led researchers to propose a number of reasons for the prevalence of altruism in such a wide variety of species.\n\nFirst, Darwin himself proposed that the mechanism of natural selection need not take place on an individual scale but could, instead, relate to group selection. In this way, altruism could be explained as evolutionarily advantageous. For instance, a species containing altruists who sacrifice their own needs for the welfare of the group may have a survival advantage over a group consisting solely of self-serving animals. Whereas individual altruists may have less reproductive success than their selfish cohorts, their groups as an entity will fare better than one containing no altruists. Accordingly, groups with altruists would be naturally selected as fitter, and those without altruism would become extinct.\n\nSecond, recent research has highlighted the fact that altruism is hardwired into the primitive brain. Specifically, in experiments employing brain-imaging data, altruism has been found to activate the mesolimbic reward pathway, which responds positively to such stimuli as food and sex. In other words, altruistic acts activate the pleasure centers of the brain. Furthermore, altruistic behavior stimulates related brain regions responsible for social attachment and bonding. It seems therefore that the tenet 'it is better to give than to receive' has a neurological basis."
+      },
+      {
+        "id": "q_exam_g12_model_sat_22",
+        "prompt": "22. The word 'beneficiary' in paragraph 1 means:",
+        "format": "MCQ",
+        "options": [
+          "consisting",
+          "recipient",
+          "sacrifice",
+          "indispensable"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "A beneficiary is the one who receives the benefit or advantage of an action — a recipient.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Altruism in Various Species\n\nInstances of altruism are widespread in the animal kingdom, especially among species with cooperative social structures. For example, in insect colonies, non-reproductive bee and ant workers devote their entire lives to enhance the reproductive capacity of their queens. Ethnologists define altruistic behavior as any action that improves the fitness of the beneficiary while at the same time reducing the fitness of the actor. An extreme case would be that of certain species of the Stegodyphus spider. Briefly after giving birth, the mother is eaten by her offspring. In other examples, a variety of bird species rely on the assistance of helper birds in raising their young. Walruses are known to adopt orphaned members of the same species. Likewise, dogs commonly adopt orphaned cats and, in some instances, tigers. Dolphins care for wounded animals by swimming underneath them for extended periods, while intermittently raising them to the surface to facilitate breathing. Similarly, bonobos, a type of chimpanzee, commonly provide assistance to injured kin.\n\nBy definition, altruism reduces an animal's chances for survival. Therefore, it would seem to contradict Darwin's theory of evolution and natural selection, which includes the axiom: the survival of the fittest. This puzzle has led researchers to propose a number of reasons for the prevalence of altruism in such a wide variety of species.\n\nFirst, Darwin himself proposed that the mechanism of natural selection need not take place on an individual scale but could, instead, relate to group selection. In this way, altruism could be explained as evolutionarily advantageous. For instance, a species containing altruists who sacrifice their own needs for the welfare of the group may have a survival advantage over a group consisting solely of self-serving animals. Whereas individual altruists may have less reproductive success than their selfish cohorts, their groups as an entity will fare better than one containing no altruists. Accordingly, groups with altruists would be naturally selected as fitter, and those without altruism would become extinct.\n\nSecond, recent research has highlighted the fact that altruism is hardwired into the primitive brain. Specifically, in experiments employing brain-imaging data, altruism has been found to activate the mesolimbic reward pathway, which responds positively to such stimuli as food and sex. In other words, altruistic acts activate the pleasure centers of the brain. Furthermore, altruistic behavior stimulates related brain regions responsible for social attachment and bonding. It seems therefore that the tenet 'it is better to give than to receive' has a neurological basis."
+      },
+      {
+        "id": "q_exam_g12_model_sat_23",
+        "prompt": "23. The word 'axiom' in paragraph 2 means:",
+        "format": "MCQ",
+        "options": [
+          "devote",
+          "written",
+          "contradict",
+          "principle"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "An axiom is an established, accepted truth or fundamental principle.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Altruism in Various Species\n\nInstances of altruism are widespread in the animal kingdom, especially among species with cooperative social structures. For example, in insect colonies, non-reproductive bee and ant workers devote their entire lives to enhance the reproductive capacity of their queens. Ethnologists define altruistic behavior as any action that improves the fitness of the beneficiary while at the same time reducing the fitness of the actor. An extreme case would be that of certain species of the Stegodyphus spider. Briefly after giving birth, the mother is eaten by her offspring. In other examples, a variety of bird species rely on the assistance of helper birds in raising their young. Walruses are known to adopt orphaned members of the same species. Likewise, dogs commonly adopt orphaned cats and, in some instances, tigers. Dolphins care for wounded animals by swimming underneath them for extended periods, while intermittently raising them to the surface to facilitate breathing. Similarly, bonobos, a type of chimpanzee, commonly provide assistance to injured kin.\n\nBy definition, altruism reduces an animal's chances for survival. Therefore, it would seem to contradict Darwin's theory of evolution and natural selection, which includes the axiom: the survival of the fittest. This puzzle has led researchers to propose a number of reasons for the prevalence of altruism in such a wide variety of species.\n\nFirst, Darwin himself proposed that the mechanism of natural selection need not take place on an individual scale but could, instead, relate to group selection. In this way, altruism could be explained as evolutionarily advantageous. For instance, a species containing altruists who sacrifice their own needs for the welfare of the group may have a survival advantage over a group consisting solely of self-serving animals. Whereas individual altruists may have less reproductive success than their selfish cohorts, their groups as an entity will fare better than one containing no altruists. Accordingly, groups with altruists would be naturally selected as fitter, and those without altruism would become extinct.\n\nSecond, recent research has highlighted the fact that altruism is hardwired into the primitive brain. Specifically, in experiments employing brain-imaging data, altruism has been found to activate the mesolimbic reward pathway, which responds positively to such stimuli as food and sex. In other words, altruistic acts activate the pleasure centers of the brain. Furthermore, altruistic behavior stimulates related brain regions responsible for social attachment and bonding. It seems therefore that the tenet 'it is better to give than to receive' has a neurological basis."
+      },
+      {
+        "id": "q_exam_g12_model_sat_24",
+        "prompt": "24. The word 'entity' in paragraph 3 means:",
+        "format": "MCQ",
+        "options": [
+          "fit",
+          "rely",
+          "unit",
+          "instance"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Referring to 'their groups as an entity', the word means a single, distinct whole or unit.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Altruism in Various Species\n\nInstances of altruism are widespread in the animal kingdom, especially among species with cooperative social structures. For example, in insect colonies, non-reproductive bee and ant workers devote their entire lives to enhance the reproductive capacity of their queens. Ethnologists define altruistic behavior as any action that improves the fitness of the beneficiary while at the same time reducing the fitness of the actor. An extreme case would be that of certain species of the Stegodyphus spider. Briefly after giving birth, the mother is eaten by her offspring. In other examples, a variety of bird species rely on the assistance of helper birds in raising their young. Walruses are known to adopt orphaned members of the same species. Likewise, dogs commonly adopt orphaned cats and, in some instances, tigers. Dolphins care for wounded animals by swimming underneath them for extended periods, while intermittently raising them to the surface to facilitate breathing. Similarly, bonobos, a type of chimpanzee, commonly provide assistance to injured kin.\n\nBy definition, altruism reduces an animal's chances for survival. Therefore, it would seem to contradict Darwin's theory of evolution and natural selection, which includes the axiom: the survival of the fittest. This puzzle has led researchers to propose a number of reasons for the prevalence of altruism in such a wide variety of species.\n\nFirst, Darwin himself proposed that the mechanism of natural selection need not take place on an individual scale but could, instead, relate to group selection. In this way, altruism could be explained as evolutionarily advantageous. For instance, a species containing altruists who sacrifice their own needs for the welfare of the group may have a survival advantage over a group consisting solely of self-serving animals. Whereas individual altruists may have less reproductive success than their selfish cohorts, their groups as an entity will fare better than one containing no altruists. Accordingly, groups with altruists would be naturally selected as fitter, and those without altruism would become extinct.\n\nSecond, recent research has highlighted the fact that altruism is hardwired into the primitive brain. Specifically, in experiments employing brain-imaging data, altruism has been found to activate the mesolimbic reward pathway, which responds positively to such stimuli as food and sex. In other words, altruistic acts activate the pleasure centers of the brain. Furthermore, altruistic behavior stimulates related brain regions responsible for social attachment and bonding. It seems therefore that the tenet 'it is better to give than to receive' has a neurological basis."
+      },
+      {
+        "id": "q_exam_g12_model_sat_25",
+        "prompt": "25. In context, the word 'repudiated' most nearly means:",
+        "format": "MCQ",
+        "options": [
+          "disclaim",
+          "refuse",
+          "disallow",
+          "eliminate"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "To repudiate one's own physical characteristics means to reject, disown, or disclaim them.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "The prevalence of positive or negative feelings about physique is a sign of which traits are valued or appreciated by a society or by the world community. Where there is conspicuous subordination of a social group on the basis of real or attributed physical features, the members of a subordinated group may come to repudiate their own physical characteristics and in a mixed population even penalize those individuals who manifest the disapproved characteristics to the most marked degree. The concept of negritude in Africa is an example of a vigorous attempt to reassert the primacy, for a given group, of its own physical type. We must recognize the rising demand for the kind of world in which people can enjoy the way they look, be proud of the way their parents looked, and look forward to the way their children will look."
+      }
+    ]
+  },
+  {
+    "id": "exam_g12_model_sat_chunk_1",
+    "examId": "exam_g12_model_sat",
+    "grade": 12,
+    "stream": null,
+    "examType": "MODEL",
+    "chunkIndex": 1,
+    "questions": [
+      {
+        "id": "q_exam_g12_model_sat_26",
+        "prompt": "26. The subject of the phrase 'look forward' refers to:",
+        "format": "MCQ",
+        "options": [
+          "the world",
+          "minorities",
+          "people",
+          "we"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "The clause reads 'in which people can enjoy the way they look, be proud..., and look forward to the way their children will look.' The subject is 'people'.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "The prevalence of positive or negative feelings about physique is a sign of which traits are valued or appreciated by a society or by the world community. Where there is conspicuous subordination of a social group on the basis of real or attributed physical features, the members of a subordinated group may come to repudiate their own physical characteristics and in a mixed population even penalize those individuals who manifest the disapproved characteristics to the most marked degree. The concept of negritude in Africa is an example of a vigorous attempt to reassert the primacy, for a given group, of its own physical type. We must recognize the rising demand for the kind of world in which people can enjoy the way they look, be proud of the way their parents looked, and look forward to the way their children will look."
+      },
+      {
+        "id": "q_exam_g12_model_sat_27",
+        "prompt": "27. Which one of the following is correct about the 'concept of negritude'?",
+        "format": "MCQ",
+        "options": [
+          "It occurs in mixed populations.",
+          "It is a national political movement.",
+          "It refers to the subordination of a social group.",
+          "It involves pride in black physical features."
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "The passage calls negritude 'a vigorous attempt to reassert the primacy, for a given group, of its own physical type' — i.e., pride in black physical features.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "The prevalence of positive or negative feelings about physique is a sign of which traits are valued or appreciated by a society or by the world community. Where there is conspicuous subordination of a social group on the basis of real or attributed physical features, the members of a subordinated group may come to repudiate their own physical characteristics and in a mixed population even penalize those individuals who manifest the disapproved characteristics to the most marked degree. The concept of negritude in Africa is an example of a vigorous attempt to reassert the primacy, for a given group, of its own physical type. We must recognize the rising demand for the kind of world in which people can enjoy the way they look, be proud of the way their parents looked, and look forward to the way their children will look."
+      },
+      {
+        "id": "q_exam_g12_model_sat_28",
+        "prompt": "28. In the above passage, 'physique' refers to all of the following EXCEPT:",
+        "format": "MCQ",
+        "options": [
+          "degree of hairiness",
+          "facial features",
+          "style of dress",
+          "skin color"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Physique refers to bodily/physical attributes (skin color, facial features, hair), not a person's style of dress.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "The prevalence of positive or negative feelings about physique is a sign of which traits are valued or appreciated by a society or by the world community. Where there is conspicuous subordination of a social group on the basis of real or attributed physical features, the members of a subordinated group may come to repudiate their own physical characteristics and in a mixed population even penalize those individuals who manifest the disapproved characteristics to the most marked degree. The concept of negritude in Africa is an example of a vigorous attempt to reassert the primacy, for a given group, of its own physical type. We must recognize the rising demand for the kind of world in which people can enjoy the way they look, be proud of the way their parents looked, and look forward to the way their children will look."
+      },
+      {
+        "id": "q_exam_g12_model_sat_29",
+        "prompt": "29. Which of the following comes closest to expressing the author's opinion?",
+        "format": "MCQ",
+        "options": [
+          "Some people like what other people hate.",
+          "How one looks is of no importance to anyone.",
+          "We must learn to tolerate physical differences.",
+          "Slavery is the worst evil."
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "The concluding sentence calls for a world where people can enjoy how they, their parents, and their children look — i.e., respecting and tolerating physical differences.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "The prevalence of positive or negative feelings about physique is a sign of which traits are valued or appreciated by a society or by the world community. Where there is conspicuous subordination of a social group on the basis of real or attributed physical features, the members of a subordinated group may come to repudiate their own physical characteristics and in a mixed population even penalize those individuals who manifest the disapproved characteristics to the most marked degree. The concept of negritude in Africa is an example of a vigorous attempt to reassert the primacy, for a given group, of its own physical type. We must recognize the rising demand for the kind of world in which people can enjoy the way they look, be proud of the way their parents looked, and look forward to the way their children will look."
+      },
+      {
+        "id": "q_exam_g12_model_sat_30",
+        "prompt": "30. Which of the following conforms to the requirements for the ACME access code?",
+        "format": "MCQ",
+        "options": [
+          "8B6H4M2L",
+          "A7B6432F",
+          "BK98MOR7",
+          "875L301K"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "A7B6432F has length 8, no 0, letters A, B, F in alphabetical order and non-adjacent, numbers 7,6,4,3,2 in descending order, 5 numbers and 3 letters, and ends with a letter.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "ACME Company Access Code Rules:\n• Total length is limited to 8 letters or numbers (excluding 0).\n• Letters must appear in alphabetical order.\n• Numbers must appear in descending order.\n• Letters cannot be adjacent to one another, but numbers can be.\n• The code may begin with either a letter or a number, but must end with a letter.\n• At least three numbers and three letters must appear in each code."
+      },
+      {
+        "id": "q_exam_g12_model_sat_31",
+        "prompt": "31. Which of the following first three characters could meet the requirement of the ACME access code?",
+        "format": "MCQ",
+        "options": [
+          "A73...",
+          "AB7...",
+          "A2B...",
+          "7AB..."
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "AB7 and 7AB violate the non-adjacent letters rule. A2B leaves only digit 1 (<2, excluding 0), so it cannot contain 3 numbers in descending order. Only A73... works.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "ACME Company Access Code Rules:\n• Total length is limited to 8 letters or numbers (excluding 0).\n• Letters must appear in alphabetical order.\n• Numbers must appear in descending order.\n• Letters cannot be adjacent to one another, but numbers can be.\n• The code may begin with either a letter or a number, but must end with a letter.\n• At least three numbers and three letters must appear in each code."
+      },
+      {
+        "id": "q_exam_g12_model_sat_32",
+        "prompt": "32. Which of the following last three characters could meet the requirement of the ACME access code?",
+        "format": "MCQ",
+        "options": [
+          "....A7M",
+          "....CD8",
+          "....A2D",
+          "....C6D"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "CD8 fails (ends in digit, adjacent letters). A7M and A2D fail because no letter precedes A alphabetically, so a 3rd letter cannot be placed earlier. C6D works (e.g. A9B87C6D).",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "ACME Company Access Code Rules:\n• Total length is limited to 8 letters or numbers (excluding 0).\n• Letters must appear in alphabetical order.\n• Numbers must appear in descending order.\n• Letters cannot be adjacent to one another, but numbers can be.\n• The code may begin with either a letter or a number, but must end with a letter.\n• At least three numbers and three letters must appear in each code."
+      },
+      {
+        "id": "q_exam_g12_model_sat_33",
+        "prompt": "33. Which of the following does NOT conform to the requirements for the ACME access code?",
+        "format": "MCQ",
+        "options": [
+          "B8G642X",
+          "5C4G3M2P",
+          "FH7J6K4L",
+          "G9J7M53S"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "FH7J6K4L violates the rule that letters cannot be adjacent to one another (F and H are adjacent).",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "ACME Company Access Code Rules:\n• Total length is limited to 8 letters or numbers (excluding 0).\n• Letters must appear in alphabetical order.\n• Numbers must appear in descending order.\n• Letters cannot be adjacent to one another, but numbers can be.\n• The code may begin with either a letter or a number, but must end with a letter.\n• At least three numbers and three letters must appear in each code."
+      },
+      {
+        "id": "q_exam_g12_model_sat_34",
+        "prompt": "34. Ms. James's access code contains the digits of her birthdate (August 12 → 2 and 1 in descending order) and has no letters outside her last name (JAMES). Which is her code?",
+        "format": "MCQ",
+        "options": [
+          "8AJ3E21S",
+          "A8J7K21S",
+          "A98J2M1S",
+          "E87J2MS"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "A98J2M1S has letters A, J, M, S (all in JAMES, alphabetical, non-adjacent), digits 9, 8, 2, 1 (descending, includes 2 and 1), length 8, and ends in S.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "ACME Company Access Code Rules:\n• Total length is limited to 8 letters or numbers (excluding 0).\n• Letters must appear in alphabetical order.\n• Numbers must appear in descending order.\n• Letters cannot be adjacent to one another, but numbers can be.\n• The code may begin with either a letter or a number, but must end with a letter.\n• At least three numbers and three letters must appear in each code."
+      },
+      {
+        "id": "q_exam_g12_model_sat_35",
+        "prompt": "35. Mr. Phalen's access code has no multiples of 3 (no 3, 6, 9) and no vowels. Which is his access code?",
+        "format": "MCQ",
+        "options": [
+          "B6D52F1S",
+          "8B75421L",
+          "M8N5P34R",
+          "R7S5421X"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "B6D52F1S has 6; 8B75421L has only 2 letters; M8N5P34R has 3 and ascending 3,4. R7S5421X obeys every rule (R,S,X non-adjacent, no vowels; 7,5,4,2,1 descending, no multiples of 3).",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "ACME Company Access Code Rules:\n• Total length is limited to 8 letters or numbers (excluding 0).\n• Letters must appear in alphabetical order.\n• Numbers must appear in descending order.\n• Letters cannot be adjacent to one another, but numbers can be.\n• The code may begin with either a letter or a number, but must end with a letter.\n• At least three numbers and three letters must appear in each code."
+      },
+      {
+        "id": "q_exam_g12_model_sat_36",
+        "prompt": "36. When a tree is cut, the ring reveals the age of the tree. One ring equals one year. The width of the ring indicates the amount of growth during the year. Often a wide growth ring follows a narrow growth ring because a slow-growth year is a year of drought and faster growth reflects greater rainfall. Which can be concluded?",
+        "format": "MCQ",
+        "options": [
+          "Analysis of the rings of a felled tree provides information describing annual rainfall during each year of the tree's life.",
+          "When trees survive adverse conditions, they become stronger and grow more in subsequent years.",
+          "Trees in arid lands grow slower than trees in areas with heavy rainfall.",
+          "Healthy trees can survive long periods of drought."
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Because each ring represents one year and its width reflects growth linked to rainfall/drought, ring analysis reveals annual rainfall patterns over the tree's life.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_sat_37",
+        "prompt": "37. 'I do not agree that wage disparity still exists between men and women. Salaried individuals are paid by qualification and experience, and lower-class labor disparity only exists for heavy physical tasks.' If true, which is an example of wage disparity based on gender?",
+        "format": "MCQ",
+        "options": [
+          "Management trainees (mostly female) are paid less than senior partners (mostly male).",
+          "A male laborer doing non-physical work is paid less than a male laborer doing physical work.",
+          "A female manager earns less than a female trainee whose uncle is a partner.",
+          "A male laborer who does not do any physical work is paid a higher wage than a female laborer who does not do any physical work."
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Option D compares a male and a female laborer doing the exact same non-physical work, showing a wage gap based solely on gender.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_sat_38",
+        "prompt": "38. What are the values of y and z respectively in the sequence 1, −1/3, 1/7, −1/15, 1/31, −1/63, y, z?",
+        "format": "MCQ",
+        "options": [
+          "1/127 and −1/255",
+          "1/129 and −1/227",
+          "1/129 and −1/255",
+          "1/127 and −1/227"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "The general term is (−1)^(n+1) / (2ⁿ − 1). For n = 7: +1/(128 − 1) = 1/127. For n = 8: −1/(256 − 1) = −1/255.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_sat_39",
+        "prompt": "39. Which one of the following is the 100th term of the geometric sequence {Gₙ} where Gₙ / Gₙ₋₁ = −1 and G₃ = 5?",
+        "format": "MCQ",
+        "options": [
+          "−5",
+          "1",
+          "−1",
+          "5"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "The common ratio is r = −1. Odd terms equal G₃ = 5 and even terms equal −5. Since 100 is even, G₁₀₀ = −5.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_sat_40",
+        "prompt": "40. A theater has 38 rows of seats. The first row has 15 seats, the second row has 20 seats, the third row has 25 seats, and so on. What is the total seat capacity of the theater?",
+        "format": "MCQ",
+        "options": [
+          "4,080",
+          "4,081",
+          "4,185",
+          "4,085"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Arithmetic series with n = 38, a₁ = 15, d = 5: S₃₈ = (38/2)[2(15) + 37(5)] = 19 × (30 + 185) = 19 × 215 = 4,085.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_sat_41",
+        "prompt": "41. If 1² + 2² + 3² + ⋯ + 10² = a, what is the value of 2² + 4² + 6² + ⋯ + 20² in terms of a?",
+        "format": "MCQ",
+        "options": [
+          "2a",
+          "a + 4",
+          "4a",
+          "a + 2"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Factor out 2² = 4: 2² + 4² + ⋯ + 20² = 4(1² + 2² + ⋯ + 10²) = 4a.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_sat_42",
+        "prompt": "42. The value of a is given by a = 15b. If a and b are integers with 160 < a < 170, what is the value of b?",
+        "format": "MCQ",
+        "options": [
+          "9",
+          "10",
+          "11",
+          "12"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "The only multiple of 15 strictly between 160 and 170 is 165 = 15 × 11, so b = 11.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_sat_43",
+        "prompt": "43. If a, b, and c are single-digit integers and N = 1100a + 10b + c, find the digit in the hundreds place of N.",
+        "format": "MCQ",
+        "options": [
+          "b",
+          "a",
+          "1",
+          "0"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Write N = 1000a + 100a + 10b + c. The digit in the hundreds place is a.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_sat_44",
+        "prompt": "44. If a and b are integers and ab = −7, what is (a + b)²?",
+        "format": "MCQ",
+        "options": [
+          "49",
+          "36",
+          "4",
+          "−36"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Since 7 is prime, the integer pairs with ab = −7 are (±1, ∓7). In every case |a + b| = 6, so (a + b)² = 36.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_sat_45",
+        "prompt": "45. If log(x/y) + log(y/x) = log(x + y), then:",
+        "format": "MCQ",
+        "options": [
+          "x + y = 1",
+          "x − y = 1",
+          "x = y",
+          "x² − y² = 1"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Combine logs: log((x/y)·(y/x)) = log(1) = log(x + y) ⇒ x + y = 1.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_sat_46",
+        "prompt": "46. Presently Abel is six years older than Abdi. Five years ago, Abel was thrice as old as Abdi. What will Abel's age be 10 years from now?",
+        "format": "MCQ",
+        "options": [
+          "8",
+          "14",
+          "18",
+          "24"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Let Abdi = b, Abel = b + 6 (note: booklet typo wrote 'younger', which yields a negative past age). Five years ago: (b + 1) = 3(b − 5) ⇒ 2b = 16 ⇒ b = 8, Abel = 14. In 10 years Abel is 24.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_sat_47",
+        "prompt": "47. If a²bc² < 0, which one of the following must be true?",
+        "format": "MCQ",
+        "options": [
+          "a < 0 & c < 0",
+          "b < 0 & c < 0",
+          "a < 0 & b > 0",
+          "a < 0 & b < 0"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Because a² ≥ 0 and c² ≥ 0, for the product to be strictly negative we must have b < 0 (and a ≠ 0, c ≠ 0). Among the given options, D ('a < 0 & b < 0') is the only one guaranteeing b < 0 and a ≠ 0 (Wait: in strict logic only b < 0 must hold).",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_sat_48",
+        "prompt": "48. In a class there are 15 boys and 10 girls. Three students are selected at random. What is the probability that one girl and two boys are selected?",
+        "format": "MCQ",
+        "options": [
+          "21/46",
+          "25/117",
+          "1/50",
+          "3/25"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "P = [C(10, 1) × C(15, 2)] / C(25, 3) = (10 × 105) / 2300 = 1050 / 2300 = 21/46.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_sat_49",
+        "prompt": "49. An ant starts at A(1, 0) and moves counterclockwise around the unit circle through a total angle of 7π/6. What are its coordinates where it stops?",
+        "format": "MCQ",
+        "options": [
+          "(1/√2, 1/√2)",
+          "(√3/2, −1/2)",
+          "(−√3/2, 1/2)",
+          "(−√3/2, −1/2)"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "7π/6 = 210° lies in Quadrant III with reference angle 30°, so (cos 210°, sin 210°) = (−√3/2, −1/2).",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_sat_50",
+        "prompt": "50. When the side of a square is doubled, the area of the square increases by 300 sq inches. What is the initial side length (in inches) of the square?",
+        "format": "MCQ",
+        "options": [
+          "10",
+          "10√2",
+          "10√3",
+          "20"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "(2s)² − s² = 300 ⇒ 3s² = 300 ⇒ s² = 100 ⇒ s = 10 inches.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      }
+    ]
+  },
+  {
+    "id": "exam_g12_model_sat_chunk_2",
+    "examId": "exam_g12_model_sat",
+    "grade": 12,
+    "stream": null,
+    "examType": "MODEL",
+    "chunkIndex": 2,
+    "questions": [
+      {
+        "id": "q_exam_g12_model_sat_51",
+        "prompt": "51. Which of the following expressions represents (8x³ + 125) / (2x + 5)?",
+        "format": "MCQ",
+        "options": [
+          "4x² − 10x − 25",
+          "4x² − 20x + 25",
+          "4x² − 10x + 25",
+          "4x² + 10x + 25"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Using sum of cubes a³ + b³ = (a + b)(a² − ab + b²) with a = 2x, b = 5 gives (2x + 5)(4x² − 10x + 25).",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_sat_52",
+        "prompt": "52. Which of the following expressions is equivalent to 13x⁵y⁻³z² × 4x⁻²y³z⁻³?",
+        "format": "MCQ",
+        "options": [
+          "52x⁻¹⁰y⁻⁹z⁻⁶",
+          "52x³z⁻¹",
+          "52x³yz⁻⁶",
+          "52x⁻¹⁰y⁻¹z⁶"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Multiply coefficients (13×4 = 52) and add exponents: x^(5−2) y^(−3+3) z^(2−3) = 52x³y⁰z⁻¹ = 52x³z⁻¹.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_sat_53",
+        "prompt": "53. A dealer bought a bicycle for Birr 120 and later sold it for Birr 90. What is the percent loss in the transaction?",
+        "format": "MCQ",
+        "options": [
+          "10%",
+          "25%",
+          "30%",
+          "33.3%"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Loss = 120 − 90 = 30 Birr. Percent loss = (30 / 120) × 100% = 25%.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_sat_54",
+        "prompt": "54. A 40-liter mixture of milk and water had 80% milk concentration. A part of the mixture was replaced with an equal volume of water to achieve 50% milk concentration. What volume (in liters) was replaced?",
+        "format": "MCQ",
+        "options": [
+          "12",
+          "15",
+          "20",
+          "32"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Initial milk = 0.8 × 40 = 32 L. Removing x liters removes 0.8x L of milk: 32 − 0.8x = 20 ⇒ 0.8x = 12 ⇒ x = 15 liters.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_sat_55",
+        "prompt": "55. 3-digit numbers are formed using the digits 2, 5, 8, and 9 with repetition allowed. How many of these numbers are even?",
+        "format": "MCQ",
+        "options": [
+          "8",
+          "16",
+          "32",
+          "64"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Hundreds digit: 4 choices; tens digit: 4 choices; units digit must be even ({2, 8} = 2 choices). Total = 4 × 4 × 2 = 32.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_sat_56",
+        "prompt": "56. In a polygon of 7 sides, how many different triangles can be drawn using the vertices of the polygon as the vertices of the triangles?",
+        "format": "MCQ",
+        "options": [
+          "32",
+          "34",
+          "35",
+          "56"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Choose any 3 of the 7 vertices: C(7, 3) = (7 × 6 × 5) / (3 × 2 × 1) = 35 triangles.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_sat_57",
+        "prompt": "57. A fair coin is tossed four times. What is the probability of getting at least one tail?",
+        "format": "MCQ",
+        "options": [
+          "1/16",
+          "1/4",
+          "3/4",
+          "15/16"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "P(at least one tail) = 1 − P(all heads) = 1 − (1/2)⁴ = 1 − 1/16 = 15/16.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_sat_58",
+        "prompt": "58. Alem, Hana, and Chala have individual probabilities 4/5, 2/3, and 3/4 respectively of solving a problem. If they work independently, what is the probability that the problem will be solved?",
+        "format": "MCQ",
+        "options": [
+          "1/60",
+          "13/60",
+          "59/60",
+          "2/13"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "P(none solve it) = (1/5)(1/3)(1/4) = 1/60. Therefore P(solved) = 1 − 1/60 = 59/60.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_sat_59",
+        "prompt": "59. A box contains 5 black and some green balls. If two balls are drawn at random and the probability that both are green is 1/6, how many green balls are in the box?",
+        "format": "MCQ",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Let g = green balls. Testing g = 4: (4/9) × (3/8) = 12/72 = 1/6. Hence there are 4 green balls.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_sat_60",
+        "prompt": "60. To make a perfume, a manufacturer mixes oil, fragrance, and water in the ratio 1:8:3 by volume. What maximum quantity of perfume can be made using 60 ml of fragrance?",
+        "format": "MCQ",
+        "options": [
+          "15 ml",
+          "40 ml",
+          "75 ml",
+          "90 ml"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Fragrance corresponds to 8 parts = 60 ml, so 1 part = 7.5 ml. Total parts = 1 + 8 + 3 = 12, giving 12 × 7.5 = 90 ml.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_sat_61",
+        "prompt": "61. A shopkeeper sells a balloon at 10 cents apiece or at Birr 2 per box of 25 balloons. How much does a customer save by buying 500 balloons in boxes instead of singly?",
+        "format": "MCQ",
+        "options": [
+          "Birr 5",
+          "Birr 10",
+          "Birr 40",
+          "Birr 50"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Single cost = 500 × 0.10 = Birr 50. Box cost = (500/25) × 2 = 20 × 2 = Birr 40. Savings = 50 − 40 = Birr 10.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_sat_62",
+        "prompt": "62. By selling 16 toffees for Birr 4, a man makes neither profit nor loss. How many toffees should he sell for Birr 10 to make a 25% profit?",
+        "format": "MCQ",
+        "options": [
+          "32",
+          "36",
+          "40",
+          "50"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Cost per toffee = 4/16 = Birr 0.25. With 25% profit, selling price = 0.25 × 1.25 = Birr 0.3125. For Birr 10: 10 / 0.3125 = 32 toffees.",
+        "topicTag": "SAT Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      }
+    ]
+  }
+]

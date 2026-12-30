@@ -1,0 +1,1742 @@
+[
+  {
+    "id": "exam_g12_model_econ_chunk_0",
+    "examId": "exam_g12_model_econ",
+    "grade": 12,
+    "stream": "SOCIAL_SCIENCE",
+    "examType": "MODEL",
+    "chunkIndex": 0,
+    "questions": [
+      {
+        "id": "q_exam_g12_model_econ_1",
+        "prompt": "1. Which is NOT a source of comparative advantage in international trade?",
+        "format": "MCQ",
+        "options": [
+          "External economies",
+          "Technology",
+          "Economic growth",
+          "Natural resources"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Differences in technology, resource endowments, and external economies explain comparative advantage; economic growth itself is an outcome/shift rather than a static source.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_2",
+        "prompt": "2. If the government imposes a tariff on imported goods, what happens to those imported goods?",
+        "format": "MCQ",
+        "options": [
+          "They become expensive relative to domestically produced goods.",
+          "They become cheaper relative to domestically produced goods.",
+          "Their price does not affect domestically produced goods.",
+          "Domestic consumers consume more of the imported goods."
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "A tariff is a tax on imports that raises their domestic price relative to local substitutes.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_3",
+        "prompt": "3. Which of the following is correct about an import quota?",
+        "format": "MCQ",
+        "options": [
+          "Discourages demand for domestically made substitutes.",
+          "Raises the volume of imports.",
+          "Increases the demand for imports.",
+          "The price of imported goods rises."
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "By restricting the quantity of imports supplied, a quota causes scarcity and pushes up the domestic price of imported goods.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_4",
+        "prompt": "4. The ability of one country to produce one of two goods at a lower opportunity cost relative to its trade partner implies:",
+        "format": "MCQ",
+        "options": [
+          "Comparative cost advantage",
+          "Absolute cost advantage",
+          "Trade advantage",
+          "Both absolute and comparative cost advantage"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Comparative advantage exists when a country produces a good at a lower relative (opportunity) cost than its trading partner.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_5",
+        "prompt": "5. Ways of increasing productivity do NOT include:",
+        "format": "MCQ",
+        "options": [
+          "Increasing output using the same input",
+          "Increasing output to the maximum extent with a smaller increase in input",
+          "Reducing input while keeping output constant",
+          "Increasing output by using proportionately more input"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Productivity is output per unit of input. Simply using more input to get more output does not raise productivity unless output grows faster than input.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_6",
+        "prompt": "6. Which of the following is NOT a net transfer transaction?",
+        "format": "MCQ",
+        "options": [
+          "Remittance",
+          "Donations",
+          "Gifts",
+          "National income"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Remittances, donations, and gifts are unilateral transfers; national income is total factor income earned in an economy.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_7",
+        "prompt": "7. Which of the following is used for the purpose of compensating for depreciation?",
+        "format": "MCQ",
+        "options": [
+          "Net investment",
+          "Investment",
+          "Replacement investment",
+          "Gross investment"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Replacement investment covers the wear and tear (depreciation) of existing capital goods.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_8",
+        "prompt": "8. Which is NOT a limitation of Adam Smith's absolute advantage theory?",
+        "format": "MCQ",
+        "options": [
+          "Labour is the only factor of production.",
+          "Labour is homogeneous.",
+          "Trade applies between developing and developed countries.",
+          "Trade among developing and developed countries cannot be explained when one country has an absolute advantage in both goods."
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Smith assumed labor is homogeneous and the only factor, and could not explain trade when one country is absolutely better at everything. Statement C is not a limitation.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_9",
+        "prompt": "9. Which of the following is NOT one of David Ricardo's assumptions?",
+        "format": "MCQ",
+        "options": [
+          "Perfect competition",
+          "Full employment",
+          "Zero transaction/transport cost",
+          "Absolute cost advantage in at least one good"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Ricardo showed trade benefits even without an absolute advantage in any good; comparative advantage is sufficient.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_10",
+        "prompt": "10. In the balance of payments (BOP) account, debit items show:",
+        "format": "MCQ",
+        "options": [
+          "Income received from abroad",
+          "Payments outward from the home country",
+          "Payments inward from another country",
+          "No payment or receipt at all"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Any transaction causing money to flow out of the home country (imports, foreign aid given) is recorded as a debit.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_11",
+        "prompt": "11. Which is NOT an impact of unemployment on economic growth?",
+        "format": "MCQ",
+        "options": [
+          "Loss of valuable human resources",
+          "Increase in poverty",
+          "Creating a sense of unwantedness",
+          "Demand for labour exceeding supply of labour"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Unemployment occurs when labour supply exceeds labour demand, not the reverse.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_12",
+        "prompt": "12. On the balance of payments, commodity imports are classified in the:",
+        "format": "MCQ",
+        "options": [
+          "Current account",
+          "Unilateral transfer account",
+          "Capital account",
+          "Both capital and current accounts"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Exports and imports of visible goods (commodities) belong in the trade balance component of the current account.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_13",
+        "prompt": "13. An advantage of regional economic integration is:",
+        "format": "MCQ",
+        "options": [
+          "Loss of economic sovereignty in decision-making",
+          "Reduced dependency on foreign (non-member) markets",
+          "Unequal benefits among member countries",
+          "Potential trade imbalance"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Regional integration expands intra-regional trade and lowers dependency on external markets; the other options are disadvantages.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_14",
+        "prompt": "14. A negative impact of globalization is:",
+        "format": "MCQ",
+        "options": [
+          "Trade deficits due to high imports",
+          "Improved job opportunities",
+          "Expansion of exports",
+          "Access to foreign investment"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Opening domestic markets can flood them with imports, worsening trade deficits and hurting local producers.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_15",
+        "prompt": "15. A fixed unit limit on the number of goods that can be imported is called a:",
+        "format": "MCQ",
+        "options": [
+          "Tariff",
+          "Quota",
+          "Non-trade barrier",
+          "Tax adjustment"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "A quota sets a physical/quantitative ceiling on imports during a given period.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_16",
+        "prompt": "16. The current account does NOT consist of:",
+        "format": "MCQ",
+        "options": [
+          "Trade balance",
+          "Net services",
+          "Net transfers",
+          "Capital inflows (remittances as equity/loans)"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "In standard BOP classification, the three main components of the current account are trade balance, net services, and net transfers.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_17",
+        "prompt": "17. Capital inflows are recorded as:",
+        "format": "MCQ",
+        "options": [
+          "Credit items",
+          "Loan repayments to foreign creditors",
+          "Domestic investment abroad",
+          "Debit items"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Capital inflows bring foreign currency into the domestic economy, so they are entered as credits (+).",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_18",
+        "prompt": "18. Which of the following does NOT describe an export promotion (EP) trade strategy?",
+        "format": "MCQ",
+        "options": [
+          "Encourages industries to produce goods for export",
+          "Replacing foreign goods with domestically produced goods",
+          "Aims to improve economic growth",
+          "Government provides tax incentives and infrastructure support"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Replacing foreign goods with domestically produced goods describes import substitution (IS), not export promotion (EP).",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_19",
+        "prompt": "19. The actual rate at which one currency is exchanged for another indicates the:",
+        "format": "MCQ",
+        "options": [
+          "Real exchange rate",
+          "Fixed exchange rate",
+          "Nominal exchange rate",
+          "Flexible exchange rate"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "The nominal exchange rate is the quoted market rate at which one currency trades for another (without adjusting for inflation).",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_20",
+        "prompt": "20. The central bank intervenes occasionally for a 'managed float' under a _____ system.",
+        "format": "MCQ",
+        "options": [
+          "Fixed exchange",
+          "Hybrid",
+          "Exchange rate",
+          "Floating exchange"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "A managed float is a hybrid exchange rate system combining market-determined floating with occasional central bank intervention.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_21",
+        "prompt": "21. Which of the following is true about a positive effect of globalization?",
+        "format": "MCQ",
+        "options": [
+          "Improves job creation and infrastructure",
+          "Dependence on foreign markets and aid",
+          "Exposure to global economic fluctuations",
+          "Trade deficits due to high imports"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Foreign investment and global trade integration can boost job creation, technology transfer, and infrastructure.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_22",
+        "prompt": "22. Suppose the real GDP of a country in 2020 is $24,254,767 and in 2019 it was $23,787,639. What was the growth rate of the country?",
+        "format": "MCQ",
+        "options": [
+          "19.8%",
+          "1.96%",
+          "1.98%",
+          "19.6%"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Growth rate = (24,254,767 − 23,787,639) / 23,787,639 × 100% = 467,128 / 23,787,639 × 100% ≈ 1.96%.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_23",
+        "prompt": "23. The Human Development Index (HDI) measures a country's economic development based on which three dimensions?",
+        "format": "MCQ",
+        "options": [
+          "Education, health, and infrastructure",
+          "Health, standard of living, and income",
+          "Education, health, and standard of living",
+          "Infrastructure, income, and health"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "HDI combines three dimensions: a long and healthy life (health), knowledge (education), and a decent standard of living (GNI per capita).",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_24",
+        "prompt": "24. Which of the following is NOT an HDI indicator of development used to measure welfare?",
+        "format": "MCQ",
+        "options": [
+          "Life expectancy",
+          "Educational attainments",
+          "Standard of living",
+          "Statistic"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "The HDI indicators cover life expectancy, educational attainment, and standard of living — 'statistic' is not an indicator.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_25",
+        "prompt": "25. _____ is a measure of the total number enrolled in a specific level of education relative to the official school-age population.",
+        "format": "MCQ",
+        "options": [
+          "Adult literacy ratio",
+          "Gross enrollment ratio",
+          "Enrollment ratio of primary and secondary school",
+          "Longevity"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "The gross enrollment ratio (GER) measures total enrollment at a given education level regardless of age as a percentage of the eligible age population.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      }
+    ]
+  },
+  {
+    "id": "exam_g12_model_econ_chunk_1",
+    "examId": "exam_g12_model_econ",
+    "grade": 12,
+    "stream": "SOCIAL_SCIENCE",
+    "examType": "MODEL",
+    "chunkIndex": 1,
+    "questions": [
+      {
+        "id": "q_exam_g12_model_econ_26",
+        "prompt": "26. If the value of HDI is bounded between 0 and 1, a country with HDI near 0 implies:",
+        "format": "MCQ",
+        "options": [
+          "Low GNI (and low overall human development)",
+          "Moderate GNI",
+          "Minimum GDP only",
+          "High GNI"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "HDI ranges from 0 (lowest development) to 1 (highest development); values close to 0 reflect low life expectancy, education, and GNI.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_27",
+        "prompt": "27. Critics of the HDI argue that it:",
+        "format": "MCQ",
+        "options": [
+          "Ignores education levels",
+          "Fails to account for inequality, poverty, and gender disparity",
+          "Overemphasizes life expectancy",
+          "Prioritizes environmental factors"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Standard HDI uses national averages and does not capture income inequality, gender gaps, or environmental sustainability.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_28",
+        "prompt": "28. 'Functioning' in the context of Amartya Sen's capability approach refers to:",
+        "format": "MCQ",
+        "options": [
+          "The number of rights a person has",
+          "A person's potential achievement",
+          "The actual use of resources and commodities (beings and doings achieved)",
+          "The wealth of a country"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Functionings are the actual achieved 'beings and doings' a person realizes using available commodities and resources.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_29",
+        "prompt": "29. Which is a conversion factor that could affect an individual's capability?",
+        "format": "MCQ",
+        "options": [
+          "The country's average income",
+          "The quality of health care available in a region",
+          "The number of natural resources a country has",
+          "The size of the country's population"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Environmental and social conversion factors (like health care quality and infrastructure) determine how effectively resources convert into capabilities.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_30",
+        "prompt": "30. Which of the following best defines sustainable development?",
+        "format": "MCQ",
+        "options": [
+          "Development that reduces poverty only in the short term",
+          "Development focused solely on social inclusion",
+          "Development that meets the needs of the present without compromising the ability of future generations to meet their own needs",
+          "Prioritizing economic growth at the expense of the environment"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "This is the Brundtland Commission's standard definition of sustainable development.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_31",
+        "prompt": "31. The pillars of sustainable development do NOT include:",
+        "format": "MCQ",
+        "options": [
+          "Economic growth",
+          "Social inclusion",
+          "Military power",
+          "Environmental stewardship"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "The three core pillars are economic growth, social inclusion, and environmental protection/stewardship — not military power.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_32",
+        "prompt": "32. The purpose of the Millennium Development Goals (MDGs) was to:",
+        "format": "MCQ",
+        "options": [
+          "Encourage military alliances between nations",
+          "Promote global economic competition",
+          "Address global poverty, education, health, and environmental issues",
+          "Enforce global trade policies"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "The 8 UN MDGs (2000–2015) targeted extreme poverty, universal education, gender equality, health, and environmental sustainability.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_33",
+        "prompt": "33. What is the main difference between the MDGs and SDGs?",
+        "format": "MCQ",
+        "options": [
+          "MDGs were more focused on environmental sustainability.",
+          "SDGs are more ambitious and have broader coverage than the MDGs.",
+          "MDGs focused only on economic development.",
+          "SDGs only apply to developing countries."
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "The 17 SDGs (2015–2030) apply universally to all countries and cover far broader social, economic, and environmental goals than the 8 MDGs.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_34",
+        "prompt": "34. Which was NOT included in the MDGs?",
+        "format": "MCQ",
+        "options": [
+          "Achieve universal primary education",
+          "Promote gender equality and empower women",
+          "Improve the quality of air globally",
+          "Ensure environmental sustainability"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "While MDG 7 covered environmental sustainability broadly, 'improve the quality of air globally' was not a standalone MDG.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_35",
+        "prompt": "35. Developing nations typically have:",
+        "format": "MCQ",
+        "options": [
+          "Lower infant mortality rates",
+          "Greater equality in income distribution",
+          "Lower rates of illiteracy",
+          "High infant mortality rates"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Developing countries generally face higher infant mortality rates, lower literacy, and weaker healthcare access.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_36",
+        "prompt": "36. Ethiopia's national and sectoral policies and strategies focus on:",
+        "format": "MCQ",
+        "options": [
+          "Exporting raw agricultural products only",
+          "Strengthening military power",
+          "Eradication of poverty and achieving inter-generational equity",
+          "Promoting global trade only"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Ethiopia's development frameworks center on poverty eradication, inclusive growth, and sustainable inter-generational equity.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_37",
+        "prompt": "37. Ethiopia's primary endowment for economic development is:",
+        "format": "MCQ",
+        "options": [
+          "Natural gas resources",
+          "Human resources and vast land",
+          "Technology and human resources",
+          "Innovation capacity"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Ethiopia's comparative foundation rests heavily on its abundant labor force (human resources) and extensive arable land.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_38",
+        "prompt": "38. What was the goal of Growth and Transformation Plan II (GTP II)?",
+        "format": "MCQ",
+        "options": [
+          "Reducing urbanization",
+          "Achieving full economic capacity through competitiveness and efficiency",
+          "Decreasing agricultural output",
+          "Fostering political instability"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "GTP II (2015/16–2019/20) aimed to transform Ethiopia into a lower middle-income country by boosting productivity, competitiveness, and industrialization.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_39",
+        "prompt": "39. Which is a challenge that Ethiopia faces in implementing the SDGs?",
+        "format": "MCQ",
+        "options": [
+          "High national saving",
+          "Misperceptions among executive and implementing bodies",
+          "Excessive government support to industries",
+          "Overreliance on foreign investments"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Awareness/alignment gaps and weak coordination among implementing bodies are commonly cited institutional challenges in Ethiopia's SDG reports.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_40",
+        "prompt": "40. Ethiopia's long-term vision for national development is to become:",
+        "format": "MCQ",
+        "options": [
+          "An industrial superpower",
+          "A middle-income, carbon-neutral economy",
+          "The largest exporter of agricultural products",
+          "A major global financial hub"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Through its Climate-Resilient Green Economy (CRGE) strategy, Ethiopia targets middle-income status with net-zero/carbon-neutral growth.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_41",
+        "prompt": "41. What is Ethiopia's primary strategy to ensure macroeconomic stability?",
+        "format": "MCQ",
+        "options": [
+          "Reducing all government spending",
+          "Correcting the imbalance between overall demand and supply",
+          "Increasing foreign debt",
+          "Focusing on a single sector of the economy"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Macroeconomic stability focuses on closing aggregate demand-supply imbalances to control inflation and external deficits.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_42",
+        "prompt": "42. Ethiopia's modal agricultural strategy (ADLI) primarily:",
+        "format": "MCQ",
+        "options": [
+          "Contains smallholder and commercial farming",
+          "Prioritizes large-scale mechanized farming only",
+          "Focuses mainly on peasant-based, rain-fed agriculture",
+          "Emphasizes urban agriculture"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Agricultural Development-Led Industrialization (ADLI) centered primarily on improving productivity in smallholder, peasant-based rain-fed farming.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_43",
+        "prompt": "43. The Health Sector Development Program (HSDP) in Ethiopia primarily aims to:",
+        "format": "MCQ",
+        "options": [
+          "Privatize hospitals",
+          "Increase foreign medical doctors",
+          "Expand access to basic health care, especially in rural areas",
+          "Promote only traditional healing methods"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "HSDP prioritized primary healthcare services and the Health Extension Program to reach underserved rural communities.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_44",
+        "prompt": "44. Historically, a major problem of Ethiopia's agricultural policies is:",
+        "format": "MCQ",
+        "options": [
+          "Dependence on livestock",
+          "Emphasis on urban farming",
+          "Focus on export crops",
+          "Limited use of rivers for irrigation"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Despite abundant river basins, Ethiopian agriculture has historically relied on erratic rainfall with minimal irrigation infrastructure.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_45",
+        "prompt": "45. A major objective of Ethiopia's agricultural strategy since 1991 has been to:",
+        "format": "MCQ",
+        "options": [
+          "Increase agricultural exports only",
+          "Achieve food self-sufficiency and security",
+          "Abandon rain-fed agriculture",
+          "Focus solely on livestock farming"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Ensuring food self-sufficiency and food security for the growing population has been a central pillar since 1991.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_46",
+        "prompt": "46. The transportation sector strategy in Ethiopia focuses on:",
+        "format": "MCQ",
+        "options": [
+          "Expanding domestic air travel only",
+          "Developing road, railway, and logistics networks",
+          "Privatizing all transport services",
+          "Banning public transportation subsidies"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Ethiopia invested heavily in integrated road corridors, electrified railways, and dry-port logistics to support trade and growth.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_47",
+        "prompt": "47. The main goal of the tourism strategy in Ethiopia is to:",
+        "format": "MCQ",
+        "options": [
+          "Limit tourist visits to protect heritage sites",
+          "Promote domestic tourism only",
+          "Develop sustainable and eco-friendly tourism",
+          "Eliminate foreign investment in hospitality"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Ethiopia's tourism policy promotes sustainable, eco-friendly heritage and nature tourism that generates foreign exchange and local jobs.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_48",
+        "prompt": "48. Why is inter-sectoral coordination important in Ethiopia's development strategy?",
+        "format": "MCQ",
+        "options": [
+          "To reduce the number of ministries",
+          "To ensure each region develops in isolation",
+          "To create synergy among agriculture, industry, and services",
+          "To promote monopolies in service sectors"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Linkages among agriculture (raw materials/demand), industry (value addition), and services (logistics/finance) reinforce overall growth.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_49",
+        "prompt": "49. Which is NOT a major problem of Ethiopia's agricultural sector?",
+        "format": "MCQ",
+        "options": [
+          "Land degradation",
+          "Overuse of machinery",
+          "Unreliable rainfall",
+          "Low access to technology"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Ethiopian agriculture suffers from *underuse* (low mechanization), not overuse, of modern farm machinery.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_50",
+        "prompt": "50. Which factor is most responsible for increasing income inequality in developing countries?",
+        "format": "MCQ",
+        "options": [
+          "Unequal access to education and employment opportunities",
+          "Government control of all industries",
+          "High fertility rates",
+          "Lack of technological innovations"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Disparities in access to quality education, skills, and formal employment widen earnings gaps across society.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      }
+    ]
+  },
+  {
+    "id": "exam_g12_model_econ_chunk_2",
+    "examId": "exam_g12_model_econ",
+    "grade": 12,
+    "stream": "SOCIAL_SCIENCE",
+    "examType": "MODEL",
+    "chunkIndex": 2,
+    "questions": [
+      {
+        "id": "q_exam_g12_model_econ_51",
+        "prompt": "51. Which of the following deals with nature's allocation of scarce resources?",
+        "format": "MCQ",
+        "options": [
+          "Economics",
+          "Ecosystem",
+          "Ecology",
+          "Environment"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "While economics studies human allocation of scarce resources, ecology studies nature's allocation of scarce resources among organisms.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_52",
+        "prompt": "52. Economic resources:",
+        "format": "MCQ",
+        "options": [
+          "Can be non-monetized or monetized in benefit",
+          "Are exclusively monetized in benefit",
+          "Are used equally by every society",
+          "Are exclusively non-monetized in benefit"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Natural/economic resources provide both marketable (monetized) goods and non-marketed (non-monetized) services.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_53",
+        "prompt": "53. Which of the following helps discourage the production or consumption of hazardous goods?",
+        "format": "MCQ",
+        "options": [
+          "Expenditure",
+          "Revenue",
+          "Tax",
+          "Subsidy"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Corrective/excise taxes raise the price of harmful goods (like tobacco or alcohol) to discourage their consumption.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_54",
+        "prompt": "54. Which of the following may cause lower consumption in an economy?",
+        "format": "MCQ",
+        "options": [
+          "Low level of inequality",
+          "Low level of indirect taxes",
+          "Higher level of personal income",
+          "Higher level of direct taxes"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Higher direct taxes (e.g., income tax) reduce households' disposable income, lowering consumption spending.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_55",
+        "prompt": "55. In Ethiopia, allocating factor resources for the production of private and public goods is the role of _____ policy.",
+        "format": "MCQ",
+        "options": [
+          "Monetary",
+          "Fiscal",
+          "Transport",
+          "Environment"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Fiscal policy uses government taxation and public expenditure to allocate resources between public and private goods.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_56",
+        "prompt": "56. The two major sources of revenue for the Ethiopian government are:",
+        "format": "MCQ",
+        "options": [
+          "Sales of agricultural and industrial products",
+          "Taxes and non-tax revenues",
+          "Export and import values of goods and services",
+          "Sales of bonds and shares"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Public revenue comprises tax revenues (direct and indirect taxes) and non-tax revenues (fees, charges, grants, dividends).",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_57",
+        "prompt": "57. A good tax system CANNOT be characterized by:",
+        "format": "MCQ",
+        "options": [
+          "Being simple, financially adequate, and elastic",
+          "Being broad-based and administratively efficient",
+          "Being costlier, time-consuming, and unfair in collection",
+          "Being balanced and harmonious"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Good tax canons demand economy, convenience, and equity — not high collection costs or unfairness.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_58",
+        "prompt": "58. Which of the following is NOT among the three sources of deficit financing?",
+        "format": "MCQ",
+        "options": [
+          "High dependency on foreign assets/borrowing",
+          "Printing extra money by the central bank",
+          "Borrowing from the private sector",
+          "Positive trade balance"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Governments finance budget deficits by domestic borrowing, foreign borrowing/aid, or money creation — not a positive trade balance.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_59",
+        "prompt": "59. A type of government spending by which the federal government assists state and local governments is:",
+        "format": "MCQ",
+        "options": [
+          "Transfer payment",
+          "Grants-in-aid",
+          "Net-interest payment",
+          "Unemployment insurance benefit"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Grants-in-aid (intergovernmental fiscal transfers) channel funds from the federal government to regional/local governments.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_60",
+        "prompt": "60. Which of the following is NOT one of the major components of tax revenue?",
+        "format": "MCQ",
+        "options": [
+          "Taxes on production and imports",
+          "Contributions for social insurance",
+          "Personal income tax",
+          "Expenditure on goods and services"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Government expenditure on goods and services is public *spending*, not a source of tax revenue.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_61",
+        "prompt": "61. At full employment, contractionary fiscal policy is adopted when an economy's Aggregate Demand is:",
+        "format": "MCQ",
+        "options": [
+          "Excess",
+          "Deficient",
+          "Constant",
+          "Weak"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "When aggregate demand is excessive (inflationary gap), contractionary fiscal policy lowers spending or raises taxes to cool inflation.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_62",
+        "prompt": "62. The policy that drafts, announces, implements, and controls the quantity of money in an economy is:",
+        "format": "MCQ",
+        "options": [
+          "Monetary policy",
+          "Fiscal policy",
+          "Income policy",
+          "Foreign exchange rate policy"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Monetary policy is conducted by the central bank to manage the money supply and interest rates.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_63",
+        "prompt": "63. Which of the following is NOT characteristic of wage determination in a free labour market?",
+        "format": "MCQ",
+        "options": [
+          "Wage is determined by the intersection of labour supply and demand.",
+          "Wage is the reward for labour.",
+          "A large number of firms compete to hire a specific type of labour.",
+          "A price ceiling is the mechanism by which wages are controlled."
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "In a free competitive labour market, equilibrium wages emerge from supply and demand without government price controls.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_64",
+        "prompt": "64. Which of the following is correct about a floating exchange rate?",
+        "format": "MCQ",
+        "options": [
+          "It is a flexible type of exchange rate determined by market forces.",
+          "It is when the exchange rate is fixed officially.",
+          "It involves constant government intervention.",
+          "It prevents any disequilibrium in BOP."
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "A floating exchange rate adjusts flexibly according to supply and demand in the foreign exchange market.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_65",
+        "prompt": "65. Which of the following is NOT an advantage/characteristic of direct taxes?",
+        "format": "MCQ",
+        "options": [
+          "Economical to collect",
+          "Helps reduce inequality",
+          "Certainty",
+          "Narrow in scope"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Being 'narrow in scope' (often excluding lower-income or informal earners) is a *disadvantage* of direct taxes, not an advantage.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_66",
+        "prompt": "66. The word 'Unrequited' in the definition of tax refers to:",
+        "format": "MCQ",
+        "options": [
+          "Taxes paid in return for specific goods",
+          "Taxes paid voluntarily for direct benefits",
+          "Taxes paid without expecting a direct quid-pro-quo benefit",
+          "Taxes paid against individuals' income only"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Taxes are compulsory and unrequited: taxpayers receive no direct, proportional personal good or service in return for paying them.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_67",
+        "prompt": "67. Which type of tax is imposed on luxury goods, cigarettes, and alcoholic beverages?",
+        "format": "MCQ",
+        "options": [
+          "Stamp duties",
+          "Withholding tax",
+          "Excise duties",
+          "Sur-tax"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Excise tax is levied selectively on luxury items and demerit/inelastic goods such as cigarettes, alcohol, and fuel.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_68",
+        "prompt": "68. What does a progressive tax system ensure?",
+        "format": "MCQ",
+        "options": [
+          "Everyone pays the exact same dollar amount of tax.",
+          "Higher-income individuals pay a higher share (rate) of their income in tax.",
+          "Wealthy individuals pay lower tax rates.",
+          "Taxes decrease for all income groups."
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Under progressive taxation, the marginal and average tax rate increases as taxable income rises.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_69",
+        "prompt": "69. To which condition is the principle of 'tax incidence' most relevant?",
+        "format": "MCQ",
+        "options": [
+          "Determining the source of government revenue",
+          "Distributing the final burden of tax among different groups",
+          "Calculating tax rates on different commodities",
+          "Establishing the due date for tax payments"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Tax incidence analyzes who ultimately bears the economic burden of a tax (consumers vs. producers).",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_70",
+        "prompt": "70. Schedule 'E' of the Ethiopian income tax proclamation stands for:",
+        "format": "MCQ",
+        "options": [
+          "Rental income tax",
+          "Income from employment",
+          "Other income taxes",
+          "Tax-exempt income"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Under Ethiopia's income tax proclamation: A = employment, B = rental, C = business profit, D = other income, E = exempt income.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_71",
+        "prompt": "71. Falsifying information on a tax return in order to reduce one's tax liability is called:",
+        "format": "MCQ",
+        "options": [
+          "Tax avoidance",
+          "Taxation",
+          "Tax compliance",
+          "Tax evasion"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Tax evasion is the illegal practice of hiding income or falsifying records to avoid paying owed taxes (unlike legal tax avoidance).",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_72",
+        "prompt": "72. Which of the following is NOT categorized under direct taxes?",
+        "format": "MCQ",
+        "options": [
+          "Income tax",
+          "Transfer/estate tax",
+          "Property tax",
+          "Consumption tax"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Consumption taxes (such as VAT and sales tax) are indirect taxes levied on spending rather than directly on income or wealth.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_73",
+        "prompt": "73. A tax type in which everyone pays the same percentage share of their income regardless of income level is:",
+        "format": "MCQ",
+        "options": [
+          "Regressive",
+          "Proportional",
+          "Progressive",
+          "Ability-to-pay approach"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "A proportional (flat) tax charges an identical tax rate across all income brackets.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_74",
+        "prompt": "74. Which of the following is WRONG about relative and/or absolute poverty?",
+        "format": "MCQ",
+        "options": [
+          "Absolute poverty refers to being unable to meet basic life essentials.",
+          "Where there is no absolute poverty, there can still be relative poverty.",
+          "Relative poverty refers to the inability to command sufficient resources relative to basic biological survival.",
+          "Relative poverty can be observed by comparing living standards across society."
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Relative poverty is defined by comparison to the average standard of living in one's society, not just meeting bare biological survival (which defines absolute poverty).",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_75",
+        "prompt": "75. Which of the following is NOT among the basic deprivation indicators of the Multidimensional Poverty Index (MPI)?",
+        "format": "MCQ",
+        "options": [
+          "Unimproved cooking fuel",
+          "Drinking unsafe water",
+          "Inadequate sanitation",
+          "Lack of further (university) education opportunity"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "MPI education indicators measure years of schooling and primary/basic school attendance, not higher/university education.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      }
+    ]
+  },
+  {
+    "id": "exam_g12_model_econ_chunk_3",
+    "examId": "exam_g12_model_econ",
+    "grade": 12,
+    "stream": "SOCIAL_SCIENCE",
+    "examType": "MODEL",
+    "chunkIndex": 3,
+    "questions": [
+      {
+        "id": "q_exam_g12_model_econ_76",
+        "prompt": "76. According to Amartya Sen's capability approach, poverty status is NOT defined merely by:",
+        "format": "MCQ",
+        "options": [
+          "What a person can be",
+          "A thing (commodity) that a person owns",
+          "What a person is",
+          "What a person can do"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Sen emphasizes people's freedoms — what they can do and be (capabilities) — rather than merely counting possessions/commodities.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_77",
+        "prompt": "77. The final step in measuring income inequality using the Kuznets Ratio is:",
+        "format": "MCQ",
+        "options": [
+          "Formulating the ratio/percentage of the top income group to the bottom income group",
+          "Determining the proportion of total national income received by each group",
+          "Arranging all individuals' incomes in ascending order",
+          "Dividing the population into successive deciles/quintiles"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "After sorting incomes, dividing into groups, and finding each group's income share, the final step computes the ratio of the richest group's share to the poorest group's share.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_78",
+        "prompt": "78. During the construction of the Lorenz curve, the cumulative percentage of income recipients (population) is plotted on the:",
+        "format": "MCQ",
+        "options": [
+          "Horizontal axis",
+          "Vertical axis",
+          "Line of complete equality",
+          "Gini coefficient curve"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "The horizontal (x) axis shows cumulative % of households/population; the vertical (y) axis shows cumulative % of income.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_79",
+        "prompt": "79. Which of the following reflects indigenous economic activity/knowledge?",
+        "format": "MCQ",
+        "options": [
+          "Modern transport and communication",
+          "Hotels and restaurants",
+          "Cottage industries",
+          "Large-scale commercial farming"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Traditional cottage industries (weaving, pottery, smithing) preserve and apply local indigenous knowledge and skills.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_80",
+        "prompt": "80. If the area between the Lorenz Curve and the 45° line (A) equals the total area under the 45° line (A + B = 15 units each), this shows:",
+        "format": "MCQ",
+        "options": [
+          "Completely equal income distribution",
+          "Zero Gini value",
+          "Perfectly unequal income distribution",
+          "Relative Gini value"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Gini = A / (A + B) = 15 / 15 = 1. A Gini coefficient of 1 represents perfect income inequality.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_81",
+        "prompt": "81. Which of the following was among the main objectives of the First Five-Year National Plan (1957–1961) of the Imperial Government?",
+        "format": "MCQ",
+        "options": [
+          "Changing the agricultural economy to an agro-industrial economy",
+          "Diversification of production to increase overall growth",
+          "Development of a strong infrastructure (especially transport and communications)",
+          "Improvement in peasant agriculture solely"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Ethiopia's First Five-Year Plan (1957–1961) prioritized physical infrastructure — particularly roads, railways, ports, and telecommunications.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_82",
+        "prompt": "82. The fourth phase of the Derg's National Development Plan did NOT include:",
+        "format": "MCQ",
+        "options": [
+          "National and political stability",
+          "A ten-year (1984–1994) perspective plan",
+          "Enhancement of exports with improvement in livestock quality",
+          "Growing the manufacturing sector"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "The period was marked by severe civil war and political instability — stability was absent rather than achieved.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_83",
+        "prompt": "83. Which of the following was NOT among the major goals of the 2010/11–2014/15 national development plan (GTP I)?",
+        "format": "MCQ",
+        "options": [
+          "Peace, democracy, and development",
+          "Alleviation of poverty",
+          "Ensuring peace and security",
+          "Ancillary governance"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "The plan emphasized good/democratic governance, poverty alleviation, and rapid growth — not 'ancillary governance'.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_84",
+        "prompt": "84. Which of the following is correct about the Sustainable Development and Poverty Reduction Program (SDPRP)?",
+        "format": "MCQ",
+        "options": [
+          "Industry-led development",
+          "Agricultural Development-Led Industrialization (ADLI)",
+          "Socialist principles and ideology for development",
+          "Nationalization and restructuring the economy"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "SDPRP (2002/03–2004/05) was anchored on four pillars, foremost among them ADLI (Agricultural Development-Led Industrialization).",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_85",
+        "prompt": "85. Between 2010 and 2020, which sector recorded the highest average contribution to Ethiopia's GDP growth?",
+        "format": "MCQ",
+        "options": [
+          "Agriculture",
+          "Industry",
+          "Service sector",
+          "Manufacturing"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Over 2010–2020, the service sector expanded rapidly to hold the largest share of GDP and drive GDP growth alongside construction/industry.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_86",
+        "prompt": "86. Which of the following was NOT among Ethiopia's major development challenges between 2010 and 2020?",
+        "format": "MCQ",
+        "options": [
+          "Failure to ensure inclusive/quality economic growth",
+          "External debt distress",
+          "Imbalance between domestic saving and investment",
+          "11% average per-year economic growth"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Achieving high average GDP growth (~9–11%) was a notable *achievement*, whereas debt stress, saving-investment gaps, and growth quality were challenges.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_87",
+        "prompt": "87. Fiscal decentralization refers to:",
+        "format": "MCQ",
+        "options": [
+          "Devolution of taxing and spending power from central government to regional governments",
+          "Centralizing taxing and spending power at the central level",
+          "Measuring government size via centralization ratio",
+          "Eliminating fiscal equalization"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Fiscal decentralization transfers revenue-raising and expenditure responsibilities from federal to regional/local authorities.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_88",
+        "prompt": "88. Which of the following did NOT characterize the Derg's National Development Plan?",
+        "format": "MCQ",
+        "options": [
+          "Centrally planned economy",
+          "Industry-led development strategy",
+          "Agricultural Development-Led Industrialization (ADLI)",
+          "Marginalization of private commercial farming"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "ADLI was introduced after 1991 under the EPRDF/FDRE era, not during the Derg regime.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_89",
+        "prompt": "89. Which of the following is NOT among the major economic challenges of the two GTPs (GTP I & GTP II)?",
+        "format": "MCQ",
+        "options": [
+          "Failure to ensure quality economic growth",
+          "External debt distress",
+          "Balanced economic growth",
+          "Challenges to stable inflation"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Balanced economic growth is a desirable *goal*, not a challenge/problem.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_90",
+        "prompt": "90. Which of the following is NOT among the long-term development outcomes targeted in the Ten-Year Development Plan ('Pathway to Prosperity')?",
+        "format": "MCQ",
+        "options": [
+          "It is only a five-year national development plan",
+          "Improving income level and wealth accumulation of society",
+          "Providing basic economic and social services",
+          "Creating an enabling and just environment"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "The Prosperity plan ('Homegrown / Pathway to Prosperity') is a 10-year perspective plan (2021–2030), not merely a 5-year plan.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_91",
+        "prompt": "91. Which Ethiopian tax type has rates ranging from 5% to 500%?",
+        "format": "MCQ",
+        "options": [
+          "Turnover tax (TOT)",
+          "Excise tax",
+          "Sur-tax",
+          "Customs duty"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Excise tax in Ethiopia covers a wide schedule of luxury and demerit goods, with rates historically stretching from 5% up to 500%.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_92",
+        "prompt": "92. Given limited resources, rapid population growth CANNOT cause:",
+        "format": "MCQ",
+        "options": [
+          "Disturbance of the land-to-person ratio",
+          "Increased disguised unemployment",
+          "Decreased pressure on land by the population",
+          "More landless workers earning lower wages"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Rapid population growth *increases* pressure on fixed land resources; it never decreases pressure on land.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_93",
+        "prompt": "93. Which of the following is NOT from the National Development Plan of the Derg?",
+        "format": "MCQ",
+        "options": [
+          "Nationalization of private enterprises",
+          "Industry-led economic development",
+          "Agriculture-led industrialization (ADLI) development program",
+          "Socialist principles and ideology for development"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "ADLI belongs to the post-1991 development strategy, whereas the Derg followed socialist central planning and nationalization.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_94",
+        "prompt": "94. To make Ethiopia an African beacon of prosperity, which is NOT among the major development objectives?",
+        "format": "MCQ",
+        "options": [
+          "Ensuring structural economic transformation",
+          "Building strong and inclusive institutions",
+          "Maintaining macroeconomic stability",
+          "Creating a command economic system dominated by the public sector"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Current reform policies aim to expand private-sector participation and market efficiency — not establish a command economy.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_95",
+        "prompt": "95. Which resource category is MISMATCHED with its examples?",
+        "format": "MCQ",
+        "options": [
+          "Biologically renewable → forests, fish, animal populations, and biomass stock",
+          "Renewable physical stocks → soil structure and fertility, the ozone layer, and waste-processing capacity",
+          "Non-monetized resources → goods and services traded at market prices",
+          "Free resources → solar energy, fresh air, rivers and lakes"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Non-monetized resources are unpriced ecosystem/subsistence services, NOT goods and services traded at market prices.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_96",
+        "prompt": "96. Global warming and climate change are linked in that both:",
+        "format": "MCQ",
+        "options": [
+          "Affect the overall nation's economy negatively",
+          "Benefit society by providing guaranteed economic gain",
+          "Have no economic impact at the joint level",
+          "Are common rural problems rather than urban"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Both disrupt agriculture, infrastructure, health, and ecosystems, imposing significant negative economic costs.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_97",
+        "prompt": "97. Which of the following is NOT correct about a green economy? It is an economy that:",
+        "format": "MCQ",
+        "options": [
+          "Results in improved human well-being and social equity",
+          "Reduces environmental risks and ecological scarcities",
+          "Uses low carbon and saves the environment",
+          "Increases the emission of greenhouse gases (GHGs)"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "A green economy strictly aims to *reduce* — not increase — greenhouse gas emissions and environmental damage.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_98",
+        "prompt": "98. Which of the following is INCORRECT about greenhouse gases (GHGs)?",
+        "format": "MCQ",
+        "options": [
+          "An increase in economic activity tends to increase their emissions.",
+          "Their emission has no relation to economic activities and outcomes.",
+          "They are both natural and anthropogenic, absorbing and emitting radiation.",
+          "Their atmospheric concentration has grown since pre-industrial times."
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "GHG emissions are tightly linked to industrial, agricultural, energy, and transport activities.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_99",
+        "prompt": "99. Taking action on mitigation and adaptation to climate change is the responsibility of:",
+        "format": "MCQ",
+        "options": [
+          "Developed countries only",
+          "Least developed countries only",
+          "Developing countries only",
+          "Countries worldwide"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Climate change is a global collective-action challenge requiring mitigation and adaptation efforts from countries worldwide.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_econ_100",
+        "prompt": "100. Environmental challenges in developing countries CANNOT be characterized by:",
+        "format": "MCQ",
+        "options": [
+          "Lack of access to clean water and sanitation",
+          "Indoor air pollution from biomass stoves",
+          "Deforestation and severe soil degradation",
+          "Easy access to economic alternatives for sustainable patterns of living"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Poverty limits access to sustainable alternatives; lack of clean water, biomass smoke, and deforestation are real challenges.",
+        "topicTag": "Economics Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      }
+    ]
+  }
+]

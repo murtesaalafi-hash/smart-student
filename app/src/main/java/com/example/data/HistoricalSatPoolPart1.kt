@@ -1,0 +1,235 @@
+package com.example.data
+
+import com.example.model.ExamQuestion
+import com.example.model.QuestionFormat
+
+internal data class TaggedSatQuestion(
+    val sourceYear: Int,
+    val isQuantitative: Boolean,
+    val question: ExamQuestion,
+)
+
+private fun sq(
+    sourceYear: Int,
+    isQuantitative: Boolean,
+    id: String,
+    prompt: String,
+    options: List<String>,
+    correct: Int,
+    topic: String,
+    explanation: String,
+    contextPassage: String? = null,
+): TaggedSatQuestion = TaggedSatQuestion(
+    sourceYear = sourceYear,
+    isQuantitative = isQuantitative,
+    question = ExamQuestion(
+        id = id,
+        prompt = prompt,
+        format = QuestionFormat.MULTIPLE_CHOICE,
+        options = options,
+        correctOptionIndex = correct,
+        marks = 2,
+        explanation = explanation,
+        topicTag = topic,
+        contextPassage = contextPassage,
+    ),
+)
+
+private const val SAT_PASSAGE_HYDROLOGY =
+    "Highland watersheds regulate seasonal water availability across East Africa by capturing " +
+        "orographic rainfall and releasing baseflow steadily during dry months. When native montane " +
+        "forest cover is replaced by bare cropland without terracing, surface runoff spikes during " +
+        "storms while dry-season springs diminish. Consequently, downstream irrigation and hydropower " +
+        "reservoirs suffer simultaneously from heavy siltation and wider seasonal flow swings."
+
+private const val SAT_PASSAGE_METACOGNITION =
+    "Educational psychologists distinguish between fluency illusions and genuine mastery. Students " +
+        "who reread highlighted notes often mistake ease of recognition for durable recall, scoring " +
+        "poorly on delayed problem-solving tests. By contrast, retrieval practice—testing oneself " +
+        "without looking at the text—feels more effortful in the short term yet strengthens neural " +
+        "pathways that transfer across unfamiliar exam questions."
+
+private const val SAT_PASSAGE_URBAN_TRANSIT =
+    "Expanding highway lanes rarely eliminates urban traffic congestion for long because wider roads " +
+        "induce additional private car trips, a phenomenon planners term induced demand. Cities that " +
+        "pair dedicated bus rapid transit corridors with safe pedestrian walkways move more commuters " +
+        "per meter of street width while lowering per-capita fuel expenditure and particulate emissions."
+
+internal fun createHistoricalSatPoolPart1(): List<TaggedSatQuestion> = listOf(
+    // Analogy
+    sq(1995, false, "satp1_01", "ANALOGY: SCALPEL : SURGEON ::",
+        listOf("Chisel : Sculptor", "Canvas : Paint", "Hospital : Nurse", "Microscope : Slide"),
+        0, "Verbal - Analogy", "A scalpel is the primary cutting tool used by a surgeon, just as a chisel is the shaping tool used by a sculptor."),
+    sq(1996, false, "satp1_02", "ANALOGY: ARCHIPELAGO : ISLAND ::",
+        listOf("Constellation : Star", "Ocean : Wave", "Continent : Country", "Library : Author"),
+        0, "Verbal - Analogy", "An archipelago is a group or cluster of islands, just as a constellation is a group of stars."),
+    sq(1997, false, "satp1_03", "ANALOGY: DROUGHT : FAMINE ::",
+        listOf("Spark : Wildfire", "Harvest : Grain", "Winter : Frostbite", "Compass : Direction"),
+        0, "Verbal - Analogy", "Severe drought can trigger famine, just as a spark can trigger a wildfire."),
+    sq(1998, false, "satp1_04", "ANALOGY: THERMOMETER : TEMPERATURE ::",
+        listOf("Barometer : Pressure", "Clock : Pendulum", "Speedometer : Highway", "Map : Compass"),
+        0, "Verbal - Analogy", "A thermometer measures temperature, and a barometer measures atmospheric pressure."),
+    sq(1999, false, "satp1_05", "ANALOGY: EPILOGUE : NOVEL ::",
+        listOf("Coda : Symphony", "Chapter : Index", "Prologue : Title", "Stanza : Poem"),
+        0, "Verbal - Analogy", "An epilogue is the concluding section of a novel, just as a coda is the concluding section of a symphony."),
+    sq(2000, false, "satp1_06", "ANALOGY: FRUGAL : MISERLY ::",
+        listOf("Confident : Arrogant", "Brave : Cowardly", "Silent : Loud", "Generous : Wealthy"),
+        0, "Verbal - Analogy", "Frugal is a moderate positive trait whose extreme excess becomes miserly, just as confident taken to excess becomes arrogant."),
+    sq(2001, false, "satp1_07", "ANALOGY: CATERPILLAR : BUTTERFLY ::",
+        listOf("Tadpole : Frog", "Nest : Bird", "Acorn : Branch", "Seed : Soil"),
+        0, "Verbal - Analogy", "A caterpillar undergoes metamorphosis into a butterfly, just as a tadpole metamorphoses into a frog."),
+    sq(2002, false, "satp1_08", "ANALOGY: OPAQUE : LIGHT ::",
+        listOf("Impermeable : Fluid", "Transparent : Glass", "Rigid : Steel", "Conductive : Heat"),
+        0, "Verbal - Analogy", "An opaque material prevents light from passing through, just as an impermeable barrier prevents fluid from passing through."),
+    sq(2003, false, "satp1_09", "ANALOGY: LEXICON : WORDS ::",
+        listOf("Atlas : Maps", "Dictionary : Pages", "Museum : Tickets", "Grammar : Paragraphs"),
+        0, "Verbal - Analogy", "A lexicon is a compiled collection of words, just as an atlas is a compiled collection of maps."),
+    sq(2004, false, "satp1_10", "ANALOGY: ANESTHETIC : PAIN ::",
+        listOf("Sedative : Anxiety", "Vitamin : Fruit", "Bandage : Fracture", "Antidote : Venom"),
+        0, "Verbal - Analogy", "An anesthetic suppresses the sensation of pain, just as a sedative calms and reduces anxiety."),
+    sq(2005, false, "satp1_11", "ANALOGY: PLAGIARISM : AUTHOR ::",
+        listOf("Forgery : Painter", "Critique : Reader", "Royalty : Publisher", "Translation : Linguist"),
+        0, "Verbal - Analogy", "Plagiarism misappropriates the work of an original author, just as forgery fakes or misappropriates the work of a painter."),
+
+    // Synonyms
+    sq(2006, false, "satp1_12", "Choose the word closest in meaning to UBIQUITOUS.",
+        listOf("Omnipresent", "Obsolete", "Scarce", "Secretive"),
+        0, "Verbal - Synonym", "Ubiquitous means present or found everywhere, matching omnipresent."),
+    sq(2007, false, "satp1_13", "Choose the word closest in meaning to EPHEMERAL.",
+        listOf("Fleeting", "Perpetual", "Granite", "Deliberate"),
+        0, "Verbal - Synonym", "Ephemeral describes something lasting for a very short time (fleeting)."),
+    sq(2008, false, "satp1_14", "Choose the word closest in meaning to PRAGMATIC.",
+        listOf("Practical", "Fanciful", "Obstinate", "Indifferent"),
+        0, "Verbal - Synonym", "Pragmatic means dealing with matters sensibly and realistically based on practical considerations."),
+    sq(2009, false, "satp1_15", "Choose the word closest in meaning to AMBIGUOUS.",
+        listOf("Vague", "Explicit", "Unanimous", "Rigid"),
+        0, "Verbal - Synonym", "Ambiguous means open to more than one interpretation or unclear (vague)."),
+    sq(2010, false, "satp1_16", "Choose the word closest in meaning to MITIGATE.",
+        listOf("Alleviate", "Aggravate", "Fabricate", "Prolong"),
+        0, "Verbal - Synonym", "To mitigate means to make less severe or painful, which is synonymous with alleviate."),
+    sq(2011, false, "satp1_17", "Choose the word closest in meaning to CANDID.",
+        listOf("Frank", "Deceptive", "Timid", "Ornate"),
+        0, "Verbal - Synonym", "Candid means truthful, straightforward, and frank."),
+    sq(2012, false, "satp1_18", "Choose the word closest in meaning to METICULOUS.",
+        listOf("Fastidious", "Careless", "Hasty", "Superficial"),
+        0, "Verbal - Synonym", "Meticulous means showing great attention to detail, synonymous with fastidious."),
+    sq(2013, false, "satp1_19", "Choose the word closest in meaning to RESILIENT.",
+        listOf("Adaptable and quick to recover", "Fragile and brittle", "Unwilling to change", "Easily discouraged"),
+        0, "Verbal - Synonym", "Resilient describes the capacity to withstand or recover quickly from difficulty."),
+    sq(1995, false, "satp1_20", "Choose the word closest in meaning to CORROBORATE.",
+        listOf("Substantiate", "Contradict", "Postpone", "Conceal"),
+        0, "Verbal - Synonym", "To corroborate means to confirm or give supporting evidence (substantiate)."),
+
+    // Antonyms
+    sq(1996, false, "satp1_21", "Choose the word most nearly OPPOSITE in meaning to VERBOSE.",
+        listOf("Concise", "Talkative", "Eloquent", "Repetitive"),
+        0, "Verbal - Antonym", "Verbose means using more words than needed; its antonym is concise."),
+    sq(1997, false, "satp1_22", "Choose the word most nearly OPPOSITE in meaning to BENEVOLENT.",
+        listOf("Malevolent", "Charitable", "Cordial", "Humble"),
+        0, "Verbal - Antonym", "Benevolent means well-meaning and kindly, whereas malevolent means wishing harm."),
+    sq(1998, false, "satp1_23", "Choose the word most nearly OPPOSITE in meaning to AUGMENT.",
+        listOf("Diminish", "Expand", "Multiply", "Fortify"),
+        0, "Verbal - Antonym", "Augment means to increase or add to; diminish is the direct opposite."),
+    sq(1999, false, "satp1_24", "Choose the word most nearly OPPOSITE in meaning to TRANQUIL.",
+        listOf("Turbulent", "Placid", "Serene", "Composed"),
+        0, "Verbal - Antonym", "Tranquil means calm and peaceful, whereas turbulent means chaotic or agitated."),
+    sq(2000, false, "satp1_25", "Choose the word most nearly OPPOSITE in meaning to LUCID.",
+        listOf("Obscure", "Clear", "Coherent", "Radiant"),
+        0, "Verbal - Antonym", "Lucid means clear and easy to understand; obscure means unclear or hidden."),
+    sq(2001, false, "satp1_26", "Choose the word most nearly OPPOSITE in meaning to SCARCITY.",
+        listOf("Abundance", "Famine", "Shortage", "Dearth"),
+        0, "Verbal - Antonym", "Scarcity denotes insufficiency; abundance denotes plentiful supply."),
+    sq(2002, false, "satp1_27", "Choose the word most nearly OPPOSITE in meaning to ARDUOUS.",
+        listOf("Effortless", "Strenuous", "Grueling", "Burdensome"),
+        0, "Verbal - Antonym", "Arduous means requiring strenuous effort; effortless is its opposite."),
+    sq(2003, false, "satp1_28", "Choose the word most nearly OPPOSITE in meaning to RIGID.",
+        listOf("Pliable", "Stiff", "Inflexible", "Stern"),
+        0, "Verbal - Antonym", "Rigid means stiff and unyielding; pliable means flexible and easily bent or adapted."),
+
+    // Sentence Completion
+    sq(2004, false, "satp1_29", "Although early critics dismissed the architect's design as overly ______, engineers later praised its structural ______.",
+        listOf("austere ... elegance", "delicate ... weakness", "flawed ... collapse", "chaotic ... disorder"),
+        0, "Verbal - Sentence Completion", "'Although' signals contrast: critics called it overly austere (plain), whereas engineers praised its elegance."),
+    sq(2005, false, "satp1_30", "Because the historical archive had suffered water damage, several crucial dates remained ______ despite months of restoration.",
+        listOf("illegible", "conspicuous", "verified", "exhaustive"),
+        0, "Verbal - Sentence Completion", "Water damage on documents leaves dates hard or impossible to read (illegible)."),
+    sq(2006, false, "satp1_31", "Far from acting ______ toward newcomers, the senior researcher went out of her way to mentor every intern.",
+        listOf("aloof", "hospitable", "attentive", "sympathetic"),
+        0, "Verbal - Sentence Completion", "'Far from' sets up contrast with 'mentor every intern,' pointing to aloof (distant or unfriendly)."),
+    sq(2007, false, "satp1_32", "A careful scientist avoids jumping to sweeping generalizations until repeated trials ______ the initial hypothesis.",
+        listOf("substantiate", "discredit", "neglect", "obscure"),
+        0, "Verbal - Sentence Completion", "Repeated trials either verify/substantiate or refute a hypothesis before broad claims are made."),
+    sq(2008, false, "satp1_33", "Rather than ______ the dispute, the mediator's calm tone helped both committees reach a practical compromise.",
+        listOf("exacerbating", "resolving", "calming", "settling"),
+        0, "Verbal - Sentence Completion", "'Rather than' contrasts worsening (exacerbating) the dispute with reaching compromise."),
+    sq(2009, false, "satp1_34", "The diplomat's reply was deliberately ______ so that neither delegation could claim she had favored its proposal.",
+        listOf("ambiguous", "partisan", "blunt", "reckless"),
+        0, "Verbal - Sentence Completion", "A reply designed not to commit to either side is deliberately ambiguous."),
+    sq(2010, false, "satp1_35", "Because drought-tolerant millet thrives in thin soils, agricultural extension officers strongly ______ its cultivation in arid districts.",
+        listOf("advocate", "prohibit", "deride", "suspend"),
+        0, "Verbal - Sentence Completion", "A crop well suited to dry districts is naturally recommended or advocated by extension officers."),
+    sq(2011, false, "satp1_36", "Even after prolonged questioning, the witness offered only ______ answers, revealing little beyond what was already recorded.",
+        listOf("terse", "comprehensive", "elaborate", "loquacious"),
+        0, "Verbal - Sentence Completion", "Terse means brief and uncommunicative, matching 'revealing little'."),
+
+    // Logical & Analytical Reasoning
+    sq(2012, false, "satp1_37", "All certified librarians at the college hold a bachelor's degree. Some graduates of the history department are certified librarians. Which statement MUST follow?",
+        listOf("Some graduates of the history department hold a bachelor's degree.", "All history graduates are certified librarians.", "Every person with a bachelor's degree is a librarian.", "No history graduate lacks library certification."),
+        0, "Analytical Reasoning", "Since some history graduates are certified librarians and all certified librarians hold a bachelor's degree, those history graduates must hold a bachelor's degree."),
+    sq(2013, false, "satp1_38", "If the laboratory alarm sounds, every student evacuates to the courtyard. The alarm did not sound today. What can be validly concluded?",
+        listOf("Nothing can be concluded with certainty about whether students entered the courtyard.", "No student went to the courtyard today.", "At least one student stayed in the laboratory all day.", "The courtyard gate was locked today."),
+        0, "Analytical Reasoning", "Denying the antecedent ('not alarm') does not rule out students going to the courtyard for other reasons."),
+    sq(1995, false, "satp1_39", "Five runners—A, B, C, D, and E—finish a race with no ties. B finishes immediately ahead of C. A finishes behind D but ahead of B. E finishes last. Who finishes second?",
+        listOf("A", "B", "C", "D"),
+        0, "Analytical Reasoning", "From E last, B right before C, and D > A > B, the unique order from first to fifth is D, A, B, C, E. Hence A is second."),
+    sq(1996, false, "satp1_40", "In a study group, whenever Hanna attends, Dawit attends. Whenever Dawit attends, Meron brings flashcards. Today Meron did not bring flashcards. Which statement is definitely true?",
+        listOf("Hanna did not attend today.", "Hanna attended without Dawit.", "Dawit attended alone.", "The study group was canceled."),
+        0, "Analytical Reasoning", "By contraposition: no flashcards -> Dawit did not attend -> Hanna did not attend."),
+    sq(1997, false, "satp1_41", "Four textbooks (Biology, Chemistry, History, Physics) are stacked vertically. Physics is directly above Chemistry. History is below Biology but above Physics. Which book is on top of the stack?",
+        listOf("Biology", "History", "Physics", "Chemistry"),
+        0, "Analytical Reasoning", "Order from top to bottom: Biology > History > Physics > Chemistry."),
+    sq(1998, false, "satp1_42", "A survey shows that towns with more public libraries also report higher rates of adult employment. Which criticism identifies a flaw in concluding that building libraries automatically creates jobs?",
+        listOf("Larger or wealthier towns can simultaneously afford more libraries and host more employers.", "Some libraries employ fewer than ten staff members.", "Books in libraries cover fiction as well as economics.", "Adult readers occasionally borrow magazines instead of novels."),
+        0, "Analytical Reasoning", "Wealth/population size is a confounding variable that explains both more libraries and higher employment (correlation vs causation)."),
+    sq(1999, false, "satp1_43", "Every committee meeting requires either the chair or the vice-chair, and at least one student representative. If the chair is absent and two teachers attend, what else MUST be true for the meeting to be valid?",
+        listOf("Both the vice-chair and at least one student representative attend.", "The chair sends an email proxy instead of the vice-chair.", "At least three teachers must attend.", "No student representative is required when teachers attend."),
+        0, "Analytical Reasoning", "Without the chair, the vice-chair is mandatory, and the student-representative rule always applies."),
+    sq(2000, false, "satp1_44", "A company claims its new battery lasts 40% longer than standard batteries because testers watched videos continuously for 14 hours. Which additional detail is most essential to evaluate this claim?",
+        listOf("How many hours a standard battery lasted under the exact same video-playback test", "What color casing the new battery uses", "The name of the store where the video screen was purchased", "Whether testers preferred watching documentaries or sports"),
+        0, "Analytical Reasoning", "A percentage comparison ('40% longer') cannot be evaluated without the baseline runtime of the standard battery under identical test conditions."),
+    sq(2001, false, "satp1_45", "No reptile has fur. All bats have fur. Therefore, which conclusion is logically valid?",
+        listOf("No bat is a reptile.", "All furry animals are bats.", "Some reptiles fly at night.", "Bats are cold-blooded."),
+        0, "Analytical Reasoning", "Since bats have fur and no reptile has fur, the sets of bats and reptiles are disjoint."),
+
+    // Reading Comprehension
+    sq(2002, false, "satp1_46", "According to the passage on highland watersheds, replacing terraced native forest with bare cropland produces which paired consequence downstream?",
+        listOf("Increased siltation alongside greater seasonal swings in river flow", "Permanent elimination of wet-season floods", "Higher dry-season spring output", "Reduced sediment buildup in hydropower reservoirs"),
+        0, "Reading Comprehension", "The passage states that downstream reservoirs suffer simultaneously from heavy siltation and wider seasonal flow swings.", SAT_PASSAGE_HYDROLOGY),
+    sq(2003, false, "satp1_47", "In the watershed passage, 'orographic rainfall' most directly helps highland watersheds to:",
+        listOf("Replenish baseflow that feeds springs during dry months", "Accelerate soil erosion on bare slopes", "Eliminate the need for irrigation networks", "Prevent cloud formation over mountains"),
+        0, "Reading Comprehension", "Highland watersheds capture orographic rainfall and release baseflow steadily during dry months.", SAT_PASSAGE_HYDROLOGY),
+    sq(2004, false, "satp1_48", "What is the primary purpose of the passage on highland watersheds?",
+        listOf("To explain how upland forest cover stabilizes downstream water supply and reservoir health", "To argue against building hydropower turbines anywhere in East Africa", "To describe mineral composition in volcanic soils", "To compare marine and freshwater ecosystems"),
+        0, "Reading Comprehension", "The passage links montane vegetation cover directly to regulated baseflow, reduced runoff spikes, and reservoir protection.", SAT_PASSAGE_HYDROLOGY),
+    sq(2005, false, "satp1_49", "According to the metacognition passage, why do students who repeatedly reread highlighted notes often underperform on delayed tests?",
+        listOf("Ease of recognizing familiar text creates an illusion of genuine mastery.", "Highlighting ink chemically fades before exam week.", "Delayed exams test completely unrelated subjects.", "Teachers penalize students who own highlighters."),
+        0, "Reading Comprehension", "The passage calls this a 'fluency illusion': ease of recognition is mistaken for durable recall.", SAT_PASSAGE_METACOGNITION),
+    sq(2006, false, "satp1_50", "In the metacognition passage, retrieval practice feels more effortful initially primarily because it:",
+        listOf("Requires recalling concepts without looking at the source text, strengthening transferable memory", "Forces students to memorize page numbers verbatim", "Eliminates sleep during exam preparation", "Replaces problem solving with passive copying"),
+        0, "Reading Comprehension", "Testing oneself without viewing the text is effortful in the short run but builds pathways that transfer to novel problems.", SAT_PASSAGE_METACOGNITION),
+    sq(2007, false, "satp1_51", "Which study habit best reflects the author's recommendation in the metacognition passage?",
+        listOf("Closing the textbook to work out practice problems and explain ideas from memory", "Underlining every paragraph in bright yellow ink four times", "Reading a summary chapter right before falling asleep without testing", "Copying class notes neatly with colored pens"),
+        0, "Reading Comprehension", "Working from memory without peeking exemplifies active retrieval practice.", SAT_PASSAGE_METACOGNITION),
+    sq(2008, false, "satp1_52", "In the urban transit passage, what does 'induced demand' refer to?",
+        listOf("Additional private car trips stimulated by adding new highway lanes", "Mandatory fuel rationing during municipal festivals", "Higher bus fares imposed on weekend commuters", "Seasonal migration between rural provinces"),
+        0, "Reading Comprehension", "The passage defines induced demand as wider roads attracting additional private car travel.", SAT_PASSAGE_URBAN_TRANSIT),
+    sq(2009, false, "satp1_53", "Which policy does the urban transit passage identify as more effective than widening highways alone?",
+        listOf("Combining dedicated bus rapid transit corridors with safe pedestrian walkways", "Removing sidewalks to create extra parking spaces", "Subsidizing private vehicle purchases for commuters", "Closing bus stations during rush hour"),
+        0, "Reading Comprehension", "The passage cites dedicated bus rapid transit paired with pedestrian walkways as moving more people per meter with lower emissions.", SAT_PASSAGE_URBAN_TRANSIT),
+    sq(2010, false, "satp1_54", "The tone of the urban transit passage is best described as:",
+        listOf("Analytical and policy-oriented", "Satirical and mocking", "Nostalgic and poetic", "Indifferent and skeptical of all travel"),
+        0, "Reading Comprehension", "The author objectively explains induced demand and compares commuter throughput across transit designs.", SAT_PASSAGE_URBAN_TRANSIT),
+    sq(2011, false, "satp1_55", "Based on the three passages together, which shared theme appears in both watershed management and urban transit planning?",
+        listOf("Short-sighted interventions fail unless system-wide downstream or behavioral effects are addressed.", "Natural ecosystems always outperform mechanical engineering without human care.", "Digital computers should replace city planners and hydrologists.", "Higher rainfall automatically reduces highway congestion."),
+        0, "Reading Comprehension", "Clearing upland forests and simply widening highways both overlook system-level feedback (runoff spikes/siltation and induced traffic demand).", SAT_PASSAGE_URBAN_TRANSIT),
+)

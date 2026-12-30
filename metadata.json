@@ -1,0 +1,6 @@
+{
+  "name": "Smart Student",
+  "description": "Grades 9-12 learning platform with interactive courses, notes, flashcards, video lessons, grade-based exams, analytics, and study planner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,1402 @@
+[
+  {
+    "id": "exam_final_course_g10_chem_chunk_0",
+    "examId": "exam_final_course_g10_chem",
+    "grade": 10,
+    "stream": "GENERAL",
+    "examType": "FINAL",
+    "chunkIndex": 0,
+    "questions": [
+      {
+        "id": "exam_final_course_g10_chem_q1",
+        "prompt": "1. Why is zinc oxide (ZnO) dissolved successfully by BOTH sulfuric acid AND sodium hydroxide solution?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "ZnO is amphoteric, acting as a base toward H₂SO₄ and as an acid toward NaOH",
+          "ZnO decomposes into pure neon gas",
+          "ZnO dissolves equally well in pure oil",
+          "It is a neutral oxide"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Dual reactivity characterizes amphoteric oxides (ZnO, Al₂O₃, PbO, SnO).",
+        "topicTag": "Unit 3: Oxides",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q2",
+        "prompt": "2. Which nonmetal oxide causes brown photochemical smog around dense traffic AND yields nitric acid rain?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Nitrogen dioxide (NO₂)",
+          "Carbon monoxide (CO)",
+          "Nitrous oxide (N₂O)",
+          "Calcium oxide (CaO)"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "NO₂ is a toxic reddish-brown acidic oxide.",
+        "topicTag": "Unit 3: Oxides",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q3",
+        "prompt": "3. If 0.005 M H₂SO₄ (diprotic strong acid) is completely ionized in water, what is [H⁺] and approximate pH?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "[H⁺] = 0.010 M; pH = 2.0",
+          "[H⁺] = 0.005 M; pH = 5.0",
+          "[H⁺] = 0.020 M; pH = 12.0",
+          "[H⁺] = 0.001 M; pH = 3.0"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Each H₂SO₄ yields 2 H⁺ → 2 × 0.005 = 0.010 M = 10⁻² M → pH = 2.0.",
+        "topicTag": "Unit 3: pH",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q4",
+        "prompt": "4. Why is an aqueous solution of 1.0 M CH₃COOH (vinegar) a weaker electrical conductor than 1.0 M HCl?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Weak acetic acid ionizes only slightly into ions, whereas strong HCl ionizes ~100% producing far more charge carriers",
+          "Acetic acid contains zero hydrogen atoms",
+          "HCl is insoluble in water",
+          "Vinegar is purely metallic"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Electrical conductivity tracks freely mobile dissolved ion concentration.",
+        "topicTag": "Unit 3: Acids & Bases",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q5",
+        "prompt": "5. Which acid–base pair exemplifies a *Brønsted–Lowry conjugate pair* in NH₃ + H₂O ⇌ NH₄⁺ + OH⁻?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "NH₃ and NH₄⁺ (plus H₂O and OH⁻)",
+          "NH₃ and OH⁻",
+          "H₂O and NH₄⁺",
+          "H₂O and NH₃"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Conjugate partners differ strictly by one transferred H⁺.",
+        "topicTag": "Unit 3: Acids & Bases",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q6",
+        "prompt": "6. Why can anhydrous blue CoCl₂ paper or white CuSO₄ powder detect trace liquid water accurately?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "They form colored hydrated crystals (pink CoCl₂·6H₂O and blue CuSO₄·5H₂O) capturing water of crystallization",
+          "Water melts them into carbon",
+          "Both boil at −10 °C",
+          "Water turns them into pure iron"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Hydration color shifts provide sensitive moisture tests.",
+        "topicTag": "Unit 3: Salts",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q7",
+        "prompt": "7. Which reagent safely dries wet **ammonia gas (NH₃)** in a laboratory setup?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Quicklime (CaO, basic oxide)",
+          "Concentrated H₂SO₄ (reacts violently with NH₃)",
+          "Liquid HCl (neutralizes NH₃)",
+          "Nitric acid"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Acidic drying agents chemically neutralize basic gases; use basic CaO instead.",
+        "topicTag": "Unit 3: Salts & Oxides",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q8",
+        "prompt": "8. How do you separate a mixture of solid sodium chloride (soluble) and chalk CaCO₃ (insoluble)?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Dissolve in water → filter out insoluble CaCO₃ → evaporate filtrate to recover crystalline NaCl",
+          "Heat both to 50 °C expecting salt to sublime",
+          "Pass a magnet over them",
+          "Mix with liquid olive oil"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Solubility difference cleanly enables filtration + evaporation.",
+        "topicTag": "Unit 3: Salts",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q9",
+        "prompt": "9. Which gas formula is produced when hydrogen peroxide (H₂O₂) decomposes rapidly in the presence of MnO₂ catalyst?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "O₂ (2H₂O₂ → 2H₂O + O₂)",
+          "H₂ alone",
+          "CO₂",
+          "N₂O"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Manganese dioxide catalyzes rapid oxygen liberation without being consumed.",
+        "topicTag": "Unit 3: Peroxides",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q10",
+        "prompt": "10. Why is Na₂CO₃ (washing soda) solution mildly alkaline in water even though it contains NO OH⁻ ion directly?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Carbonate ions (CO₃²⁻) hydrolyze water weakly producing HCO₃⁻ and OH⁻",
+          "Sodium metal burns underwater",
+          "Na₂CO₃ contains peroxide bonds",
+          "CO₃²⁻ donates protons"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Salts of strong bases and weak acids hydrolyze to yield pH > 7.",
+        "topicTag": "Unit 3: Salts",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q11",
+        "prompt": "11. Which indicator pair gives yellow in 0.1 M NaOH and colorless in 0.1 M HCl respectively?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Methyl orange (yellow in base) and phenolphthalein (colorless in acid)",
+          "Litmus (red in base) and phenolphthalein (pink in acid)",
+          "Both pink in acid",
+          "Both black in water"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Accurate indicator matching aligns color transition windows cleanly.",
+        "topicTag": "Unit 3: Indicators",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q12",
+        "prompt": "12. Which salt is specifically injected or swallowed as a safe opaque **meal** before digestive-tract X-ray imaging?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Barium sulfate (BaSO₄, totally insoluble and non-toxic)",
+          "Sodium hydroxide (NaOH)",
+          "Soluble barium chloride (BaCl₂, toxic!)",
+          "Lead nitrate (Pb(NO₃)₂)"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Extreme insolubility prevents toxic Ba²⁺ absorption into blood.",
+        "topicTag": "Unit 3: Salts",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q13",
+        "prompt": "13. What does the oxidation number −1 in BaO₂ confirm?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "It is a barium peroxide containing an O–O linkage",
+          "It is an acidic oxide",
+          "It is a normal hydroxide",
+          "Barium has charge +4"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Group 2 Ba is always +2, leaving each O at −1.",
+        "topicTag": "Unit 3: Oxides",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q14",
+        "prompt": "14. Why do farmers avoid applying lime (CaO) and ammonium fertilizers (NH₄NO₃) together on wet soil the same day?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Basic CaO releases NH₃ gas from ammonium ions, wasting expensive soil nitrogen into air",
+          "They freeze soil moisture into ice",
+          "They combine into table salt",
+          "CaO converts NH₄⁺ into gold"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "OH⁻ + NH₄⁺ → NH₃(g) + H₂O strips vital nitrogen.",
+        "topicTag": "Unit 3: Salts",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q15",
+        "prompt": "15. If adding excess water to 1.0 L of pH 1 HCl yields 10.0 L total solution, what is the new pH?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "2.0",
+          "10.0",
+          "0.1",
+          "1.0"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "10× dilution lowers [H⁺] from 10⁻¹ M to 10⁻² M → pH = 2.0.",
+        "topicTag": "Unit 3: pH",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q16",
+        "prompt": "16. Which property characterizes *blue vitriol* (CuSO₄·5H₂O) when heated strongly in a test tube?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "It loses 5 molecules of crystal water and turns from bright blue to pale white anhydrous CuSO₄",
+          "It turns into liquid copper metal immediately",
+          "It emits purple iodine vapor",
+          "It catches fire in water"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Reversible dehydration verifies water of crystallization.",
+        "topicTag": "Unit 3: Salts",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q17",
+        "prompt": "17. Which Lewis base donates its lone electron pair to H⁺ when forming the ammonium ion (NH₄⁺)?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Ammonia (NH₃)",
+          "Chloride gas",
+          "Boron trifluoride (BF₃)",
+          "Sulfur dioxide"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Nitrogen's lone pair establishes a coordinate covalent bond with H⁺.",
+        "topicTag": "Unit 3: Acids & Bases",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q18",
+        "prompt": "18. What differentiates a *polyprotic* acid like H₃PO₄ from monoprotic HCl?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Each H₃PO₄ molecule can donate up to three sequential H⁺ protons",
+          "H₃PO₄ never dissolves in water",
+          "HCl is solid rock",
+          "H₃PO₄ turns phenolphthalein bright pink"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Stepwise ionization produces H₂PO₄⁻, HPO₄²⁻, and PO₄³⁻.",
+        "topicTag": "Unit 3: Acids & Bases",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q19",
+        "prompt": "19. Why do pure liquid distilled water and neutral salts hold pH ≈ 7.0 at 25 °C?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Equal concentrations exist: [H⁺] = [OH⁻] = 1.0 × 10⁻⁷ M",
+          "Zero ions exist inside pure water whatsoever",
+          "Hydrogen disappears above 20 °C",
+          "Water always turns litmus bright pink"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Self-ionization keeps [H⁺] = [OH⁻] balanced exactly.",
+        "topicTag": "Unit 3: pH",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q20",
+        "prompt": "20. Which compound represents a **basic salt** formed from partial neutralization of a polyhydroxy base?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Mg(OH)Cl",
+          "NaHSO₄",
+          "KCl",
+          "CaCO₃"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Retaining an unreplaced OH⁻ group defines basic salts.",
+        "topicTag": "Unit 3: Salts",
+        "diagramId": null,
+        "contextPassage": null
+      }
+    ]
+  },
+  {
+    "id": "exam_final_course_g10_chem_chunk_1",
+    "examId": "exam_final_course_g10_chem",
+    "grade": 10,
+    "stream": "GENERAL",
+    "examType": "FINAL",
+    "chunkIndex": 1,
+    "questions": [
+      {
+        "id": "exam_final_course_g10_chem_q21",
+        "prompt": "21. Why does electrolysis require **direct current (DC)** instead of standard alternating household current (AC)?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "AC reverses electrode polarity many times per second, preventing sustained separate oxidation and reduction products",
+          "AC destroys copper wires instantly",
+          "DC freezes liquid electrolytes",
+          "AC cannot pass through salt water"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Fixed cathode/anode polarities separate pure products continuously.",
+        "topicTag": "Unit 4: Electrolysis",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q22",
+        "prompt": "22. In the spontaneous cell Fe | Fe²⁺(aq) || Ag⁺(aq) | Ag, which electrode serves as the negative anode and which gains mass?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Fe is the negative anode (loses mass); Ag is the positive cathode (gains mass)",
+          "Ag is negative anode; Fe gains mass",
+          "Both electrodes lose mass equally",
+          "Neither electrode reacts"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "More active iron oxidizes; less active Ag⁺ reduces onto silver.",
+        "topicTag": "Unit 4: Galvanic Cells",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q23",
+        "prompt": "23. During electrolysis of **dilute aqueous CuSO₄** with **inert graphite** electrodes, what forms at cathode and anode?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Reddish Cu deposits at cathode; O₂ gas bubbles at anode",
+          "H₂ gas at cathode; SO₂ at anode",
+          "Metallic sulfur at cathode; Cu at anode",
+          "No reaction occurs"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Cu²⁺ reduces more easily than H₂O; OH⁻/H₂O oxidizes to O₂ easier than SO₄²⁻.",
+        "topicTag": "Unit 4: Electrolysis",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q24",
+        "prompt": "24. Now repeat electrolysis of aqueous CuSO₄ using **active copper** electrodes. What changes at the anode?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "The copper anode itself oxidizes into Cu²⁺ ions, keeping the blue solution concentration constant",
+          "O₂ gas pours off violently",
+          "The anode triples in thickness",
+          "Sulfur precipitates everywhere"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Basis of industrial copper electrorefining and smooth copper plating.",
+        "topicTag": "Unit 4: Electrolysis",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q25",
+        "prompt": "25. Why does breaking an active galvanic cell's salt bridge make voltmeter reading plummet straight to 0.00 V?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Net positive charge builds around the anode and negative around the cathode, halting further electron push",
+          "The external wire melts instantly",
+          "Solid metal evaporates",
+          "Battery fluid freezes"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Completing the internal ionic loop prevents charge polarization.",
+        "topicTag": "Unit 4: Galvanic Cells",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q26",
+        "prompt": "26. What happens to the temperature and ΔH sign when quicklime (CaO) reacts vigorously with water to form Ca(OH)₂?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Temperature rises strongly; exothermic with ΔH < 0",
+          "Temperature drops below freezing; endothermic ΔH > 0",
+          "Zero heat change; ΔH = 0",
+          "Water freezes into steam"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Slaking quicklime is notably exothermic.",
+        "topicTag": "Unit 4: Energy Changes",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q27",
+        "prompt": "27. Compare mass change of products in a galvanic battery delivering current vs an electrolytic plating tank:",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Both ALWAYS follow AN OX/RED CAT, shrinking active anodes and growing cathodes where metals plate",
+          "Only galvanic cells oxidize metals",
+          "Only electrolytic cells use electrons",
+          "Anodes always gain weight in both"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Universal electrode chemistry binds both cell classes together.",
+        "topicTag": "Unit 4: Cells",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q28",
+        "prompt": "28. Why does **tap water** conduct slight electricity whereas ultra-pure **distilled water** practically does not?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Tap water carries dissolved mineral ions (Ca²⁺, Mg²⁺, Cl⁻, HCO₃⁻); pure water holds only 10⁻⁷ M H⁺/OH⁻",
+          "Distilled water contains sugar",
+          "Tap water contains free metallic wire",
+          "Pure water is solid crystal"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Dissolved ionic minerals explain wet electrical shock danger.",
+        "topicTag": "Unit 4: Conductivity",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q29",
+        "prompt": "29. If 100 mL of O₂ gas forms at the anode during acidified water electrolysis, what volume of H₂ forms simultaneously at the cathode?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "200 mL H₂",
+          "50 mL H₂",
+          "100 mL H₂",
+          "400 mL H₂"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Water's 2:1 stoichiometric molar/volume ratio yields twice as much hydrogen.",
+        "topicTag": "Unit 4: Electrolysis",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q30",
+        "prompt": "30. In the standard Leclanché dry cell, what chemical role does MnO₂ paste serve around the graphite rod?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Acts as a depolarizer oxidizing H₂ gas buildup into water so voltage stays steady",
+          "Dissolves zinc immediately into air",
+          "Replaces the external wire",
+          "Acts as liquid acid"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Preventing insulating H₂ bubbles keeps dry cells functional.",
+        "topicTag": "Unit 4: Galvanic Cells",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q31",
+        "prompt": "31. Which compound dissolved in water acts as a **weak electrolyte** producing only dim light on a conductivity tester?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Acetic acid (CH₃COOH) or aqueous NH₃",
+          "Potassium chloride (KCl)",
+          "Hydrochloric acid (HCl)",
+          "Glucose (C₆H₁₂O₆)"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Weak acids/bases establish partial ionization equilibria.",
+        "topicTag": "Unit 4: Conductivity",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q32",
+        "prompt": "32. Why does placing a catalyst inside a chemical reaction leave the net enthalpy change (ΔH) strictly identical?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "A catalyst lowers the activation-energy peak between reactants and products without shifting their baseline energies",
+          "Catalysts destroy product heat",
+          "Catalysts turn endothermic into nuclear",
+          "Catalysts disappear before reaction starts"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "ΔH is a state function depending solely on start and end energies.",
+        "topicTag": "Unit 4: Energy Changes",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q33",
+        "prompt": "33. In a lead-acid car battery undergoing **discharge**, what happens to sulfuric acid density?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Acid gets consumed forming PbSO₄ and water, lowering electrolyte density",
+          "Acid boils away forming pure sulfur",
+          "Density triples instantaneously",
+          "Acid turns into NaOH"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Mechanics check battery health with hydrometers measuring acid density.",
+        "topicTag": "Unit 4: Batteries",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q34",
+        "prompt": "34. Which pair lists ONLY products of electrolyzing molten potassium iodide (KI)?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Potassium metal (cathode) and purple iodine (anode)",
+          "H₂ gas and O₂ gas",
+          "KOH and H₂",
+          "Pure water and Cl₂"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "No water exists in molten KI, isolating pure K and I₂ directly.",
+        "topicTag": "Unit 4: Electrolysis",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q35",
+        "prompt": "35. Which statement correctly explains why iron sheets are *galvanized* (coated with zinc)?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Zinc protects iron both as a physical barrier and sacrificially by oxidizing preferentially if scratched",
+          "Zinc makes iron denser than lead",
+          "Zinc turns iron into aluminum",
+          "Zinc dissolves rust back into pure iron"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Sacrificial anode protection safeguards roofing sheets outdoors.",
+        "topicTag": "Unit 4: Applications",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q36",
+        "prompt": "36. On a reaction potential-energy diagram, if products sit **higher** than reactants, the reaction is:",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Endothermic (ΔH > 0, absorbing net energy)",
+          "Exothermic (ΔH < 0, releasing heat)",
+          "Spontaneous combustion",
+          "Zero activation barrier"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Uphill enthalpy jump signifies absorbed thermal energy.",
+        "topicTag": "Unit 4: Energy Changes",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q37",
+        "prompt": "37. Which electrolyte would fail to yield metallic aluminum if electrolyzed in **aqueous** solution instead of molten cryolite?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "AlCl₃(aq) or Al₂(SO₄)₃(aq) — water reduces to H₂ gas far easier than Al³⁺ reduces to Al metal",
+          "Molten Na₃AlF₆ + Al₂O₃",
+          "Pure solid alumina",
+          "Molten copper chloride"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Highly reactive metals (Group 1, 2, Al) require anhydrous molten electrolysis.",
+        "topicTag": "Unit 4: Electrolysis",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q38",
+        "prompt": "38. In a Daniell cell, which direction do **nitrate anions (NO₃⁻)** inside the salt bridge migrate?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Toward the Zn anode half-cell to balance newly formed Zn²⁺ cations",
+          "Toward the Cu cathode half-cell",
+          "Up into the copper wire",
+          "Out into surrounding air"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Anions flow to anode; cations flow to cathode inside every salt bridge.",
+        "topicTag": "Unit 4: Galvanic Cells",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q39",
+        "prompt": "39. What fundamental difference separates chemical **bond breaking** from **bond forming** energetically?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Bond breaking is endothermic (absorbs energy); bond forming is exothermic (releases energy)",
+          "Both release heat equally",
+          "Both absorb electricity exclusively",
+          "Bond breaking creates electrons"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Net ΔH compares energy invested breaking bonds vs energy recovered making bonds.",
+        "topicTag": "Unit 4: Energy Changes",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q40",
+        "prompt": "40. What happens at the **cathode** during electrolysis of dilute NaCl(aq) using platinum electrodes?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Hydrogen gas (H₂) bubbles off and solution around cathode turns slightly alkaline (OH⁻)",
+          "Metallic sodium explodes inside water",
+          "Chlorine gas escapes from cathode",
+          "Pure sodium hydroxide solidifies"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Water reduces: 2H₂O + 2e⁻ → H₂(g) + 2OH⁻(aq).",
+        "topicTag": "Unit 4: Electrolysis",
+        "diagramId": null,
+        "contextPassage": null
+      }
+    ]
+  },
+  {
+    "id": "exam_final_course_g10_chem_chunk_2",
+    "examId": "exam_final_course_g10_chem",
+    "grade": 10,
+    "stream": "GENERAL",
+    "examType": "FINAL",
+    "chunkIndex": 2,
+    "questions": [
+      {
+        "id": "exam_final_course_g10_chem_q41",
+        "prompt": "41. Why is recycling used aluminum beverage cans dramatically cheaper environmentally than mining fresh bauxite?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Melting recycled Al uses only ~5% of the huge electrical energy required by Hall–Héroult electrolysis",
+          "Recycled aluminum turns into copper",
+          "Bauxite contains toxic gold",
+          "Fresh cans contain zero metal"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Recycling preserves primary energy and eliminates red-mud bauxite tailings.",
+        "topicTag": "Unit 5: Aluminum",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q42",
+        "prompt": "42. In the iron Blast Furnace, what keeps the tapped molten iron from mixing with sandy SiO₂ rock impurities?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Less-dense liquid CaSiO₃ slag floats cleanly atop denser molten iron, tapping off through a higher notch",
+          "Sand evaporates out the top chimney",
+          "Limestone turns iron into gas",
+          "Magnets grab sand downward"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Density layering enables continuous clean tapping of pig iron and slag.",
+        "topicTag": "Unit 5: Iron",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q43",
+        "prompt": "43. Why is *coke* (baked coal) rather than simple wood added to modern industrial iron Blast Furnaces?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "High pure-carbon strength supports heavy stacked ore columns while burning intensely and generating CO gas cleanly",
+          "Wood cannot burn in air",
+          "Coke contains zero carbon",
+          "Coke melts iron at 20 °C"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Structural porosity maintains hot upward gas blast throughout the tower.",
+        "topicTag": "Unit 5: Iron",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q44",
+        "prompt": "44. What environmental problem occurs when smelting sulfide ores like CuFeS₂ releases uncontrolled SO₂ gas into the air?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "SO₂ oxidizes forming sulfuric acid rain harming crops, lakes, and buildings unless captured into H₂SO₄ plants",
+          "SO₂ creates harmless pure oxygen",
+          "SO₂ cools global oceans instantaneously",
+          "SO₂ fertilizes limestone statues"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Modern smelters pipe exhaust SO₂ directly into Contact sulfuric-acid units.",
+        "topicTag": "Unit 5: Copper & S",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q45",
+        "prompt": "45. Which nonmetal extraction relies on exploiting **boiling-point differences** inside cryogenic distillation towers?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Nitrogen (−196 °C) and Oxygen (−183 °C) from liquid air",
+          "Sulfur via Frasch pipes",
+          "Chlorine from brine",
+          "Phosphorus from rock"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Cryogenic air separation yields pure industrial O₂, N₂, and Ar.",
+        "topicTag": "Unit 5: Nonmetals",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q46",
+        "prompt": "46. Why does **red phosphorus** pose far less fire danger on a laboratory shelf than **white phosphorus (P₄)**?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Red P forms stable cross-linked chains requiring higher ignition temperature and does not ignite spontaneously in air",
+          "Red P contains zero phosphorus atoms",
+          "White P dissolves instantly into dry dust",
+          "Red P is a noble gas"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Molecular structure governs allotropic stability and reactivity.",
+        "topicTag": "Unit 5: Nonmetals",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q47",
+        "prompt": "47. In the **Frasch process**, three concentric pipes descend underground. What travels down the outer, inner, and middle pipes?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Outer: superheated water (melts S); Inner: hot compressed air (foams S); Middle: molten sulfur rises up",
+          "Outer: liquid Cl₂; Inner: cold sand; Middle: nitrogen",
+          "All three pump pure oil downward",
+          "Outer: solid iron bars"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Smart thermal engineering harvests deep sulfur without underground miners.",
+        "topicTag": "Unit 5: Sulfur",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q48",
+        "prompt": "48. Why do copper water pipes remain clean indoors for decades whereas unprotected steel pipes rust rapidly?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Copper lies below hydrogen in activity, resisting reaction with air-free water and mild acids",
+          "Copper reacts explosively with cold water",
+          "Steel dissolves into pure sugar",
+          "Copper is a nonmetal gas"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Chemical nobility balances conductivity and corrosion lifespan.",
+        "topicTag": "Unit 5: Copper",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q49",
+        "prompt": "49. What role does the **carbon-reduction** zone of the Blast Furnace fulfill compared to the limestone flux?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "CO gas reduces iron(III) oxide to metallic iron; limestone removes silicate gangue",
+          "Carbon dissolves iron permanently into slag",
+          "Limestone reduces Fe₂O₃ directly to H₂",
+          "Both pump pure oxygen downward"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Dual chemical roles achieve pure scalable smelting.",
+        "topicTag": "Unit 5: Iron",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q50",
+        "prompt": "50. Which industrial sector consumes the largest share of purified **chlorine gas (Cl₂)** outside water treatment?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Synthesizing PVC plastics, bleach (NaClO), solvents, and pharmaceuticals",
+          "Fueling Blast Furnaces",
+          "Making pure bronze bells",
+          "Manufacturing table sugar"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Chlor-alkali plants underpin global plastics and hygiene.",
+        "topicTag": "Unit 5: Chlorine",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q51",
+        "prompt": "51. Why are overhead high-voltage power cables often strung from aluminum wrapped around a thin steel core (ACSR)?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Aluminum offers high conductivity at very low weight; the inner steel core supplies tensile strength against long-span sagging",
+          "Steel conducts better than silver",
+          "Aluminum blocks electricity",
+          "Rubber cables carry 400 kV cleanly"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Combining density, conductivity, and tensile strength optimizes grid lines.",
+        "topicTag": "Unit 5: Alloys & Metals",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q52",
+        "prompt": "52. What structural property distinguishes **bronze** (used for statues and ship propellers) from pure copper?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Tin atoms distort copper's regular crystal lattice, blocking layer slip so bronze is much harder and resists saltwater corrosion",
+          "Bronze melts in cold water",
+          "Pure copper is a nonmetal",
+          "Tin makes bronze fluorescent green"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Lattice distortion explains why nearly all alloys outperform pure soft parent metals.",
+        "topicTag": "Unit 5: Alloys",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q53",
+        "prompt": "53. Why are *noble metals* like gold (Au) and platinum (Pt) found uncombined natively in nature?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Their extremely low chemical reactivity resists oxidation by oxygen, water, or natural acids over geological time",
+          "They are lighter than hydrogen gas",
+          "They form only volatile gases",
+          "They repel rock dust magnetically"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Least reactive metals sit at the very bottom of the activity series.",
+        "topicTag": "Unit 5: Extraction",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q54",
+        "prompt": "54. In the Contact Process converting sulfur to sulfuric acid, why is SO₃ dissolved into concentrated H₂SO₄ (forming oleum) instead of directly into water?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Direct SO₃ + water reacts violently creating choking uncondensable acid mist; oleum dilution proceeds safely and smoothly",
+          "SO₃ refuses to react with liquid water",
+          "Oleum turns sulfur into sugar",
+          "Water destroys vanadium catalyst inside towers"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Oleum (H₂S₂O₇) safely scales H₂SO₄ manufacture.",
+        "topicTag": "Unit 5: Sulfur",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q55",
+        "prompt": "55. Which element added in small percentages transforms soft pure iron into tough spring steel vs brittle cast iron?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Carbon (low ~0.2–1.5% for structural/tool steel; high ~3–4% for cast/pig iron)",
+          "Sodium metal",
+          "Chlorine gas",
+          "Argon"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Fine-tuning carbon content controls ductility versus hardness.",
+        "topicTag": "Unit 5: Iron",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q56",
+        "prompt": "56. What gaseous byproduct forms when **liquid air** removes CO₂ and water vapor FIRST before cryogenic liquefaction?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Dry pure air remains so solid dry ice (CO₂) and ice plugs do not clog narrow cooling pipes",
+          "Pure chlorine emerges",
+          "Sulfur melts out",
+          "Oxygen evaporates entirely"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Pre-scrubbing prevents mechanical freeze-ups at −200 °C.",
+        "topicTag": "Unit 5: Nonmetals",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q57",
+        "prompt": "57. Which Ethiopian industrial application relies heavily on **nitrogen** fixed via ammonia derivatives?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Urea and NPS/DAP fertilizer manufacturing supporting smallholder agriculture",
+          "Glass lens polishing",
+          "Copper wire smelting",
+          "Gold panning"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Synthetic nitrogen fertilizers power modern cereal productivity.",
+        "topicTag": "Unit 5: Nitrogen",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q58",
+        "prompt": "58. What chemical test identifies **chlorine gas (Cl₂)** escaping a chlor-alkali anode?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Pungent greenish-yellow gas that turns moist blue litmus red and then BLEACHES it white",
+          "Odorless gas relighting glowing splints",
+          "Sweet gas popping a lit splint",
+          "Purple vapor freezing water"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Cl₂ dissolves forming HCl (acidic red) and HOCl (bleaching white).",
+        "topicTag": "Unit 5: Chlorine",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q59",
+        "prompt": "59. Why does **duralumin** outperform pure aluminum inside aircraft fuselages?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Trace copper and magnesium strengthen aluminum dramatically while keeping airframe mass ultra-light",
+          "Duralumin conducts like liquid mercury",
+          "Pure aluminum dissolves in rain",
+          "Duralumin contains 90% iron"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "High strength-to-weight ratio makes aerospace aluminum alloys indispensable.",
+        "topicTag": "Unit 5: Alloys",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q60",
+        "prompt": "60. What environmental step helps recover copper responsibly from exhausted mine tailings?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Neutralizing acidic sulfide runoff and recycling scrap copper (using ~85% less energy than ore smelting)",
+          "Dumping slag directly into rivers",
+          "Burning coal over forests",
+          "Releasing SO₂ untreated"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Sustainable metallurgy pairs resource recovery with clean effluent treatment.",
+        "topicTag": "Unit 5: Copper",
+        "diagramId": null,
+        "contextPassage": null
+      }
+    ]
+  },
+  {
+    "id": "exam_final_course_g10_chem_chunk_3",
+    "examId": "exam_final_course_g10_chem",
+    "grade": 10,
+    "stream": "GENERAL",
+    "examType": "FINAL",
+    "chunkIndex": 3,
+    "questions": [
+      {
+        "id": "exam_final_course_g10_chem_q61",
+        "prompt": "61. Why do boiling points of straight-chain alkanes climb smoothly from CH₄ (−162 °C) to C₈H₁₈ (+125 °C)?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Larger molar masses and surface areas strengthen intermolecular London dispersion forces",
+          "Longer chains form strong ionic bonds",
+          "Hydrogen bonding multiplies in alkanes",
+          "Oxygen enters octane molecules"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "More electrons produce stronger temporary induced dipoles.",
+        "topicTag": "Unit 6: Alkanes",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q62",
+        "prompt": "62. Why does **branched** 2-methylpropane boil slightly lower than straight-chain **n-butane** even though both are C₄H₁₀?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Spherical compact branching reduces surface contact area, weakening intermolecular dispersion forces",
+          "Branching converts covalent bonds to ionic",
+          "2-methylpropane weighs half as much",
+          "n-butane forms hydrogen bonds"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Shape impacts surface packing directly across isomers.",
+        "topicTag": "Unit 6: Isomerism",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q63",
+        "prompt": "63. How many **structural isomers** exist for pentane (**C₅H₁₂**)?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Three (n-pentane, 2-methylbutane, 2,2-dimethylpropane)",
+          "Two",
+          "Four",
+          "Five"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Check systematically: 5-chain (1), 4-chain (1), 3-chain (1) = 3 total.",
+        "topicTag": "Unit 6: Isomerism",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q64",
+        "prompt": "64. What product forms when **ethene (C₂H₄)** reacts with steam (H₂O) over hot phosphoric acid (H₃PO₄) catalyst?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Ethanol (C₂H₅OH)",
+          "Ethane (C₂H₆)",
+          "Methane (CH₄)",
+          "Benzene (C₆H₆)"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Industrial catalytic hydration converts ethene cleanly to ethanol.",
+        "topicTag": "Unit 6: Alkenes",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q65",
+        "prompt": "65. Which compound fails to show **cis–trans geometric isomerism** despite having a C=C double bond?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Propene (CH₃–CH=CH₂) — terminal carbon holds two identical H atoms",
+          "But-2-ene",
+          "1,2-dichloroethene",
+          "Pent-2-ene"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Each double-bonded carbon MUST carry two different attached groups.",
+        "topicTag": "Unit 6: Isomerism",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q66",
+        "prompt": "66. How can a lab student rapidly distinguish **but-1-yne** (terminal) from **but-2-yne** (internal)?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "But-1-yne yields a white precipitate with ammoniacal AgNO₃; but-2-yne shows no reaction",
+          "Both explode in cold water",
+          "But-2-yne decolorizes bromine water while but-1-yne does not",
+          "But-1-yne boils at 500 °C"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Acidic hydrogen on ≡C–H reacts with Tollens' Ag⁺ reagent.",
+        "topicTag": "Unit 6: Alkynes",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q67",
+        "prompt": "67. Which chemical reaction explains why **purple alkaline KMnO₄** turns brown when shaken with cyclohexene?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Baeyer's oxidation test across the reactive C=C bond reduces purple MnO₄⁻ into brown MnO₂ precipitate",
+          "Hexane freezes KMnO₄",
+          "Acid neutralizes manganese",
+          "Water turns brown spontaneously"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Complements bromine-water test for confirming unsaturation.",
+        "topicTag": "Unit 6: Alkenes",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q68",
+        "prompt": "68. What happens to **crude petroleum** when distilled physically vs cracked chemically?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Distillation separates existing chains intact by boiling point; cracking breaks C–C bonds creating smaller molecules + alkenes",
+          "Distillation destroys carbon nuclei",
+          "Cracking melts salt rocks",
+          "Both are purely physical sorting"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Refineries pair both steps to maximize petrol and plastics feedstock.",
+        "topicTag": "Unit 6: Natural Sources",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q69",
+        "prompt": "69. Which fraction leaves the **coolest top outlet** versus the **hottest bottom outlet** of an oil fractionating column?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Top: refinery gases/LPG (C₁–C₄); Bottom: heavy bitumen/asphalt (C₃₅+)",
+          "Top: bitumen; Bottom: methane",
+          "Top: diesel; Bottom: petrol",
+          "Top: kerosene; Bottom: LPG"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Light low-bp vapors rise highest before condensing.",
+        "topicTag": "Unit 6: Petroleum",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q70",
+        "prompt": "70. Why do automotive **catalytic converters** help limit urban air pollution from gasoline engines?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "They oxidize toxic CO and unburned hydrocarbons into CO₂/H₂O while reducing NOₓ to harmless N₂",
+          "They turn petrol into heavy coal",
+          "They trap oxygen out of the cabin",
+          "They convert CO₂ into CO"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Platinum/palladium/rhodium catalysts lower exhaust toxicity sharply.",
+        "topicTag": "Unit 6: Natural Sources",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q71",
+        "prompt": "71. What exact mass of water and CO₂ form when **1.0 mol of ethane (C₂H₆)** burns completely in excess oxygen?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "2 mol CO₂ and 3 mol H₂O",
+          "1 mol CO₂ and 2 mol H₂O",
+          "3 mol CO₂ and 3 mol H₂O",
+          "2 mol CO₂ and 6 mol H₂O"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O; halve for 1 mol ethane.",
+        "topicTag": "Unit 6: Combustion",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q72",
+        "prompt": "72. Which functional feature defines **aromatic resonance stability** inside benzene (C₆H₆)?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Six delocalized π-electrons spread uniformly across all six equal carbon–carbon bonds (~1.39 Å)",
+          "Three localized short double bonds alternating with long single bonds",
+          "A rigid tetrahedron shape",
+          "Ionic attraction between C⁺ and H⁻"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Bond-length equality proves delocalization.",
+        "topicTag": "Unit 6: Benzene",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q73",
+        "prompt": "73. What happens when **benzene** is dropped straight into aqueous Br₂ water **without** FeBr₃ catalyst in the dark?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "No decolorization occurs—two layers separate because benzene resists simple addition",
+          "Instant white precipitation explodes",
+          "Benzene converts to octane",
+          "CO₂ gas bubbles furiously"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Adding to benzene would destroy aromatic stability.",
+        "topicTag": "Unit 6: Benzene",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q74",
+        "prompt": "74. Which IUPAC name accurately designates CH₃–C≡C–CH₂–CH₃?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Pent-2-yne",
+          "Pent-3-yne",
+          "Pent-2-ene",
+          "2-methylbutyne"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Number from the side closest to the triple bond (C2, not C3).",
+        "topicTag": "Unit 6: Alkynes",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q75",
+        "prompt": "75. How many moles of H₂ gas are required to fully **hydrogenate** 1.0 mol of **propyne (C₃H₄)** into propane (C₃H₈)?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "2.0 mol H₂",
+          "1.0 mol H₂",
+          "3.0 mol H₂",
+          "0.5 mol H₂"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Two π-bonds inside a triple bond consume 2 molecules of H₂.",
+        "topicTag": "Unit 6: Alkynes",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q76",
+        "prompt": "76. Why are pure hydrocarbons such as hexane and motor oil **insoluble** in water and float above it?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "They are nonpolar (cannot H-bond with water) and possess densities below 1.0 g/mL",
+          "They react releasing hydrogen gas",
+          "They are heavier than lead",
+          "Water dissolves only triple bonds"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Immiscible lower-density hydrocarbons explain oil slicks on seawater.",
+        "topicTag": "Unit 6: Properties",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q77",
+        "prompt": "77. Which fossil fuel burns **cleanest** per unit heat released, emitting far less soot and sulfur dioxide?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Natural gas (chiefly methane, CH₄)",
+          "High-sulfur soft coal",
+          "Crude bitumen tar",
+          "Peat"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Highest H:C ratio yields maximum H₂O heat per CO₂ produced.",
+        "topicTag": "Unit 6: Natural Sources",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q78",
+        "prompt": "78. Which statement explains **decarboxylation** when preparing methane in a classic lab test?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Heating sodium ethanoate with soda lime (NaOH/CaO) removes a CO₂/carbonate unit leaving CH₄ gas",
+          "Mixing limestone with pure cold water",
+          "Boiling benzene in H₂SO₄",
+          "Cooling ethanol below 0 °C"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "CH₃COONa + NaOH → CH₄(g) + Na₂CO₃(s).",
+        "topicTag": "Unit 6: Alkanes",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q79",
+        "prompt": "79. Which polymer plastic comes from joining thousands of **ethene** double-bond monomers together?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Polyethylene (polythene)",
+          "Natural rubber protein",
+          "Cellulose starch",
+          "Nylon steel"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Opening π-bonds chains hydrocarbons into versatile films and bottles.",
+        "topicTag": "Unit 6: Alkenes",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_final_course_g10_chem_q80",
+        "prompt": "80. What exact safety risk accompanies **methane** (firedamp) buildup inside underground coal mines?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Mixed with air in explosive ratios, a single spark triggers violent combustion blasts",
+          "Methane freezes miners at 25 °C",
+          "Methane turns coal into gold",
+          "Methane dissolves rock walls"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Continuous mine ventilation dilutes flammable CH₄ safely.",
+        "topicTag": "Unit 6: Natural Sources",
+        "diagramId": null,
+        "contextPassage": null
+      }
+    ]
+  }
+]

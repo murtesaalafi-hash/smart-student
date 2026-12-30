@@ -1,0 +1,1742 @@
+[
+  {
+    "id": "exam_g12_model_eng_chunk_0",
+    "examId": "exam_g12_model_eng",
+    "grade": 12,
+    "stream": null,
+    "examType": "MODEL",
+    "chunkIndex": 0,
+    "questions": [
+      {
+        "id": "q_exam_g12_model_eng_1",
+        "prompt": "1. Put the words in the proper order: every / vast / green / view / be / could / in / seen / spectacular / direction / a",
+        "format": "MCQ",
+        "options": [
+          "A spectacular green vast view could be seen in every direction.",
+          "A spectacular vast green view could be seen in every direction.",
+          "A spectacular direction could be seen in every green vast view.",
+          "A spectacular direction could be seen in every vast green view."
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Standard English adjective order places opinion (spectacular) before size (vast) before color (green) modifying 'view'.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_2",
+        "prompt": "2. Put the words in the proper order: or / play / tennis / would / like / you / this / afternoon / not / to?",
+        "format": "MCQ",
+        "options": [
+          "Would you like to play this afternoon tennis or not?",
+          "Would you like this afternoon to play tennis or not?",
+          "Would you like to play tennis this afternoon or not?",
+          "Would you like play to tennis this afternoon or not?"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "The verb phrase 'play tennis' stays together, followed by the time adverbial 'this afternoon' and tag 'or not?'.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_3",
+        "prompt": "3. Put the words in the proper order: how / you / much / cost / do / the / know / tickets?",
+        "format": "MCQ",
+        "options": [
+          "How much do you know the tickets cost?",
+          "Do you know how much the tickets cost?",
+          "You know how much do the tickets cost?",
+          "How much the tickets cost do you know?"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "An embedded question uses indirect word order: 'Do you know' + 'how much the tickets cost?'.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_4",
+        "prompt": "4. Put the words in the proper order: the / when / I / day / looking / am / forward / she / to / arrives.",
+        "format": "MCQ",
+        "options": [
+          "When she arrives, I am looking forward to the day.",
+          "I am looking forward to when she arrives the day.",
+          "I am looking forward when she arrives to the day.",
+          "I am looking forward to the day when she arrives."
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "The relative clause 'when she arrives' directly modifies 'the day' after 'looking forward to'.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_5",
+        "prompt": "5. Put the words in the proper order: afraid / he / been / speak / has / to / the / never / truth.",
+        "format": "MCQ",
+        "options": [
+          "Never has he been afraid to speak the truth.",
+          "He never has been afraid to speak the truth.",
+          "He has been never afraid to speak the truth.",
+          "Never has been he afraid to speak the truth."
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "When a negative adverb ('Never') starts a sentence, subject-auxiliary inversion occurs: 'Never has he been...'.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_6",
+        "prompt": "6. Arrange sentences a–e into a coherent paragraph:\na. The lesson was over before the due time.\nb. Suddenly a bird flew in through the open window.\nc. It was a math lesson.\nd. The pupils jumped up on their feet to catch the bird.\ne. All the class was doing sums.",
+        "format": "MCQ",
+        "options": [
+          "a c e b d",
+          "d b e a c",
+          "c e b d a",
+          "c d b e a"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Setting (c, e) → interrupting event (b) → pupils' reaction (d) → conclusion (a): c-e-b-d-a.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_7",
+        "prompt": "7. Arrange sentences a–e into a coherent paragraph:\na. Soon the puppy was cured of its disease.\nb. After a week it fell ill.\nc. We were presented with a puppy that was only two months old.\nd. The vet prescribed some medicine and a special 'dog nurse'.\ne. We took the puppy to the vet.",
+        "format": "MCQ",
+        "options": [
+          "a b e c d",
+          "b e a d c",
+          "d a b e c",
+          "c b e d a"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Chronological narrative: receiving the puppy (c) → falling ill (b) → going to vet (e) → treatment (d) → recovery (a).",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_8",
+        "prompt": "8. Arrange sentences a–e into a coherent paragraph:\na. On New Year's Eve people usually have a lot of fun.\nb. Today it is observed in the same way as it was observed many centuries ago.\nc. In Great Britain and the USA people celebrate many holidays.\nd. On this day people show their love by giving presents and sending cards to people they love.\ne. New Year is one of the oldest holidays in the world.",
+        "format": "MCQ",
+        "options": [
+          "e d b a c",
+          "c e b a d",
+          "a b d e c",
+          "c a b d e"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "General introduction (c) → introducing New Year (e) → historical continuity (b) → Eve (a) → Day customs (d): c-e-b-a-d.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_9",
+        "prompt": "9. Arrange sentences a–e into a coherent paragraph:\na. I've been playing for several days now.\nb. I'm mad about computer games and can't live without them.\nc. Some computer games are very expensive.\nd. I usually play for about two hours a day.\ne. That's why I can't buy the ones I want.",
+        "format": "MCQ",
+        "options": [
+          "e a d c b",
+          "c e a b d",
+          "b d a c e",
+          "b a c d e"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Main interest (b) → daily habit (d) → recent streak (a) → cost problem (c) → result (e): b-d-a-c-e.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_10",
+        "prompt": "10. Arrange sentences a–e into a coherent paragraph:\na. She said she was sorry to be late for class.\nb. The teacher said Gifti should try not to be late any more.\nc. She asked the teacher if she might come in.\nd. Gifti was late for class.\ne. She said she had to take her sister to the nursery school.",
+        "format": "MCQ",
+        "options": [
+          "d b c a e",
+          "c a e d b",
+          "b e a c d",
+          "d c a e b"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Logical classroom sequence: Gifti is late (d) → asks to enter (c) → apologizes (a) → gives reason (e) → teacher responds (b).",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_11",
+        "prompt": "11. We hope to hear from you at your _____.",
+        "format": "MCQ",
+        "options": [
+          "opportunity",
+          "expedience",
+          "convenience",
+          "possibility"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "'At your convenience' is the standard polite formal closing phrase meaning whenever it suits you.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_12",
+        "prompt": "12. He didn't seem to know what was happening at all; he looked completely _____.",
+        "format": "MCQ",
+        "options": [
+          "doubtful",
+          "defeated",
+          "bewildered",
+          "doomed"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Bewildered means deeply confused and unable to understand what is happening.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_13",
+        "prompt": "13. He is so _____; he is never satisfied with anything.",
+        "format": "MCQ",
+        "options": [
+          "discontented",
+          "disconcerted",
+          "discredited",
+          "discomforted"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Discontented means dissatisfied or unhappy with what one has.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_14",
+        "prompt": "14. I don't think this medicine _____ with me.",
+        "format": "MCQ",
+        "options": [
+          "goes",
+          "fits",
+          "agrees",
+          "accords"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "The idiom 'agree with someone' means a food or medicine does not cause unpleasant side effects.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_15",
+        "prompt": "15. He bought his house on the _____ plan, paying a certain amount of money back to the bank every month.",
+        "format": "MCQ",
+        "options": [
+          "hire",
+          "part",
+          "installment",
+          "share"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "An installment plan allows a buyer to pay off a large purchase in regular partial payments.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_16",
+        "prompt": "16. He suffered repeated losses in running his business; however, being _____, he reversed the situation and became a renowned investor.",
+        "format": "MCQ",
+        "options": [
+          "charismatic",
+          "resilient",
+          "opinionated",
+          "courageous"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Resilient means able to recover quickly from difficulties and setbacks.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_17",
+        "prompt": "17. I spent all the money budgeted for a month within a week; I know that I am not a _____ person.",
+        "format": "MCQ",
+        "options": [
+          "greedy",
+          "thrifty",
+          "extravagant",
+          "solitary"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Thrifty means careful and economical with money; spending a whole month's budget in a week proves one is not thrifty.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_18",
+        "prompt": "18. Had he been satisfied with the affection of one amiable woman, there would have been every probability of success and _____ for him.",
+        "format": "MCQ",
+        "options": [
+          "felicity",
+          "animosity",
+          "amenability",
+          "equability"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Felicity means intense happiness or contentment, pairing naturally with 'success'.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_19",
+        "prompt": "19. 'The secretary keeps exclusively plausible ideas forwarded in the minute during our routine meeting.' What does 'minute' mean here?",
+        "format": "MCQ",
+        "options": [
+          "tiny",
+          "short",
+          "discussion",
+          "document"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "In a meeting context, 'minutes' (or 'minute') refers to the official written record/document of the meeting.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_20",
+        "prompt": "20. 'In spite of the medical advances of recent years, AIDS is basically as fatal as ever before.' What does 'fatal' mean?",
+        "format": "MCQ",
+        "options": [
+          "curable",
+          "painful",
+          "long-lasting",
+          "deadly"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Fatal means causing death — synonymous with deadly.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_21",
+        "prompt": "21. 'He has always been too obstinate to admit he had been wrong.' What does 'obstinate' mean?",
+        "format": "MCQ",
+        "options": [
+          "stubborn",
+          "cautious",
+          "frightened",
+          "inert"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Obstinate means stubbornly refusing to change one's opinion or course of action.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_22",
+        "prompt": "22. 'The chairman did not rule out the possibility of an arrangement, however remote it sounded.' What does 'rule out' mean?",
+        "format": "MCQ",
+        "options": [
+          "forestall",
+          "reject",
+          "command",
+          "accept"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "To rule out a possibility means to exclude, dismiss, or reject it as impossible.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_23",
+        "prompt": "23. 'The attendance at the music festival surpassed all expectations.' What does 'surpassed' mean?",
+        "format": "MCQ",
+        "options": [
+          "overwhelmed",
+          "overestimated",
+          "excelled",
+          "overcame"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "To surpass means to exceed, go beyond, or excel expectations.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_24",
+        "prompt": "24. According to paragraph 1, what do most people think about industrial agriculture?",
+        "format": "MCQ",
+        "options": [
+          "It is a growing consumer trend driven by market demand.",
+          "It maximizes profits by spending money on health and environmental demand.",
+          "The low food prices are not worth the health and environmental risks.",
+          "Financial concerns are given too much priority, while health and environmental considerations are underemphasized."
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Paragraph 1 states people 'object to the corporate focus on maximizing profits at the expense of health and environmental concerns.'",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Reading Passage One — Organic Farming\n\nThe growing international trend in organic farming is driven by consumer demand, which is currently rising at the rate of 20 percent per year. Countries with the highest growth rate include Argentina, the US, and China, in that order. People the world over are becoming increasingly conscious of the adverse effects of industrial agriculture and sympathetic to small-scale farmers and especially appreciate the benefits of locally grown food. They take exception to factory farms controlled by multinational corporations. In particular, they object to the corporate focus on maximizing profits at the expense of health and environmental concerns.\n\nHealth risks include pesticide residues, antibiotics, and hormones as well as the unknown impact of biological engineering. First, recent studies indicate that many produce items are heavily coated with pesticides even after washing and peeling. What's more, these pesticides have been linked with cancer. Second, the antibiotics we ingest from both plant and animal growth hormones are known to disrupt the endocrine system and have the potential to bring on premature puberty in children.\n\nThe environmental hazards of industrial agriculture comprise air pollution, global warming, water contamination, oceanic dead zones, animal cruelty, decreased biodiversity, and unsustainable farmlands. Moreover, there is the vicious cycle of producers having to use more pesticides and fertilizers, which exacerbates this core problem. Synthetic fertilizers are the largest global source of nitrous oxide emissions, which are 300 times more toxic than carbon dioxide gases. If these are allowed to continue unchecked, they will not only affect air-pollution levels but also dangerously intensify our current global warming crisis.\n\nAccording to authorities, water pollution is one of the most serious problems arising from conventional farming methods. Animal waste, artificial fertilizers, and pesticides leach into the soil. Then they run off through natural irrigation to contaminate groundwater, which accounts for a large portion of our water supply. Studies consistently show that nitrates from waste and fertilizers, and chemicals from pesticides, are creating permanent damage to groundwater around the world. Furthermore, the preponderance of nitrogen in fertilizers, which helps crops grow, ends up harming oceans. It generates algal overgrowth that depletes so much oxygen in the water that no plant or animal can survive. This is how the dead zones in the Gulf of Mexico and the Black Sea were created.\n\nIndustrial mono-cropping (in which one crop is repeatedly planted on a single field with synthetic fertilizers) kills the microorganisms that produce soil nutrients. Accordingly, the soil becomes less fertile over time, which leads to erosion, unsustainable farmlands, and reduced biodiversity. Because of the infertility of the soil, farmers then have to use even more fertilizers to maintain productivity. This leads to a vicious cycle whereby greater environmental hazards are created, and the soil degrades even further. Likewise with pesticides, whereby the fittest pests survive, farmers are forced to use greater amounts or more toxic forms to eradicate them.\n\nOrganic farming, on the other hand, prohibits or strictly limits the use of synthetic fertilizers and pesticides, hormones, antibiotics, and genetically modified organisms, thus avoiding or greatly reducing all of the issues involved in industrial agriculture. It infuses the soil with more essential nutrients as a result of holistic farming techniques such as crop rotation, whereby different crops are planted on a field every year. This varies the nutrient demands placed on the soil and ensures its sustainability and overall quality. Organic agriculture also takes the welfare of farm animals into greater consideration. Confining livestock in small indoor spaces is far less common, especially on small-scale organic farms, and pumping them with antibiotics is never done. On free-range farms, animals are allowed to roam freely, thereby reducing stress and their susceptibility to disease."
+      },
+      {
+        "id": "q_exam_g12_model_eng_25",
+        "prompt": "25. In paragraph 1, the word 'adverse' is closest in meaning to:",
+        "format": "MCQ",
+        "options": [
+          "unforeseen",
+          "resulting",
+          "negative",
+          "additional"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Adverse means harmful, unfavorable, or negative.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Reading Passage One — Organic Farming\n\nThe growing international trend in organic farming is driven by consumer demand, which is currently rising at the rate of 20 percent per year. Countries with the highest growth rate include Argentina, the US, and China, in that order. People the world over are becoming increasingly conscious of the adverse effects of industrial agriculture and sympathetic to small-scale farmers and especially appreciate the benefits of locally grown food. They take exception to factory farms controlled by multinational corporations. In particular, they object to the corporate focus on maximizing profits at the expense of health and environmental concerns.\n\nHealth risks include pesticide residues, antibiotics, and hormones as well as the unknown impact of biological engineering. First, recent studies indicate that many produce items are heavily coated with pesticides even after washing and peeling. What's more, these pesticides have been linked with cancer. Second, the antibiotics we ingest from both plant and animal growth hormones are known to disrupt the endocrine system and have the potential to bring on premature puberty in children.\n\nThe environmental hazards of industrial agriculture comprise air pollution, global warming, water contamination, oceanic dead zones, animal cruelty, decreased biodiversity, and unsustainable farmlands. Moreover, there is the vicious cycle of producers having to use more pesticides and fertilizers, which exacerbates this core problem. Synthetic fertilizers are the largest global source of nitrous oxide emissions, which are 300 times more toxic than carbon dioxide gases. If these are allowed to continue unchecked, they will not only affect air-pollution levels but also dangerously intensify our current global warming crisis.\n\nAccording to authorities, water pollution is one of the most serious problems arising from conventional farming methods. Animal waste, artificial fertilizers, and pesticides leach into the soil. Then they run off through natural irrigation to contaminate groundwater, which accounts for a large portion of our water supply. Studies consistently show that nitrates from waste and fertilizers, and chemicals from pesticides, are creating permanent damage to groundwater around the world. Furthermore, the preponderance of nitrogen in fertilizers, which helps crops grow, ends up harming oceans. It generates algal overgrowth that depletes so much oxygen in the water that no plant or animal can survive. This is how the dead zones in the Gulf of Mexico and the Black Sea were created.\n\nIndustrial mono-cropping (in which one crop is repeatedly planted on a single field with synthetic fertilizers) kills the microorganisms that produce soil nutrients. Accordingly, the soil becomes less fertile over time, which leads to erosion, unsustainable farmlands, and reduced biodiversity. Because of the infertility of the soil, farmers then have to use even more fertilizers to maintain productivity. This leads to a vicious cycle whereby greater environmental hazards are created, and the soil degrades even further. Likewise with pesticides, whereby the fittest pests survive, farmers are forced to use greater amounts or more toxic forms to eradicate them.\n\nOrganic farming, on the other hand, prohibits or strictly limits the use of synthetic fertilizers and pesticides, hormones, antibiotics, and genetically modified organisms, thus avoiding or greatly reducing all of the issues involved in industrial agriculture. It infuses the soil with more essential nutrients as a result of holistic farming techniques such as crop rotation, whereby different crops are planted on a field every year. This varies the nutrient demands placed on the soil and ensures its sustainability and overall quality. Organic agriculture also takes the welfare of farm animals into greater consideration. Confining livestock in small indoor spaces is far less common, especially on small-scale organic farms, and pumping them with antibiotics is never done. On free-range farms, animals are allowed to roam freely, thereby reducing stress and their susceptibility to disease."
+      }
+    ]
+  },
+  {
+    "id": "exam_g12_model_eng_chunk_1",
+    "examId": "exam_g12_model_eng",
+    "grade": 12,
+    "stream": null,
+    "examType": "MODEL",
+    "chunkIndex": 1,
+    "questions": [
+      {
+        "id": "q_exam_g12_model_eng_26",
+        "prompt": "26. According to paragraph 2, which of the following is NOT a human health risk associated with industrial agriculture?",
+        "format": "MCQ",
+        "options": [
+          "Resistance to antibiotics",
+          "Genetic disorder",
+          "Cancer",
+          "Altered growth patterns"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Paragraph 2 mentions cancer (from pesticides), antibiotics, and endocrine disruption / premature puberty (altered growth), not genetic disorders.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Reading Passage One — Organic Farming\n\nThe growing international trend in organic farming is driven by consumer demand, which is currently rising at the rate of 20 percent per year. Countries with the highest growth rate include Argentina, the US, and China, in that order. People the world over are becoming increasingly conscious of the adverse effects of industrial agriculture and sympathetic to small-scale farmers and especially appreciate the benefits of locally grown food. They take exception to factory farms controlled by multinational corporations. In particular, they object to the corporate focus on maximizing profits at the expense of health and environmental concerns.\n\nHealth risks include pesticide residues, antibiotics, and hormones as well as the unknown impact of biological engineering. First, recent studies indicate that many produce items are heavily coated with pesticides even after washing and peeling. What's more, these pesticides have been linked with cancer. Second, the antibiotics we ingest from both plant and animal growth hormones are known to disrupt the endocrine system and have the potential to bring on premature puberty in children.\n\nThe environmental hazards of industrial agriculture comprise air pollution, global warming, water contamination, oceanic dead zones, animal cruelty, decreased biodiversity, and unsustainable farmlands. Moreover, there is the vicious cycle of producers having to use more pesticides and fertilizers, which exacerbates this core problem. Synthetic fertilizers are the largest global source of nitrous oxide emissions, which are 300 times more toxic than carbon dioxide gases. If these are allowed to continue unchecked, they will not only affect air-pollution levels but also dangerously intensify our current global warming crisis.\n\nAccording to authorities, water pollution is one of the most serious problems arising from conventional farming methods. Animal waste, artificial fertilizers, and pesticides leach into the soil. Then they run off through natural irrigation to contaminate groundwater, which accounts for a large portion of our water supply. Studies consistently show that nitrates from waste and fertilizers, and chemicals from pesticides, are creating permanent damage to groundwater around the world. Furthermore, the preponderance of nitrogen in fertilizers, which helps crops grow, ends up harming oceans. It generates algal overgrowth that depletes so much oxygen in the water that no plant or animal can survive. This is how the dead zones in the Gulf of Mexico and the Black Sea were created.\n\nIndustrial mono-cropping (in which one crop is repeatedly planted on a single field with synthetic fertilizers) kills the microorganisms that produce soil nutrients. Accordingly, the soil becomes less fertile over time, which leads to erosion, unsustainable farmlands, and reduced biodiversity. Because of the infertility of the soil, farmers then have to use even more fertilizers to maintain productivity. This leads to a vicious cycle whereby greater environmental hazards are created, and the soil degrades even further. Likewise with pesticides, whereby the fittest pests survive, farmers are forced to use greater amounts or more toxic forms to eradicate them.\n\nOrganic farming, on the other hand, prohibits or strictly limits the use of synthetic fertilizers and pesticides, hormones, antibiotics, and genetically modified organisms, thus avoiding or greatly reducing all of the issues involved in industrial agriculture. It infuses the soil with more essential nutrients as a result of holistic farming techniques such as crop rotation, whereby different crops are planted on a field every year. This varies the nutrient demands placed on the soil and ensures its sustainability and overall quality. Organic agriculture also takes the welfare of farm animals into greater consideration. Confining livestock in small indoor spaces is far less common, especially on small-scale organic farms, and pumping them with antibiotics is never done. On free-range farms, animals are allowed to roam freely, thereby reducing stress and their susceptibility to disease."
+      },
+      {
+        "id": "q_exam_g12_model_eng_27",
+        "prompt": "27. According to paragraph 2, what can be inferred about genetically modified foods?",
+        "format": "MCQ",
+        "options": [
+          "They are not labeled in grocery stores today.",
+          "They are coded differently from natural foods.",
+          "They are not currently sold in grocery stores.",
+          "Regulations restrict their availability in today's grocery stores."
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Mentioning the 'unknown impact of biological engineering' alongside hidden pesticide coatings implies consumers often cannot easily identify or see GMOs labeled in stores.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Reading Passage One — Organic Farming\n\nThe growing international trend in organic farming is driven by consumer demand, which is currently rising at the rate of 20 percent per year. Countries with the highest growth rate include Argentina, the US, and China, in that order. People the world over are becoming increasingly conscious of the adverse effects of industrial agriculture and sympathetic to small-scale farmers and especially appreciate the benefits of locally grown food. They take exception to factory farms controlled by multinational corporations. In particular, they object to the corporate focus on maximizing profits at the expense of health and environmental concerns.\n\nHealth risks include pesticide residues, antibiotics, and hormones as well as the unknown impact of biological engineering. First, recent studies indicate that many produce items are heavily coated with pesticides even after washing and peeling. What's more, these pesticides have been linked with cancer. Second, the antibiotics we ingest from both plant and animal growth hormones are known to disrupt the endocrine system and have the potential to bring on premature puberty in children.\n\nThe environmental hazards of industrial agriculture comprise air pollution, global warming, water contamination, oceanic dead zones, animal cruelty, decreased biodiversity, and unsustainable farmlands. Moreover, there is the vicious cycle of producers having to use more pesticides and fertilizers, which exacerbates this core problem. Synthetic fertilizers are the largest global source of nitrous oxide emissions, which are 300 times more toxic than carbon dioxide gases. If these are allowed to continue unchecked, they will not only affect air-pollution levels but also dangerously intensify our current global warming crisis.\n\nAccording to authorities, water pollution is one of the most serious problems arising from conventional farming methods. Animal waste, artificial fertilizers, and pesticides leach into the soil. Then they run off through natural irrigation to contaminate groundwater, which accounts for a large portion of our water supply. Studies consistently show that nitrates from waste and fertilizers, and chemicals from pesticides, are creating permanent damage to groundwater around the world. Furthermore, the preponderance of nitrogen in fertilizers, which helps crops grow, ends up harming oceans. It generates algal overgrowth that depletes so much oxygen in the water that no plant or animal can survive. This is how the dead zones in the Gulf of Mexico and the Black Sea were created.\n\nIndustrial mono-cropping (in which one crop is repeatedly planted on a single field with synthetic fertilizers) kills the microorganisms that produce soil nutrients. Accordingly, the soil becomes less fertile over time, which leads to erosion, unsustainable farmlands, and reduced biodiversity. Because of the infertility of the soil, farmers then have to use even more fertilizers to maintain productivity. This leads to a vicious cycle whereby greater environmental hazards are created, and the soil degrades even further. Likewise with pesticides, whereby the fittest pests survive, farmers are forced to use greater amounts or more toxic forms to eradicate them.\n\nOrganic farming, on the other hand, prohibits or strictly limits the use of synthetic fertilizers and pesticides, hormones, antibiotics, and genetically modified organisms, thus avoiding or greatly reducing all of the issues involved in industrial agriculture. It infuses the soil with more essential nutrients as a result of holistic farming techniques such as crop rotation, whereby different crops are planted on a field every year. This varies the nutrient demands placed on the soil and ensures its sustainability and overall quality. Organic agriculture also takes the welfare of farm animals into greater consideration. Confining livestock in small indoor spaces is far less common, especially on small-scale organic farms, and pumping them with antibiotics is never done. On free-range farms, animals are allowed to roam freely, thereby reducing stress and their susceptibility to disease."
+      },
+      {
+        "id": "q_exam_g12_model_eng_28",
+        "prompt": "28. In paragraph 3, the word 'exacerbates' is closest in meaning to:",
+        "format": "MCQ",
+        "options": [
+          "exaggerates",
+          "exemplifies",
+          "extends",
+          "worsens"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "To exacerbate a problem means to make it worse or more severe.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Reading Passage One — Organic Farming\n\nThe growing international trend in organic farming is driven by consumer demand, which is currently rising at the rate of 20 percent per year. Countries with the highest growth rate include Argentina, the US, and China, in that order. People the world over are becoming increasingly conscious of the adverse effects of industrial agriculture and sympathetic to small-scale farmers and especially appreciate the benefits of locally grown food. They take exception to factory farms controlled by multinational corporations. In particular, they object to the corporate focus on maximizing profits at the expense of health and environmental concerns.\n\nHealth risks include pesticide residues, antibiotics, and hormones as well as the unknown impact of biological engineering. First, recent studies indicate that many produce items are heavily coated with pesticides even after washing and peeling. What's more, these pesticides have been linked with cancer. Second, the antibiotics we ingest from both plant and animal growth hormones are known to disrupt the endocrine system and have the potential to bring on premature puberty in children.\n\nThe environmental hazards of industrial agriculture comprise air pollution, global warming, water contamination, oceanic dead zones, animal cruelty, decreased biodiversity, and unsustainable farmlands. Moreover, there is the vicious cycle of producers having to use more pesticides and fertilizers, which exacerbates this core problem. Synthetic fertilizers are the largest global source of nitrous oxide emissions, which are 300 times more toxic than carbon dioxide gases. If these are allowed to continue unchecked, they will not only affect air-pollution levels but also dangerously intensify our current global warming crisis.\n\nAccording to authorities, water pollution is one of the most serious problems arising from conventional farming methods. Animal waste, artificial fertilizers, and pesticides leach into the soil. Then they run off through natural irrigation to contaminate groundwater, which accounts for a large portion of our water supply. Studies consistently show that nitrates from waste and fertilizers, and chemicals from pesticides, are creating permanent damage to groundwater around the world. Furthermore, the preponderance of nitrogen in fertilizers, which helps crops grow, ends up harming oceans. It generates algal overgrowth that depletes so much oxygen in the water that no plant or animal can survive. This is how the dead zones in the Gulf of Mexico and the Black Sea were created.\n\nIndustrial mono-cropping (in which one crop is repeatedly planted on a single field with synthetic fertilizers) kills the microorganisms that produce soil nutrients. Accordingly, the soil becomes less fertile over time, which leads to erosion, unsustainable farmlands, and reduced biodiversity. Because of the infertility of the soil, farmers then have to use even more fertilizers to maintain productivity. This leads to a vicious cycle whereby greater environmental hazards are created, and the soil degrades even further. Likewise with pesticides, whereby the fittest pests survive, farmers are forced to use greater amounts or more toxic forms to eradicate them.\n\nOrganic farming, on the other hand, prohibits or strictly limits the use of synthetic fertilizers and pesticides, hormones, antibiotics, and genetically modified organisms, thus avoiding or greatly reducing all of the issues involved in industrial agriculture. It infuses the soil with more essential nutrients as a result of holistic farming techniques such as crop rotation, whereby different crops are planted on a field every year. This varies the nutrient demands placed on the soil and ensures its sustainability and overall quality. Organic agriculture also takes the welfare of farm animals into greater consideration. Confining livestock in small indoor spaces is far less common, especially on small-scale organic farms, and pumping them with antibiotics is never done. On free-range farms, animals are allowed to roam freely, thereby reducing stress and their susceptibility to disease."
+      },
+      {
+        "id": "q_exam_g12_model_eng_29",
+        "prompt": "29. In paragraph 3, the pronoun 'these' refers to:",
+        "format": "MCQ",
+        "options": [
+          "synthetic fertilizers",
+          "pesticides",
+          "nitrous oxide emissions",
+          "carbon dioxide"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "The preceding sentence ends with 'nitrous oxide emissions, which are 300 times more toxic than carbon dioxide gases.' 'These' refers to those emissions.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Reading Passage One — Organic Farming\n\nThe growing international trend in organic farming is driven by consumer demand, which is currently rising at the rate of 20 percent per year. Countries with the highest growth rate include Argentina, the US, and China, in that order. People the world over are becoming increasingly conscious of the adverse effects of industrial agriculture and sympathetic to small-scale farmers and especially appreciate the benefits of locally grown food. They take exception to factory farms controlled by multinational corporations. In particular, they object to the corporate focus on maximizing profits at the expense of health and environmental concerns.\n\nHealth risks include pesticide residues, antibiotics, and hormones as well as the unknown impact of biological engineering. First, recent studies indicate that many produce items are heavily coated with pesticides even after washing and peeling. What's more, these pesticides have been linked with cancer. Second, the antibiotics we ingest from both plant and animal growth hormones are known to disrupt the endocrine system and have the potential to bring on premature puberty in children.\n\nThe environmental hazards of industrial agriculture comprise air pollution, global warming, water contamination, oceanic dead zones, animal cruelty, decreased biodiversity, and unsustainable farmlands. Moreover, there is the vicious cycle of producers having to use more pesticides and fertilizers, which exacerbates this core problem. Synthetic fertilizers are the largest global source of nitrous oxide emissions, which are 300 times more toxic than carbon dioxide gases. If these are allowed to continue unchecked, they will not only affect air-pollution levels but also dangerously intensify our current global warming crisis.\n\nAccording to authorities, water pollution is one of the most serious problems arising from conventional farming methods. Animal waste, artificial fertilizers, and pesticides leach into the soil. Then they run off through natural irrigation to contaminate groundwater, which accounts for a large portion of our water supply. Studies consistently show that nitrates from waste and fertilizers, and chemicals from pesticides, are creating permanent damage to groundwater around the world. Furthermore, the preponderance of nitrogen in fertilizers, which helps crops grow, ends up harming oceans. It generates algal overgrowth that depletes so much oxygen in the water that no plant or animal can survive. This is how the dead zones in the Gulf of Mexico and the Black Sea were created.\n\nIndustrial mono-cropping (in which one crop is repeatedly planted on a single field with synthetic fertilizers) kills the microorganisms that produce soil nutrients. Accordingly, the soil becomes less fertile over time, which leads to erosion, unsustainable farmlands, and reduced biodiversity. Because of the infertility of the soil, farmers then have to use even more fertilizers to maintain productivity. This leads to a vicious cycle whereby greater environmental hazards are created, and the soil degrades even further. Likewise with pesticides, whereby the fittest pests survive, farmers are forced to use greater amounts or more toxic forms to eradicate them.\n\nOrganic farming, on the other hand, prohibits or strictly limits the use of synthetic fertilizers and pesticides, hormones, antibiotics, and genetically modified organisms, thus avoiding or greatly reducing all of the issues involved in industrial agriculture. It infuses the soil with more essential nutrients as a result of holistic farming techniques such as crop rotation, whereby different crops are planted on a field every year. This varies the nutrient demands placed on the soil and ensures its sustainability and overall quality. Organic agriculture also takes the welfare of farm animals into greater consideration. Confining livestock in small indoor spaces is far less common, especially on small-scale organic farms, and pumping them with antibiotics is never done. On free-range farms, animals are allowed to roam freely, thereby reducing stress and their susceptibility to disease."
+      },
+      {
+        "id": "q_exam_g12_model_eng_30",
+        "prompt": "30. In paragraph 4, the author includes information about 'the preponderance of nitrogen in fertilizers' in order to:",
+        "format": "MCQ",
+        "options": [
+          "demonstrate how this leads to marine environments that cannot sustain life.",
+          "illustrate how plant and animal zones in the Gulf of Mexico and the Black Sea were created.",
+          "highlight the benefits of nitrogen in crop growth.",
+          "show how nitrogen combines with oxygen to kill plants and animals in the oceans."
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Excess nitrogen causes algal overgrowth that depletes oxygen, creating dead zones where no plant or animal can survive.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Reading Passage One — Organic Farming\n\nThe growing international trend in organic farming is driven by consumer demand, which is currently rising at the rate of 20 percent per year. Countries with the highest growth rate include Argentina, the US, and China, in that order. People the world over are becoming increasingly conscious of the adverse effects of industrial agriculture and sympathetic to small-scale farmers and especially appreciate the benefits of locally grown food. They take exception to factory farms controlled by multinational corporations. In particular, they object to the corporate focus on maximizing profits at the expense of health and environmental concerns.\n\nHealth risks include pesticide residues, antibiotics, and hormones as well as the unknown impact of biological engineering. First, recent studies indicate that many produce items are heavily coated with pesticides even after washing and peeling. What's more, these pesticides have been linked with cancer. Second, the antibiotics we ingest from both plant and animal growth hormones are known to disrupt the endocrine system and have the potential to bring on premature puberty in children.\n\nThe environmental hazards of industrial agriculture comprise air pollution, global warming, water contamination, oceanic dead zones, animal cruelty, decreased biodiversity, and unsustainable farmlands. Moreover, there is the vicious cycle of producers having to use more pesticides and fertilizers, which exacerbates this core problem. Synthetic fertilizers are the largest global source of nitrous oxide emissions, which are 300 times more toxic than carbon dioxide gases. If these are allowed to continue unchecked, they will not only affect air-pollution levels but also dangerously intensify our current global warming crisis.\n\nAccording to authorities, water pollution is one of the most serious problems arising from conventional farming methods. Animal waste, artificial fertilizers, and pesticides leach into the soil. Then they run off through natural irrigation to contaminate groundwater, which accounts for a large portion of our water supply. Studies consistently show that nitrates from waste and fertilizers, and chemicals from pesticides, are creating permanent damage to groundwater around the world. Furthermore, the preponderance of nitrogen in fertilizers, which helps crops grow, ends up harming oceans. It generates algal overgrowth that depletes so much oxygen in the water that no plant or animal can survive. This is how the dead zones in the Gulf of Mexico and the Black Sea were created.\n\nIndustrial mono-cropping (in which one crop is repeatedly planted on a single field with synthetic fertilizers) kills the microorganisms that produce soil nutrients. Accordingly, the soil becomes less fertile over time, which leads to erosion, unsustainable farmlands, and reduced biodiversity. Because of the infertility of the soil, farmers then have to use even more fertilizers to maintain productivity. This leads to a vicious cycle whereby greater environmental hazards are created, and the soil degrades even further. Likewise with pesticides, whereby the fittest pests survive, farmers are forced to use greater amounts or more toxic forms to eradicate them.\n\nOrganic farming, on the other hand, prohibits or strictly limits the use of synthetic fertilizers and pesticides, hormones, antibiotics, and genetically modified organisms, thus avoiding or greatly reducing all of the issues involved in industrial agriculture. It infuses the soil with more essential nutrients as a result of holistic farming techniques such as crop rotation, whereby different crops are planted on a field every year. This varies the nutrient demands placed on the soil and ensures its sustainability and overall quality. Organic agriculture also takes the welfare of farm animals into greater consideration. Confining livestock in small indoor spaces is far less common, especially on small-scale organic farms, and pumping them with antibiotics is never done. On free-range farms, animals are allowed to roam freely, thereby reducing stress and their susceptibility to disease."
+      },
+      {
+        "id": "q_exam_g12_model_eng_31",
+        "prompt": "31. According to paragraph 5, microorganisms are necessary to accomplish which task?",
+        "format": "MCQ",
+        "options": [
+          "Generate nutrients in the soil",
+          "Combine with synthetic fertilizers",
+          "Facilitate mono-cropping",
+          "Increase soil fertility"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Paragraph 5 explicitly states that industrial mono-cropping 'kills the microorganisms that produce soil nutrients.'",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Reading Passage One — Organic Farming\n\nThe growing international trend in organic farming is driven by consumer demand, which is currently rising at the rate of 20 percent per year. Countries with the highest growth rate include Argentina, the US, and China, in that order. People the world over are becoming increasingly conscious of the adverse effects of industrial agriculture and sympathetic to small-scale farmers and especially appreciate the benefits of locally grown food. They take exception to factory farms controlled by multinational corporations. In particular, they object to the corporate focus on maximizing profits at the expense of health and environmental concerns.\n\nHealth risks include pesticide residues, antibiotics, and hormones as well as the unknown impact of biological engineering. First, recent studies indicate that many produce items are heavily coated with pesticides even after washing and peeling. What's more, these pesticides have been linked with cancer. Second, the antibiotics we ingest from both plant and animal growth hormones are known to disrupt the endocrine system and have the potential to bring on premature puberty in children.\n\nThe environmental hazards of industrial agriculture comprise air pollution, global warming, water contamination, oceanic dead zones, animal cruelty, decreased biodiversity, and unsustainable farmlands. Moreover, there is the vicious cycle of producers having to use more pesticides and fertilizers, which exacerbates this core problem. Synthetic fertilizers are the largest global source of nitrous oxide emissions, which are 300 times more toxic than carbon dioxide gases. If these are allowed to continue unchecked, they will not only affect air-pollution levels but also dangerously intensify our current global warming crisis.\n\nAccording to authorities, water pollution is one of the most serious problems arising from conventional farming methods. Animal waste, artificial fertilizers, and pesticides leach into the soil. Then they run off through natural irrigation to contaminate groundwater, which accounts for a large portion of our water supply. Studies consistently show that nitrates from waste and fertilizers, and chemicals from pesticides, are creating permanent damage to groundwater around the world. Furthermore, the preponderance of nitrogen in fertilizers, which helps crops grow, ends up harming oceans. It generates algal overgrowth that depletes so much oxygen in the water that no plant or animal can survive. This is how the dead zones in the Gulf of Mexico and the Black Sea were created.\n\nIndustrial mono-cropping (in which one crop is repeatedly planted on a single field with synthetic fertilizers) kills the microorganisms that produce soil nutrients. Accordingly, the soil becomes less fertile over time, which leads to erosion, unsustainable farmlands, and reduced biodiversity. Because of the infertility of the soil, farmers then have to use even more fertilizers to maintain productivity. This leads to a vicious cycle whereby greater environmental hazards are created, and the soil degrades even further. Likewise with pesticides, whereby the fittest pests survive, farmers are forced to use greater amounts or more toxic forms to eradicate them.\n\nOrganic farming, on the other hand, prohibits or strictly limits the use of synthetic fertilizers and pesticides, hormones, antibiotics, and genetically modified organisms, thus avoiding or greatly reducing all of the issues involved in industrial agriculture. It infuses the soil with more essential nutrients as a result of holistic farming techniques such as crop rotation, whereby different crops are planted on a field every year. This varies the nutrient demands placed on the soil and ensures its sustainability and overall quality. Organic agriculture also takes the welfare of farm animals into greater consideration. Confining livestock in small indoor spaces is far less common, especially on small-scale organic farms, and pumping them with antibiotics is never done. On free-range farms, animals are allowed to roam freely, thereby reducing stress and their susceptibility to disease."
+      },
+      {
+        "id": "q_exam_g12_model_eng_32",
+        "prompt": "32. In paragraph 5, the word 'eradicate' is closest in meaning to:",
+        "format": "MCQ",
+        "options": [
+          "destroy",
+          "control",
+          "reduce",
+          "irradiate"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "To eradicate pests means to completely destroy or wipe them out.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Reading Passage One — Organic Farming\n\nThe growing international trend in organic farming is driven by consumer demand, which is currently rising at the rate of 20 percent per year. Countries with the highest growth rate include Argentina, the US, and China, in that order. People the world over are becoming increasingly conscious of the adverse effects of industrial agriculture and sympathetic to small-scale farmers and especially appreciate the benefits of locally grown food. They take exception to factory farms controlled by multinational corporations. In particular, they object to the corporate focus on maximizing profits at the expense of health and environmental concerns.\n\nHealth risks include pesticide residues, antibiotics, and hormones as well as the unknown impact of biological engineering. First, recent studies indicate that many produce items are heavily coated with pesticides even after washing and peeling. What's more, these pesticides have been linked with cancer. Second, the antibiotics we ingest from both plant and animal growth hormones are known to disrupt the endocrine system and have the potential to bring on premature puberty in children.\n\nThe environmental hazards of industrial agriculture comprise air pollution, global warming, water contamination, oceanic dead zones, animal cruelty, decreased biodiversity, and unsustainable farmlands. Moreover, there is the vicious cycle of producers having to use more pesticides and fertilizers, which exacerbates this core problem. Synthetic fertilizers are the largest global source of nitrous oxide emissions, which are 300 times more toxic than carbon dioxide gases. If these are allowed to continue unchecked, they will not only affect air-pollution levels but also dangerously intensify our current global warming crisis.\n\nAccording to authorities, water pollution is one of the most serious problems arising from conventional farming methods. Animal waste, artificial fertilizers, and pesticides leach into the soil. Then they run off through natural irrigation to contaminate groundwater, which accounts for a large portion of our water supply. Studies consistently show that nitrates from waste and fertilizers, and chemicals from pesticides, are creating permanent damage to groundwater around the world. Furthermore, the preponderance of nitrogen in fertilizers, which helps crops grow, ends up harming oceans. It generates algal overgrowth that depletes so much oxygen in the water that no plant or animal can survive. This is how the dead zones in the Gulf of Mexico and the Black Sea were created.\n\nIndustrial mono-cropping (in which one crop is repeatedly planted on a single field with synthetic fertilizers) kills the microorganisms that produce soil nutrients. Accordingly, the soil becomes less fertile over time, which leads to erosion, unsustainable farmlands, and reduced biodiversity. Because of the infertility of the soil, farmers then have to use even more fertilizers to maintain productivity. This leads to a vicious cycle whereby greater environmental hazards are created, and the soil degrades even further. Likewise with pesticides, whereby the fittest pests survive, farmers are forced to use greater amounts or more toxic forms to eradicate them.\n\nOrganic farming, on the other hand, prohibits or strictly limits the use of synthetic fertilizers and pesticides, hormones, antibiotics, and genetically modified organisms, thus avoiding or greatly reducing all of the issues involved in industrial agriculture. It infuses the soil with more essential nutrients as a result of holistic farming techniques such as crop rotation, whereby different crops are planted on a field every year. This varies the nutrient demands placed on the soil and ensures its sustainability and overall quality. Organic agriculture also takes the welfare of farm animals into greater consideration. Confining livestock in small indoor spaces is far less common, especially on small-scale organic farms, and pumping them with antibiotics is never done. On free-range farms, animals are allowed to roam freely, thereby reducing stress and their susceptibility to disease."
+      },
+      {
+        "id": "q_exam_g12_model_eng_33",
+        "prompt": "33. According to paragraph 6, what is the effect of crop rotation?",
+        "format": "MCQ",
+        "options": [
+          "It diverts nutrients from the soil.",
+          "It improves the quality of crops.",
+          "It places nutrient demands on the soil.",
+          "The soil remains consistently healthy."
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Paragraph 6 explains that crop rotation 'varies the nutrient demands placed on the soil and ensures its sustainability and overall quality.'",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Reading Passage One — Organic Farming\n\nThe growing international trend in organic farming is driven by consumer demand, which is currently rising at the rate of 20 percent per year. Countries with the highest growth rate include Argentina, the US, and China, in that order. People the world over are becoming increasingly conscious of the adverse effects of industrial agriculture and sympathetic to small-scale farmers and especially appreciate the benefits of locally grown food. They take exception to factory farms controlled by multinational corporations. In particular, they object to the corporate focus on maximizing profits at the expense of health and environmental concerns.\n\nHealth risks include pesticide residues, antibiotics, and hormones as well as the unknown impact of biological engineering. First, recent studies indicate that many produce items are heavily coated with pesticides even after washing and peeling. What's more, these pesticides have been linked with cancer. Second, the antibiotics we ingest from both plant and animal growth hormones are known to disrupt the endocrine system and have the potential to bring on premature puberty in children.\n\nThe environmental hazards of industrial agriculture comprise air pollution, global warming, water contamination, oceanic dead zones, animal cruelty, decreased biodiversity, and unsustainable farmlands. Moreover, there is the vicious cycle of producers having to use more pesticides and fertilizers, which exacerbates this core problem. Synthetic fertilizers are the largest global source of nitrous oxide emissions, which are 300 times more toxic than carbon dioxide gases. If these are allowed to continue unchecked, they will not only affect air-pollution levels but also dangerously intensify our current global warming crisis.\n\nAccording to authorities, water pollution is one of the most serious problems arising from conventional farming methods. Animal waste, artificial fertilizers, and pesticides leach into the soil. Then they run off through natural irrigation to contaminate groundwater, which accounts for a large portion of our water supply. Studies consistently show that nitrates from waste and fertilizers, and chemicals from pesticides, are creating permanent damage to groundwater around the world. Furthermore, the preponderance of nitrogen in fertilizers, which helps crops grow, ends up harming oceans. It generates algal overgrowth that depletes so much oxygen in the water that no plant or animal can survive. This is how the dead zones in the Gulf of Mexico and the Black Sea were created.\n\nIndustrial mono-cropping (in which one crop is repeatedly planted on a single field with synthetic fertilizers) kills the microorganisms that produce soil nutrients. Accordingly, the soil becomes less fertile over time, which leads to erosion, unsustainable farmlands, and reduced biodiversity. Because of the infertility of the soil, farmers then have to use even more fertilizers to maintain productivity. This leads to a vicious cycle whereby greater environmental hazards are created, and the soil degrades even further. Likewise with pesticides, whereby the fittest pests survive, farmers are forced to use greater amounts or more toxic forms to eradicate them.\n\nOrganic farming, on the other hand, prohibits or strictly limits the use of synthetic fertilizers and pesticides, hormones, antibiotics, and genetically modified organisms, thus avoiding or greatly reducing all of the issues involved in industrial agriculture. It infuses the soil with more essential nutrients as a result of holistic farming techniques such as crop rotation, whereby different crops are planted on a field every year. This varies the nutrient demands placed on the soil and ensures its sustainability and overall quality. Organic agriculture also takes the welfare of farm animals into greater consideration. Confining livestock in small indoor spaces is far less common, especially on small-scale organic farms, and pumping them with antibiotics is never done. On free-range farms, animals are allowed to roam freely, thereby reducing stress and their susceptibility to disease."
+      },
+      {
+        "id": "q_exam_g12_model_eng_34",
+        "prompt": "34. According to paragraph 1, which of the following has contributed to cultural diversity in the business world?",
+        "format": "MCQ",
+        "options": [
+          "Cultural misunderstandings",
+          "Modern communication",
+          "Global managers",
+          "Inexpensive flights"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Paragraph 1 explicitly lists 'high-tech communication, convenient travel, free trade, and a dramatic rise in immigration.'",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Reading Passage Two — Cultural Intelligence\n\nRecent trends including high-tech communication, convenient travel, free trade, and a dramatic rise in immigration have created new challenges for global managers. There is now a dynamic interchange among cultures on the international business scene. Effective leaders must expand their knowledge base in dealing with this change for two important reasons. Any failure to understand the nuances of another culture can result in damaged business relationships and reduced profit. Accordingly, cultural intelligence has become an essential skill for today's global manager.\n\nAccording to authorities, cultural intelligence is the ability to adapt to new cultural situations. It involves three components: knowledge, mindfulness, and behavioral skills. Knowledge of what constitutes culture and how cultures vary leads to an understanding of how these variations affect behavior. Mindfulness is the practice of objective observation. In the case of intercultural business relationships, managers need to be aware of their own cultural programming and the effect this has on their attitudes, values, and beliefs — the essence of culture. What's more, a mindful approach demands attention to the subtle cues from colleagues and clients who may possess different cultural values. It necessitates letting go of who is right or wrong and simply understanding how culture influences attitudes and behavior. Once managers are clear about these effects, they can adjust their attitudes to better meet the needs of specific cross-cultural influences.\n\nKey to becoming culturally intelligent is an awareness of the conflicting values across cultures. Probably the most widespread is the individual versus the group distinction. Individualist countries like the US and Canada generally place an emphasis on independence. They prioritize initiative and personal decision-making. In contrast, nations like China and Mexico commonly view people as loyal members of groups. They value teamwork and cooperation. Weight is given to how individual actions impact the group, and decision-making takes place through consultation and consensus. Conflicts can easily arise when people have different world views. For instance, a US company could lose a deal with a Chinese firm by failing to carry out the proper consultation in the decision-making process.\n\nA second cultural difference is equality versus hierarchy, or the perceived power distance between high- and low-status individuals such as managers and their subordinates. Yet another is the direct versus indirect distinction. This refers to a straightforward style as opposed to one that values diplomacy and avoids conflict. Then there is task versus relationship. This difference entails the decision to get straight to business or to begin by building positive relationships. Finally, we have risk versus caution; this scale involves being open to change instead of relying on proven strategies. For the global manager, a familiarity with these five basic cultural differences in addition to a mindful approach will translate into the behavioral skills required to ensure smooth and effective cross-cultural relationships."
+      },
+      {
+        "id": "q_exam_g12_model_eng_35",
+        "prompt": "35. According to paragraph 1, what can be inferred about the reason for a decrease in business profits?",
+        "format": "MCQ",
+        "options": [
+          "A dramatic rise in migration",
+          "Cultural misunderstandings",
+          "The dynamic interchange among cultures",
+          "The lack of trade restrictions"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Paragraph 1 states 'Any failure to understand the nuances of another culture can result in damaged business relationships and reduced profit.'",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Reading Passage Two — Cultural Intelligence\n\nRecent trends including high-tech communication, convenient travel, free trade, and a dramatic rise in immigration have created new challenges for global managers. There is now a dynamic interchange among cultures on the international business scene. Effective leaders must expand their knowledge base in dealing with this change for two important reasons. Any failure to understand the nuances of another culture can result in damaged business relationships and reduced profit. Accordingly, cultural intelligence has become an essential skill for today's global manager.\n\nAccording to authorities, cultural intelligence is the ability to adapt to new cultural situations. It involves three components: knowledge, mindfulness, and behavioral skills. Knowledge of what constitutes culture and how cultures vary leads to an understanding of how these variations affect behavior. Mindfulness is the practice of objective observation. In the case of intercultural business relationships, managers need to be aware of their own cultural programming and the effect this has on their attitudes, values, and beliefs — the essence of culture. What's more, a mindful approach demands attention to the subtle cues from colleagues and clients who may possess different cultural values. It necessitates letting go of who is right or wrong and simply understanding how culture influences attitudes and behavior. Once managers are clear about these effects, they can adjust their attitudes to better meet the needs of specific cross-cultural influences.\n\nKey to becoming culturally intelligent is an awareness of the conflicting values across cultures. Probably the most widespread is the individual versus the group distinction. Individualist countries like the US and Canada generally place an emphasis on independence. They prioritize initiative and personal decision-making. In contrast, nations like China and Mexico commonly view people as loyal members of groups. They value teamwork and cooperation. Weight is given to how individual actions impact the group, and decision-making takes place through consultation and consensus. Conflicts can easily arise when people have different world views. For instance, a US company could lose a deal with a Chinese firm by failing to carry out the proper consultation in the decision-making process.\n\nA second cultural difference is equality versus hierarchy, or the perceived power distance between high- and low-status individuals such as managers and their subordinates. Yet another is the direct versus indirect distinction. This refers to a straightforward style as opposed to one that values diplomacy and avoids conflict. Then there is task versus relationship. This difference entails the decision to get straight to business or to begin by building positive relationships. Finally, we have risk versus caution; this scale involves being open to change instead of relying on proven strategies. For the global manager, a familiarity with these five basic cultural differences in addition to a mindful approach will translate into the behavioral skills required to ensure smooth and effective cross-cultural relationships."
+      },
+      {
+        "id": "q_exam_g12_model_eng_36",
+        "prompt": "36. According to paragraph 2, what is mindfulness?",
+        "format": "MCQ",
+        "options": [
+          "Being aware of one's own culture and understanding how it influences cross-cultural relationships.",
+          "The influence of personal attitudes, values, and beliefs.",
+          "Using your mind to achieve goals.",
+          "A state of mind where you stand back and observe yourself and others without getting emotionally involved."
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "The passage defines mindfulness as 'the practice of objective observation' and 'letting go of who is right or wrong'.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Reading Passage Two — Cultural Intelligence\n\nRecent trends including high-tech communication, convenient travel, free trade, and a dramatic rise in immigration have created new challenges for global managers. There is now a dynamic interchange among cultures on the international business scene. Effective leaders must expand their knowledge base in dealing with this change for two important reasons. Any failure to understand the nuances of another culture can result in damaged business relationships and reduced profit. Accordingly, cultural intelligence has become an essential skill for today's global manager.\n\nAccording to authorities, cultural intelligence is the ability to adapt to new cultural situations. It involves three components: knowledge, mindfulness, and behavioral skills. Knowledge of what constitutes culture and how cultures vary leads to an understanding of how these variations affect behavior. Mindfulness is the practice of objective observation. In the case of intercultural business relationships, managers need to be aware of their own cultural programming and the effect this has on their attitudes, values, and beliefs — the essence of culture. What's more, a mindful approach demands attention to the subtle cues from colleagues and clients who may possess different cultural values. It necessitates letting go of who is right or wrong and simply understanding how culture influences attitudes and behavior. Once managers are clear about these effects, they can adjust their attitudes to better meet the needs of specific cross-cultural influences.\n\nKey to becoming culturally intelligent is an awareness of the conflicting values across cultures. Probably the most widespread is the individual versus the group distinction. Individualist countries like the US and Canada generally place an emphasis on independence. They prioritize initiative and personal decision-making. In contrast, nations like China and Mexico commonly view people as loyal members of groups. They value teamwork and cooperation. Weight is given to how individual actions impact the group, and decision-making takes place through consultation and consensus. Conflicts can easily arise when people have different world views. For instance, a US company could lose a deal with a Chinese firm by failing to carry out the proper consultation in the decision-making process.\n\nA second cultural difference is equality versus hierarchy, or the perceived power distance between high- and low-status individuals such as managers and their subordinates. Yet another is the direct versus indirect distinction. This refers to a straightforward style as opposed to one that values diplomacy and avoids conflict. Then there is task versus relationship. This difference entails the decision to get straight to business or to begin by building positive relationships. Finally, we have risk versus caution; this scale involves being open to change instead of relying on proven strategies. For the global manager, a familiarity with these five basic cultural differences in addition to a mindful approach will translate into the behavioral skills required to ensure smooth and effective cross-cultural relationships."
+      },
+      {
+        "id": "q_exam_g12_model_eng_37",
+        "prompt": "37. According to paragraph 2, what does the author imply about mindfulness?",
+        "format": "MCQ",
+        "options": [
+          "It can be applied to other areas of life.",
+          "Its objective is to improve cultural programming.",
+          "It is the most important component of cultural intelligence.",
+          "Its central focus is on understanding the mind of the other person."
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Introducing the business example with 'In the case of intercultural business relationships...' implies mindfulness applies more broadly to other areas of life.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Reading Passage Two — Cultural Intelligence\n\nRecent trends including high-tech communication, convenient travel, free trade, and a dramatic rise in immigration have created new challenges for global managers. There is now a dynamic interchange among cultures on the international business scene. Effective leaders must expand their knowledge base in dealing with this change for two important reasons. Any failure to understand the nuances of another culture can result in damaged business relationships and reduced profit. Accordingly, cultural intelligence has become an essential skill for today's global manager.\n\nAccording to authorities, cultural intelligence is the ability to adapt to new cultural situations. It involves three components: knowledge, mindfulness, and behavioral skills. Knowledge of what constitutes culture and how cultures vary leads to an understanding of how these variations affect behavior. Mindfulness is the practice of objective observation. In the case of intercultural business relationships, managers need to be aware of their own cultural programming and the effect this has on their attitudes, values, and beliefs — the essence of culture. What's more, a mindful approach demands attention to the subtle cues from colleagues and clients who may possess different cultural values. It necessitates letting go of who is right or wrong and simply understanding how culture influences attitudes and behavior. Once managers are clear about these effects, they can adjust their attitudes to better meet the needs of specific cross-cultural influences.\n\nKey to becoming culturally intelligent is an awareness of the conflicting values across cultures. Probably the most widespread is the individual versus the group distinction. Individualist countries like the US and Canada generally place an emphasis on independence. They prioritize initiative and personal decision-making. In contrast, nations like China and Mexico commonly view people as loyal members of groups. They value teamwork and cooperation. Weight is given to how individual actions impact the group, and decision-making takes place through consultation and consensus. Conflicts can easily arise when people have different world views. For instance, a US company could lose a deal with a Chinese firm by failing to carry out the proper consultation in the decision-making process.\n\nA second cultural difference is equality versus hierarchy, or the perceived power distance between high- and low-status individuals such as managers and their subordinates. Yet another is the direct versus indirect distinction. This refers to a straightforward style as opposed to one that values diplomacy and avoids conflict. Then there is task versus relationship. This difference entails the decision to get straight to business or to begin by building positive relationships. Finally, we have risk versus caution; this scale involves being open to change instead of relying on proven strategies. For the global manager, a familiarity with these five basic cultural differences in addition to a mindful approach will translate into the behavioral skills required to ensure smooth and effective cross-cultural relationships."
+      },
+      {
+        "id": "q_exam_g12_model_eng_38",
+        "prompt": "38. According to paragraph 3, what is true of countries like Canada and the United States?",
+        "format": "MCQ",
+        "options": [
+          "They value self-sufficiency.",
+          "They believe teams are composed of individuals.",
+          "Importance is given to how individuals impact the group.",
+          "Their cultural values are selfish."
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "The passage states 'Individualist countries like the US and Canada generally place an emphasis on independence' (self-sufficiency).",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Reading Passage Two — Cultural Intelligence\n\nRecent trends including high-tech communication, convenient travel, free trade, and a dramatic rise in immigration have created new challenges for global managers. There is now a dynamic interchange among cultures on the international business scene. Effective leaders must expand their knowledge base in dealing with this change for two important reasons. Any failure to understand the nuances of another culture can result in damaged business relationships and reduced profit. Accordingly, cultural intelligence has become an essential skill for today's global manager.\n\nAccording to authorities, cultural intelligence is the ability to adapt to new cultural situations. It involves three components: knowledge, mindfulness, and behavioral skills. Knowledge of what constitutes culture and how cultures vary leads to an understanding of how these variations affect behavior. Mindfulness is the practice of objective observation. In the case of intercultural business relationships, managers need to be aware of their own cultural programming and the effect this has on their attitudes, values, and beliefs — the essence of culture. What's more, a mindful approach demands attention to the subtle cues from colleagues and clients who may possess different cultural values. It necessitates letting go of who is right or wrong and simply understanding how culture influences attitudes and behavior. Once managers are clear about these effects, they can adjust their attitudes to better meet the needs of specific cross-cultural influences.\n\nKey to becoming culturally intelligent is an awareness of the conflicting values across cultures. Probably the most widespread is the individual versus the group distinction. Individualist countries like the US and Canada generally place an emphasis on independence. They prioritize initiative and personal decision-making. In contrast, nations like China and Mexico commonly view people as loyal members of groups. They value teamwork and cooperation. Weight is given to how individual actions impact the group, and decision-making takes place through consultation and consensus. Conflicts can easily arise when people have different world views. For instance, a US company could lose a deal with a Chinese firm by failing to carry out the proper consultation in the decision-making process.\n\nA second cultural difference is equality versus hierarchy, or the perceived power distance between high- and low-status individuals such as managers and their subordinates. Yet another is the direct versus indirect distinction. This refers to a straightforward style as opposed to one that values diplomacy and avoids conflict. Then there is task versus relationship. This difference entails the decision to get straight to business or to begin by building positive relationships. Finally, we have risk versus caution; this scale involves being open to change instead of relying on proven strategies. For the global manager, a familiarity with these five basic cultural differences in addition to a mindful approach will translate into the behavioral skills required to ensure smooth and effective cross-cultural relationships."
+      },
+      {
+        "id": "q_exam_g12_model_eng_39",
+        "prompt": "39. What can be inferred about the content of paragraph 3?",
+        "format": "MCQ",
+        "options": [
+          "It expands upon the mindfulness component of cultural intelligence.",
+          "It provides an explanation of how the three components function in various countries.",
+          "It refers to the knowledge component of cultural intelligence.",
+          "It relates to the behavioral aspects of cultural intelligence."
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Paragraph 3 discusses awareness of how cultures vary (individual vs. group), which elaborates on the 'knowledge' component.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Reading Passage Two — Cultural Intelligence\n\nRecent trends including high-tech communication, convenient travel, free trade, and a dramatic rise in immigration have created new challenges for global managers. There is now a dynamic interchange among cultures on the international business scene. Effective leaders must expand their knowledge base in dealing with this change for two important reasons. Any failure to understand the nuances of another culture can result in damaged business relationships and reduced profit. Accordingly, cultural intelligence has become an essential skill for today's global manager.\n\nAccording to authorities, cultural intelligence is the ability to adapt to new cultural situations. It involves three components: knowledge, mindfulness, and behavioral skills. Knowledge of what constitutes culture and how cultures vary leads to an understanding of how these variations affect behavior. Mindfulness is the practice of objective observation. In the case of intercultural business relationships, managers need to be aware of their own cultural programming and the effect this has on their attitudes, values, and beliefs — the essence of culture. What's more, a mindful approach demands attention to the subtle cues from colleagues and clients who may possess different cultural values. It necessitates letting go of who is right or wrong and simply understanding how culture influences attitudes and behavior. Once managers are clear about these effects, they can adjust their attitudes to better meet the needs of specific cross-cultural influences.\n\nKey to becoming culturally intelligent is an awareness of the conflicting values across cultures. Probably the most widespread is the individual versus the group distinction. Individualist countries like the US and Canada generally place an emphasis on independence. They prioritize initiative and personal decision-making. In contrast, nations like China and Mexico commonly view people as loyal members of groups. They value teamwork and cooperation. Weight is given to how individual actions impact the group, and decision-making takes place through consultation and consensus. Conflicts can easily arise when people have different world views. For instance, a US company could lose a deal with a Chinese firm by failing to carry out the proper consultation in the decision-making process.\n\nA second cultural difference is equality versus hierarchy, or the perceived power distance between high- and low-status individuals such as managers and their subordinates. Yet another is the direct versus indirect distinction. This refers to a straightforward style as opposed to one that values diplomacy and avoids conflict. Then there is task versus relationship. This difference entails the decision to get straight to business or to begin by building positive relationships. Finally, we have risk versus caution; this scale involves being open to change instead of relying on proven strategies. For the global manager, a familiarity with these five basic cultural differences in addition to a mindful approach will translate into the behavioral skills required to ensure smooth and effective cross-cultural relationships."
+      },
+      {
+        "id": "q_exam_g12_model_eng_40",
+        "prompt": "40. According to the passage, cultural misunderstandings are likely to result from conflicts involving which cultural scale?",
+        "format": "MCQ",
+        "options": [
+          "Direct versus indirect",
+          "Equality versus hierarchy",
+          "The individual versus the group",
+          "Task versus relationship"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "The passage illustrates conflict with a US firm (individualist) losing a deal with a Chinese firm (group-oriented) over consultation.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Reading Passage Two — Cultural Intelligence\n\nRecent trends including high-tech communication, convenient travel, free trade, and a dramatic rise in immigration have created new challenges for global managers. There is now a dynamic interchange among cultures on the international business scene. Effective leaders must expand their knowledge base in dealing with this change for two important reasons. Any failure to understand the nuances of another culture can result in damaged business relationships and reduced profit. Accordingly, cultural intelligence has become an essential skill for today's global manager.\n\nAccording to authorities, cultural intelligence is the ability to adapt to new cultural situations. It involves three components: knowledge, mindfulness, and behavioral skills. Knowledge of what constitutes culture and how cultures vary leads to an understanding of how these variations affect behavior. Mindfulness is the practice of objective observation. In the case of intercultural business relationships, managers need to be aware of their own cultural programming and the effect this has on their attitudes, values, and beliefs — the essence of culture. What's more, a mindful approach demands attention to the subtle cues from colleagues and clients who may possess different cultural values. It necessitates letting go of who is right or wrong and simply understanding how culture influences attitudes and behavior. Once managers are clear about these effects, they can adjust their attitudes to better meet the needs of specific cross-cultural influences.\n\nKey to becoming culturally intelligent is an awareness of the conflicting values across cultures. Probably the most widespread is the individual versus the group distinction. Individualist countries like the US and Canada generally place an emphasis on independence. They prioritize initiative and personal decision-making. In contrast, nations like China and Mexico commonly view people as loyal members of groups. They value teamwork and cooperation. Weight is given to how individual actions impact the group, and decision-making takes place through consultation and consensus. Conflicts can easily arise when people have different world views. For instance, a US company could lose a deal with a Chinese firm by failing to carry out the proper consultation in the decision-making process.\n\nA second cultural difference is equality versus hierarchy, or the perceived power distance between high- and low-status individuals such as managers and their subordinates. Yet another is the direct versus indirect distinction. This refers to a straightforward style as opposed to one that values diplomacy and avoids conflict. Then there is task versus relationship. This difference entails the decision to get straight to business or to begin by building positive relationships. Finally, we have risk versus caution; this scale involves being open to change instead of relying on proven strategies. For the global manager, a familiarity with these five basic cultural differences in addition to a mindful approach will translate into the behavioral skills required to ensure smooth and effective cross-cultural relationships."
+      },
+      {
+        "id": "q_exam_g12_model_eng_41",
+        "prompt": "41. According to paragraph 4, a country that values tradition would be an example of which cultural style?",
+        "format": "MCQ",
+        "options": [
+          "Task",
+          "Relationship",
+          "Risk",
+          "Caution"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "On the 'risk versus caution' scale, caution means 'relying on proven strategies' rather than change — characteristic of tradition.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Reading Passage Two — Cultural Intelligence\n\nRecent trends including high-tech communication, convenient travel, free trade, and a dramatic rise in immigration have created new challenges for global managers. There is now a dynamic interchange among cultures on the international business scene. Effective leaders must expand their knowledge base in dealing with this change for two important reasons. Any failure to understand the nuances of another culture can result in damaged business relationships and reduced profit. Accordingly, cultural intelligence has become an essential skill for today's global manager.\n\nAccording to authorities, cultural intelligence is the ability to adapt to new cultural situations. It involves three components: knowledge, mindfulness, and behavioral skills. Knowledge of what constitutes culture and how cultures vary leads to an understanding of how these variations affect behavior. Mindfulness is the practice of objective observation. In the case of intercultural business relationships, managers need to be aware of their own cultural programming and the effect this has on their attitudes, values, and beliefs — the essence of culture. What's more, a mindful approach demands attention to the subtle cues from colleagues and clients who may possess different cultural values. It necessitates letting go of who is right or wrong and simply understanding how culture influences attitudes and behavior. Once managers are clear about these effects, they can adjust their attitudes to better meet the needs of specific cross-cultural influences.\n\nKey to becoming culturally intelligent is an awareness of the conflicting values across cultures. Probably the most widespread is the individual versus the group distinction. Individualist countries like the US and Canada generally place an emphasis on independence. They prioritize initiative and personal decision-making. In contrast, nations like China and Mexico commonly view people as loyal members of groups. They value teamwork and cooperation. Weight is given to how individual actions impact the group, and decision-making takes place through consultation and consensus. Conflicts can easily arise when people have different world views. For instance, a US company could lose a deal with a Chinese firm by failing to carry out the proper consultation in the decision-making process.\n\nA second cultural difference is equality versus hierarchy, or the perceived power distance between high- and low-status individuals such as managers and their subordinates. Yet another is the direct versus indirect distinction. This refers to a straightforward style as opposed to one that values diplomacy and avoids conflict. Then there is task versus relationship. This difference entails the decision to get straight to business or to begin by building positive relationships. Finally, we have risk versus caution; this scale involves being open to change instead of relying on proven strategies. For the global manager, a familiarity with these five basic cultural differences in addition to a mindful approach will translate into the behavioral skills required to ensure smooth and effective cross-cultural relationships."
+      },
+      {
+        "id": "q_exam_g12_model_eng_42",
+        "prompt": "42. Every bush and every tree _____ off by the storm three days ago.",
+        "format": "MCQ",
+        "options": [
+          "were blown",
+          "was blown",
+          "blew",
+          "blown"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Compound subjects introduced by 'every' take a singular verb; passive past 'was blown' fits 'by the storm three days ago.'",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_43",
+        "prompt": "43. It's cold today. You _____ wear a coat when you go out.",
+        "format": "MCQ",
+        "options": [
+          "should",
+          "have to",
+          "had better",
+          "would prefer"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "'Had better' expresses strong, urgent advice for a specific immediate situation ('It's cold today').",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_44",
+        "prompt": "44. I haven't seen Gifti the whole day. I expect she _____.",
+        "format": "MCQ",
+        "options": [
+          "will phone me",
+          "is going to phone me",
+          "will be going to phone me",
+          "is phoning me"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "After verbs like 'expect', 'think', or 'believe', 'will + base verb' expresses a prediction or expectation.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_45",
+        "prompt": "45. Mother asked me _____.",
+        "format": "MCQ",
+        "options": [
+          "why I have spent all the money",
+          "that I had spent all the money",
+          "if I had spent all the money",
+          "when I spend all the money"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Reported yes/no question uses 'if/whether' + backshifted tense ('had spent') + statement word order.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_46",
+        "prompt": "46. A: Alemu had a presentation two days ago.\nB: _____.",
+        "format": "MCQ",
+        "options": [
+          "So did I",
+          "Neither did I",
+          "So had I",
+          "So have I"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "'Had' is the main past-tense verb here (not an auxiliary), so agreement uses 'So did I.'",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_47",
+        "prompt": "47. Hadn't she lost her chance, _____.",
+        "format": "MCQ",
+        "options": [
+          "she wouldn't go with the team",
+          "she would go with the team",
+          "she would have gone with the team",
+          "she wouldn't have gone with the team"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Inverted third conditional: 'Had she not lost her chance (= If she hadn't lost it), she would have gone with the team.'",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_48",
+        "prompt": "48. The man sitting next to me on the plane was very nervous. He _____.",
+        "format": "MCQ",
+        "options": [
+          "hadn't flown before",
+          "didn't fly before",
+          "hasn't flown before",
+          "doesn't fly"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Past perfect ('hadn't flown before') describes an experience prior to the past reference event ('was very nervous').",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_49",
+        "prompt": "49. A: Your boss wants you desperately.\nB: Yes, I know. _____.",
+        "format": "MCQ",
+        "options": [
+          "I will get him",
+          "I am going to meet him",
+          "I meeting him",
+          "I meet him"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "'Am going to meet' expresses a prior intention or plan already decided before speaking ('Yes, I know').",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_50",
+        "prompt": "50. The burglar is on the run, but _____ in this country could he hide, I believe.",
+        "format": "MCQ",
+        "options": [
+          "anywhere",
+          "somewhere",
+          "nowhere",
+          "everywhere"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Negative adverb 'nowhere' triggers the subject-auxiliary inversion 'could he hide'.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      }
+    ]
+  },
+  {
+    "id": "exam_g12_model_eng_chunk_2",
+    "examId": "exam_g12_model_eng",
+    "grade": 12,
+    "stream": null,
+    "examType": "MODEL",
+    "chunkIndex": 2,
+    "questions": [
+      {
+        "id": "q_exam_g12_model_eng_51",
+        "prompt": "51. _____ Lalibela in the last ten years.",
+        "format": "MCQ",
+        "options": [
+          "Only once have I visited",
+          "Only once I have visited",
+          "Only once had I visited",
+          "Only I have once visited"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Fronted restrictive expression 'Only once' requires subject-auxiliary inversion with present perfect ('have I visited').",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_52",
+        "prompt": "52. A stage actor and painter _____ from that deadly accident.",
+        "format": "MCQ",
+        "options": [
+          "escape",
+          "is escaped",
+          "escapes",
+          "are escape"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "A single article 'A' before 'stage actor and painter' refers to one person holding both roles, so a singular active verb ('escapes') is required.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_53",
+        "prompt": "53. Each of us _____ expected to submit a two-page summary by tomorrow.",
+        "format": "MCQ",
+        "options": [
+          "is",
+          "are",
+          "will have been",
+          "would have been"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "The pronoun 'each' is always grammatically singular, requiring the singular verb 'is'.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_54",
+        "prompt": "54. Since _____ her, he has improved a lot.",
+        "format": "MCQ",
+        "options": [
+          "has married",
+          "he was married",
+          "he married",
+          "is married"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "A 'since' time clause takes simple past ('he married her'), while the main clause takes present perfect ('has improved').",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_55",
+        "prompt": "55. The phone has been ringing five times. I wish _____.",
+        "format": "MCQ",
+        "options": [
+          "somebody answered it",
+          "somebody would answer it",
+          "somebody will answer it",
+          "had answered it"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "'Wish + somebody would + base verb' expresses annoyance or a desire for someone to act right now.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_56",
+        "prompt": "56. A: Where is Alemu?\nB: He has gone to the barber's _____.",
+        "format": "MCQ",
+        "options": [
+          "to have done his hair",
+          "to have his hair done",
+          "to do his hair",
+          "to did his hair"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Causative structure: 'have + object + past participle' → 'to have his hair done' (cut/styled by someone else).",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_57",
+        "prompt": "57. A: Shall I stay here?\nB: _____.",
+        "format": "MCQ",
+        "options": [
+          "I'd rather you come with me",
+          "I'd rather you came with me",
+          "I'd rather you will come with me",
+          "I'd rather you shan't"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "With a different subject, 'would rather' takes the past subjunctive ('I'd rather you came with me') for present/future preference.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_58",
+        "prompt": "58. A: Won't you go with us to the concert?\nB: _____; wait for me.",
+        "format": "MCQ",
+        "options": [
+          "No, I won't",
+          "Yes, I do",
+          "Yes, I will",
+          "No, I don't"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Since speaker B says 'wait for me', they are agreeing to go — answered affirmatively with 'Yes, I will.'",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_59",
+        "prompt": "59. Which of the following sentences is written correctly?",
+        "format": "MCQ",
+        "options": [
+          "She wore a gold bracelet, which cost a lot of money, on her wrist.",
+          "She wore on her wrist a gold bracelet, which cost a lot of money.",
+          "On her wrist, she wore a gold bracelet which cost a lot of money.",
+          "She wore which cost a lot of money a gold bracelet on her wrist."
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Option A correctly places the non-defining relative clause immediately after its antecedent ('a gold bracelet') enclosed in commas.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_60",
+        "prompt": "60. Throughout history, trade routes have increased contact between people, _____, and greatly affected the growth of civilization.",
+        "format": "MCQ",
+        "options": [
+          "have resulted in an exchange of ideas",
+          "an exchange of ideas has resulted",
+          "resulted in an exchange of ideas",
+          "resulting an exchange of ideas"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Parallel structure shares the auxiliary 'have': 'have increased…, resulted in…, and greatly affected…'.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_61",
+        "prompt": "61. Natural silk is still highly prized _____ similar artificial fabrics.",
+        "format": "MCQ",
+        "options": [
+          "although is available",
+          "despite there are available",
+          "in spite of the availability of",
+          "even though an availability of"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "'In spite of' is a preposition and is properly followed by the noun phrase 'the availability of'.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_62",
+        "prompt": "62. Short-tailed whipscorpions are not commonly found in North America, _____ micro-whipscorpions.",
+        "format": "MCQ",
+        "options": [
+          "and are neither",
+          "and either are not",
+          "and neither are",
+          "and either are"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Negative addition uses 'and neither + auxiliary + subject': 'and neither are micro-whipscorpions.'",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_63",
+        "prompt": "63. Only by reproducing at a tremendous rate _____ to survive in the sea.",
+        "format": "MCQ",
+        "options": [
+          "many plant and animal species manage",
+          "manage many plant and animal species",
+          "do many plant and animal species manage",
+          "manage plant and animal species many"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "A fronted 'Only by...' phrase requires subject-auxiliary inversion using 'do' for the simple present verb 'manage'.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_64",
+        "prompt": "64. Nowadays research is often done on the Internet. _____, important information was stored on special film called microfiche.",
+        "format": "MCQ",
+        "options": [
+          "Conversely",
+          "For example",
+          "Previously",
+          "Moreover"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "'Previously' contrasts the past ('was stored') with the present ('Nowadays').",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_65",
+        "prompt": "65. The women wore _____ dresses for the holiday.",
+        "format": "MCQ",
+        "options": [
+          "new stunning velvet",
+          "stunning new velvet",
+          "stunning velvet new",
+          "velvet new stunning"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Adjective order: opinion ('stunning') → age ('new') → material ('velvet').",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_66",
+        "prompt": "66. _____ I was waiting for the bus, I heard a crash.",
+        "format": "MCQ",
+        "options": [
+          "When",
+          "While",
+          "During",
+          "After"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "'While' introduces a continuous background action in the past progressive ('was waiting').",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_67",
+        "prompt": "67. The boy _____ the bat and ran to first base as fast as he could.",
+        "format": "MCQ",
+        "options": [
+          "swings",
+          "swinged",
+          "swung",
+          "swang"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "The irregular simple past of 'swing' is 'swung', matching 'ran'.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_68",
+        "prompt": "68. There was _____ time left for questions after the meeting, so the chairperson brought it to a close.",
+        "format": "MCQ",
+        "options": [
+          "a little",
+          "little",
+          "a few",
+          "few"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "'Time' is uncountable, and 'little' (without 'a') means almost none — explaining why the meeting ended.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_69",
+        "prompt": "69. But for the fact that I _____ hard, I wouldn't have scored a remarkable result.",
+        "format": "MCQ",
+        "options": [
+          "hadn't studied",
+          "didn't study",
+          "had study",
+          "studied"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "'But for the fact that I studied hard' states the positive real fact that prevented the negative outcome.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_70",
+        "prompt": "70. They don't teach this course _____ in this town.",
+        "format": "MCQ",
+        "options": [
+          "somewhere",
+          "nowhere",
+          "anywhere",
+          "everywhere"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "In negative clauses ('don't teach'), 'anywhere' is the standard indefinite adverb.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_71",
+        "prompt": "71. What would happen if a volcano _____ underneath the ocean?",
+        "format": "MCQ",
+        "options": [
+          "would have erupted",
+          "have erupted",
+          "erupted",
+          "was erupted"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Second conditional (hypothetical present/future): 'would + base' paired with simple past active 'erupted'.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_72",
+        "prompt": "72. A: Do you know _____\nB: I don't know _____.",
+        "format": "MCQ",
+        "options": [
+          "where has Gifti gone? / where has she gone.",
+          "where has Gifti gone? / where she has gone.",
+          "where Gifti has gone? / where has she gone.",
+          "where Gifti has gone? / where she has gone."
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Both embedded questions use statement word order without subject-auxiliary inversion: \"where Gifti has gone?\" and \"where she has gone.\"",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_73",
+        "prompt": "73. There was no way out _____ upwards, towards the light.",
+        "format": "MCQ",
+        "options": [
+          "for",
+          "but for",
+          "but",
+          "besides"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "'But' here is a preposition meaning 'except' ('no way out except upwards').",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_74",
+        "prompt": "74. I have read _____ I did last year; it has been a terribly busy year for me.",
+        "format": "MCQ",
+        "options": [
+          "fewer books this year as",
+          "few books this year than",
+          "fewer books this year than",
+          "little books this year than"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "'Books' is countable plural, so the comparative is 'fewer books … than'.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_75",
+        "prompt": "75. Alemu was very young when they left, and he could no longer remember _____ in the house.",
+        "format": "MCQ",
+        "options": [
+          "living",
+          "to live",
+          "lives",
+          "to living"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "'Remember + -ing' refers to having a memory of a past experience ('living in the house').",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      }
+    ]
+  },
+  {
+    "id": "exam_g12_model_eng_chunk_3",
+    "examId": "exam_g12_model_eng",
+    "grade": 12,
+    "stream": null,
+    "examType": "MODEL",
+    "chunkIndex": 3,
+    "questions": [
+      {
+        "id": "q_exam_g12_model_eng_76",
+        "prompt": "76. You look tired. _____ hard all day?",
+        "format": "MCQ",
+        "options": [
+          "Are you working",
+          "Have you work hard",
+          "Have you been working",
+          "Did you work"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Present perfect continuous ('Have you been working') links a continuous recent activity to its visible present result ('You look tired').",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_77",
+        "prompt": "77. I offered Gifti something to eat, but she wasn't hungry. She _____ breakfast.",
+        "format": "MCQ",
+        "options": [
+          "has just had",
+          "had just had",
+          "was just had",
+          "had"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Past perfect ('had just had') shows breakfast occurred before the past moment when she was offered food.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_78",
+        "prompt": "78. _____ complex was the question that no one could solve it.",
+        "format": "MCQ",
+        "options": [
+          "So",
+          "Such",
+          "However",
+          "Although"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "'So + adjective + inversion' ('So complex was the question that…') expresses high degree causing a result.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_79",
+        "prompt": "79. Chala is _____ anybody else in the classroom.",
+        "format": "MCQ",
+        "options": [
+          "the humblest of",
+          "humbler than",
+          "the most humble of",
+          "more humble than"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "The standard comparative comparing Chala against 'anybody else' uses 'humbler than' (or 'more humble than'; 'humbler than' is the primary concise comparative form).",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_80",
+        "prompt": "80. We welcome the rain _____ it doesn't damage the crops.",
+        "format": "MCQ",
+        "options": [
+          "inasmuch as",
+          "so",
+          "owing to",
+          "if"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "'If' expresses the condition under which the rain is welcome ('provided that it doesn't damage the crops').",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_81",
+        "prompt": "81. A: I say, Chala, let us go to the party.\nB: _____. Only I must finish my work first. Can you wait a little?\nA: _____.",
+        "format": "MCQ",
+        "options": [
+          "Let's / Yes, you can",
+          "All right / Certainly",
+          "Of course / Yes, please",
+          "OK / I've got a lot to do"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "B agrees ('All right') with a short delay, and A politely agrees to wait ('Certainly').",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_82",
+        "prompt": "82. A: Would you like a cup of tea?\nB: _____.\nA: Would you like it with milk and sugar?\nB: _____.",
+        "format": "MCQ",
+        "options": [
+          "No, thank you / with lemon",
+          "With pleasure / not at all",
+          "It's a pity / have a nice weekend",
+          "Yes, please / Little sugar, no milk"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Accepting politely ('Yes, please') naturally leads to specifying preference ('Little sugar, no milk').",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_83",
+        "prompt": "83. A: By the way, I have two books of yours. I should like to return them.\nB: Have you finished reading them?\nA: _____.",
+        "format": "MCQ",
+        "options": [
+          "All right, I'll read it again; well, I must be off.",
+          "Yes, and I enjoyed them very much, especially the one about Liberia.",
+          "Of course, I thought it was time I paid a visit.",
+          "I haven't free time. I'll bring it next time."
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Option B directly and naturally answers 'Have you finished reading them?'.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_84",
+        "prompt": "84. Woman: Do you think she is better, doctor?\nDoctor: _____.",
+        "format": "MCQ",
+        "options": [
+          "She was all right",
+          "She has been good",
+          "She'll be all right in a day or two",
+          "She has a bad illness"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "A reassuring prognosis ('She'll be all right in a day or two') directly answers the question.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_85",
+        "prompt": "85. Chala: Will you have some more chicken?\nAlemu: _____. I'm full.\nChala: And you, Mr. George?\nGeorge: _____ Just a little. It's delicious.",
+        "format": "MCQ",
+        "options": [
+          "No, thank you / Yes, please",
+          "A little more / No, thanks",
+          "No, I shan't / Yes, I have",
+          "Of course not / Certainly"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Alemu declines politely ('No, thank you') since he is full; George accepts politely ('Yes, please').",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_86",
+        "prompt": "86. Man: What do you think of Prof. George's class?\nWoman: Well, his lectures are pedantic, and his presentation is rather boring.\nWhat is the woman's opinion about George's class?",
+        "format": "MCQ",
+        "options": [
+          "She thinks his lectures are glamorous.",
+          "She thinks he prepares well enough for his lectures.",
+          "She thinks his lectures are dry.",
+          "She thinks his lectures are too burdened with quotations."
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "'Pedantic' and 'boring' mean uninteresting, overly academic, and dry.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_87",
+        "prompt": "87. Man: Maria, I heard you were late for class today.\nWoman: I overslept and missed the bus.\nWhy was the woman late for her class?",
+        "format": "MCQ",
+        "options": [
+          "She forgot her class.",
+          "She got up later than usual.",
+          "The bus was late.",
+          "There was a traffic jam."
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "'I overslept' means she woke up/got up later than usual.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_88",
+        "prompt": "88. Man: What happened to Gifti today?\nWoman: Her face went crimson when the teacher asked her a silly question.\nWhat does the woman say about Gifti?",
+        "format": "MCQ",
+        "options": [
+          "She became arrogant.",
+          "She felt embarrassed.",
+          "She happily forwarded the answer correctly.",
+          "She was too happy to answer the question."
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "'Her face went crimson' (blushed bright red) is an idiom showing she felt embarrassed.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_89",
+        "prompt": "89. Man: I heard John was criticized in class.\nWoman: Hadn't he read the material, he would have faced his friend's bad luck.\nWhat does the woman say about John?",
+        "format": "MCQ",
+        "options": [
+          "He didn't read the material and faced his friend's bad luck.",
+          "He read the material very well and he faced his friend's bad luck.",
+          "He read the material very well, so he didn't face his friend's bad luck.",
+          "He hadn't read the material very well, so he faced his friend's bad luck."
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "The inverted 3rd conditional implies the opposite fact: he DID read the material well, so he avoided his friend's bad luck.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_90",
+        "prompt": "90. Student: She's going to flunk, I feel. Can we help?\nFriend: _____.",
+        "format": "MCQ",
+        "options": [
+          "You know, she is lazy.",
+          "I think she has now started working hard.",
+          "I don't think there is anything to be done.",
+          "I can't understand how she passed her last course."
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "In response to 'Can we help?', option C directly addresses whether help is possible.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_91",
+        "prompt": "91. Which one of the following sentences is punctuated correctly?",
+        "format": "MCQ",
+        "options": [
+          "Ato Alemu the manager of the company warned firmly the workers to arrive at office on time.",
+          "My sister who lives in London helped me a lot more than my sisters at home.",
+          "\"Let's have a party,\" she said. \"we have to contribute for that some amount of money.\"",
+          "After we made a long journey; we all felt tired and need a rest for a while."
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Option A omits commas around the appositive; C fails to capitalize 'We'; D wrongly uses a semicolon after a dependent clause. B is correctly punctuated.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_92",
+        "prompt": "92. Which one of the following contains an error in punctuation?",
+        "format": "MCQ",
+        "options": [
+          "She goes for long walks with her dog, Buster.",
+          "Gifti, waiting in the car, is my sister.",
+          "Oh! hadn't met her before?",
+          "Can you tell me how I can solve this problem precisely?"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Option C fails to capitalize 'hadn't' after the exclamation mark and omits the subject ('I'/'you').",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_93",
+        "prompt": "93. Which one of the following is punctuated correctly?",
+        "format": "MCQ",
+        "options": [
+          "Who was, that I saw with, last night?",
+          "I saw it in the new shop, you know it's called Dembel.",
+          "No, it is not mine. I think it's the childrens'.",
+          "Had they received the news, they'd have phoned."
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Option D correctly sets off the inverted conditional clause with a comma and uses the proper contraction 'they'd'. (A has stray commas; B is a comma splice; C misplaces the apostrophe in children's.)",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_94",
+        "prompt": "94. Which one of the following sentences is punctuated correctly?",
+        "format": "MCQ",
+        "options": [
+          "\"We are expected to cover all courses by now.\" she said.",
+          "\"How do you get the direction to the health station?\" he Asked.",
+          "The person wearing a new red coat boarded the plane.",
+          "Last week--- I think, it was Monday __ I sent them a complete report."
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Option C is completely correct. A uses a period instead of a comma before 'she said'; B capitalizes 'Asked'; D uses inconsistent dashes and an unnecessary comma.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_95",
+        "prompt": "95. 'He was a real voracious man. Giving out even a penny to his old mum hurt him like a knife in the body.' This is taken from a piece of writing that is most likely:",
+        "format": "MCQ",
+        "options": [
+          "Expository",
+          "Argumentative",
+          "Narrative",
+          "Descriptive"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "The vivid characterization and simile ('like a knife in the body') paint a picture of his miserly nature — descriptive writing.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_96",
+        "prompt": "96. 'In order to objectively and genuinely address the needs of the employees, it is important that their voices are heard during appointment of managers.' Where in a research report would this most likely belong?",
+        "format": "MCQ",
+        "options": [
+          "Recommendation",
+          "Data analysis",
+          "Conclusion",
+          "Discussion"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Proposing what should be done ('it is important that...') is a hallmark of the Recommendation section.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_97",
+        "prompt": "97. Which one of the following best illustrates a sentence taken from an argumentative piece of writing?",
+        "format": "MCQ",
+        "options": [
+          "Four-wheel-drive vehicles are available here.",
+          "Most four-wheel-drive vehicles consume more petrol.",
+          "We hired a four-wheel-drive vehicle for the off-road trip.",
+          "It was not possible to make it even in a four-wheel-drive vehicle."
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Presenting a general claim/position that can be debated or supported with evidence ('Most four-wheel-drive vehicles consume more petrol') fits argumentative writing.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_98",
+        "prompt": "98. Which one of the following sentences best illustrates narrative writing?",
+        "format": "MCQ",
+        "options": [
+          "The road was extremely slippery.",
+          "It is very important that we sit together.",
+          "We set off on our excursion at seven in the morning.",
+          "It is an instrument that measures air pressure."
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Option C recounts an event in sequence ('We set off on our excursion at seven in the morning') — narrative writing.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_99",
+        "prompt": "99. '_____. It is important to take special precautions to keep these medications in a secure place, where a child cannot get to them. Every item in the medicine cabinet should be labeled in large letters and locked at all times.' Which is the best topic sentence?",
+        "format": "MCQ",
+        "options": [
+          "Many families have small children.",
+          "Many medications are extremely dangerous if swallowed.",
+          "If your child accidentally swallows a medicine, rush him/her to the hospital right away.",
+          "New, lifesaving medicines are being approved by experts every day."
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Option B introduces 'many medications' (matching 'these medications') and directly justifies the strict safety precautions described.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_eng_100",
+        "prompt": "100. 'Swimming as fast as possible. I saw the boy ahead of me.' What type of structural error is in this sentence?",
+        "format": "MCQ",
+        "options": [
+          "Run-on sentence",
+          "Fragment",
+          "Misplaced modifier",
+          "Dangling modifier"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "'Swimming as fast as possible.' is a participial phrase punctuated as a standalone sentence with no main subject or finite verb — a sentence fragment.",
+        "topicTag": "English Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      }
+    ]
+  }
+]

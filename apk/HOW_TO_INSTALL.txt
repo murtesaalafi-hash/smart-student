@@ -1,0 +1,20 @@
+Smart Student Android Application v3.3
+Package: com.smartstudent.app
+APK Path: /apk/SmartStudent-v3.3.apk
+Size: ~23.1 MB (Universal APK compatible with Android 7.0 – 16 / API 24–36)
+Supported ABIs: armeabi-v7a, arm64-v8a, x86, x86_64 (Universal 32-bit & 64-bit & 16 KB page-size support)
+Signature: APK Signature Scheme v2 verified, 16 KB zipaligned
+
+Installation Notes:
+- If Android shows "App not installed" or a package conflict, uninstall any older copy of Smart Student first (a different signing key cannot upgrade in place) and then install SmartStudent-v3.3.apk.
+- Allow "Install unknown apps" for your File Manager / Browser when prompted.
+
+Features Implemented:
+- Compact R8-shrunk universal APK (~23.1 MB, well below 30 MB) with hardened ProGuard keep rules protecting all gRPC, Firebase, Coroutines, ViewModel, and localization classes.
+- Universal Android device support with multi-ABI packaging, 16 KB page-size alignment, and v2 APK signing.
+- Lifecycle-aware timed exam countdown with pause/resume on app backgrounding and live network state tracking.
+- Complete 50 courses, 44 textbooks (including Grade 10 Biology, Chemistry, Geography, and History), chapter quizzes & flashcards, study guides, and 288 exams (including Grade 10 Mid & Final exams, 1995–2018 Entrance Exams, and 2018 Grade 12 Model exams).
+- Admin PDF, Word (.doc/.docx), EPUB & TXT textbook upload with Student In-App reader and offline download.
+- Dedicated full-screen Note Reader with font-size control, unit navigation, and Basirah AI Tutor (including True/False practice from notes and flashcards).
+- Fully wired Admin management & Firebase Authentication / Firestore sync (with atomic payment request persistence), plus English, Amharic (አማርኛ), Afaan Oromoo, and Arabic language support.
+

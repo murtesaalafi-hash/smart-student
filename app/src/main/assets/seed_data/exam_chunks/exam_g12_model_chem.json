@@ -1,0 +1,1402 @@
+[
+  {
+    "id": "exam_g12_model_chem_chunk_0",
+    "examId": "exam_g12_model_chem",
+    "grade": 12,
+    "stream": "NATURAL_SCIENCE",
+    "examType": "MODEL",
+    "chunkIndex": 0,
+    "questions": [
+      {
+        "id": "q_exam_g12_model_chem_1",
+        "prompt": "1. An atom has a tiny, dense, positively charged nucleus. This atomic model was explained by:",
+        "format": "MCQ",
+        "options": [
+          "Bohr atomic model",
+          "Rutherford atomic model",
+          "Dalton atomic model",
+          "Thomson atomic model"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Rutherford's gold foil experiment established that atoms contain a tiny, dense, positively charged nucleus. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_2",
+        "prompt": "2. Which concept in Dalton's atomic theory has been modified by modern atomic theory?",
+        "format": "MCQ",
+        "options": [
+          "All matter is made of small particles called atoms.",
+          "All atoms of the same element have the same mass.",
+          "Atoms can combine in chemical reactions to form compounds.",
+          "Atoms are neither created nor destroyed during ordinary chemical reactions."
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "The discovery of isotopes showed that atoms of the same element can have different masses. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_3",
+        "prompt": "3. As we move down the main groups of the modern periodic table of the elements, which one is wrong?",
+        "format": "MCQ",
+        "options": [
+          "Ionization energy increases.",
+          "Electronegativity decreases.",
+          "Atomic size increases.",
+          "Valence electrons remain constant."
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Going down a group increases atomic radius and shielding, so ionization energy decreases rather than increases. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_4",
+        "prompt": "4. The isotopes of M contain 50% of M–79 and 50% of M–81. The average atomic mass of M is:",
+        "format": "MCQ",
+        "options": [
+          "79",
+          "81",
+          "80",
+          "82"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Average atomic mass = 0.50(79) + 0.50(81) = 39.5 + 40.5 = 80. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_5",
+        "prompt": "5. What is the frequency of a radiation having wavelength of 200 nm? (c = 3 × 10⁸ m/s)",
+        "format": "MCQ",
+        "options": [
+          "1.5 × 10¹⁵ Hz",
+          "1.5 × 10⁶ Hz",
+          "1.2 × 10¹⁵ Hz",
+          "1.2 × 10⁶ Hz"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "ν = c / λ = (3 × 10⁸ m/s) / (200 × 10⁻⁹ m) = 1.5 × 10¹⁵ Hz. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Physical Constants & Atomic Masses (Shaggar City 2018 E.C. Chemistry Model Exam):\nc = 3.0 × 10⁸ m/s | R_H = 2.18 × 10⁻¹⁸ J | R = 0.0821 L·atm/(mol·K) = 8.314 J/(K·mol) | F = 96500 C/mol | 1 mol gas = 22.4 L at STP\nAtomic masses: H=1, Li=7, B=11, C=12, N=14, O=16, F=19, Na=23, Mg=24, Al=27, P=31, S=32, Cl=35.5, K=39, Cr=52, Cu=64, Zn=65, Ag=108, I=127"
+      },
+      {
+        "id": "q_exam_g12_model_chem_6",
+        "prompt": "6. If the ground state electron configuration of an atom is [Ar]4s², what is the group of this atom?",
+        "format": "MCQ",
+        "options": [
+          "IVA",
+          "IVB",
+          "IIB",
+          "IIA"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Two valence electrons in the outermost s-subshell place the element (Ca) in Group IIA (alkaline earth metals). (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_7",
+        "prompt": "7. There are three unpaired electrons in the nitrogen atom. This can be explained by:",
+        "format": "MCQ",
+        "options": [
+          "The Aufbau principle",
+          "Heisenberg's uncertainty principle",
+          "Hund's rule",
+          "Pauli's exclusion principle"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Hund's rule states electrons occupy degenerate orbitals singly with parallel spins before pairing, giving N (2p³) three unpaired electrons. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_8",
+        "prompt": "8. The four quantum numbers (n, l, ml, ms) respectively that describe the valence electron in the lithium atom (₃Li) are:",
+        "format": "MCQ",
+        "options": [
+          "2, 0, 0, +1/2",
+          "2, 1, 0, +1/2",
+          "2, 0, 1, +1/2",
+          "2, 1, 1, +1/2"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Lithium (1s² 2s¹) has its valence electron in 2s¹, so n = 2, l = 0, ml = 0, ms = +1/2. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_9",
+        "prompt": "9. Among the following, which color corresponds to light of the highest wavelength?",
+        "format": "MCQ",
+        "options": [
+          "Orange",
+          "Green",
+          "Blue",
+          "Yellow"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "In the visible spectrum (ROYGBIV), orange has a longer wavelength than yellow, green, and blue. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_10",
+        "prompt": "10. Which of the following contains ionic, covalent, and dative (coordinate covalent) bonds?",
+        "format": "MCQ",
+        "options": [
+          "KCl",
+          "NH₄Cl",
+          "Mg(OH)₂",
+          "KNO₃"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "NH₄Cl has an ionic bond between NH₄⁺ and Cl⁻, three N–H covalent bonds, and one N→H coordinate covalent bond. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_11",
+        "prompt": "11. Equal distribution of the shared electrons between two atoms results in the formation of:",
+        "format": "MCQ",
+        "options": [
+          "Ionic bond",
+          "Polar covalent bond",
+          "Non-polar covalent bond",
+          "Coordinate covalent bond"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "When bonding electrons are shared equally between atoms, the bond is non-polar covalent. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_12",
+        "prompt": "12. Which of the following molecules cannot form hydrogen bonding with its own molecule?",
+        "format": "MCQ",
+        "options": [
+          "H₂S",
+          "HF",
+          "NH₃",
+          "H₂O"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Hydrogen bonding requires H bonded to highly electronegative N, O, or F; sulfur is not electronegative enough in H₂S. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_13",
+        "prompt": "13. Given Substance X = London force, Y = Hydrogen bond, Z = Dipole-dipole force as dominant intermolecular forces, which of the following is true?",
+        "format": "MCQ",
+        "options": [
+          "\"Y\" has the strongest intermolecular force of attraction.",
+          "\"Z\" has the weaker intermolecular force of attraction than \"X\".",
+          "\"Z\" has the weakest intermolecular force of attraction.",
+          "\"X\" has higher boiling point than \"Y\"."
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Among van der Waals forces and H-bonds, hydrogen bonding (Y) is the strongest intermolecular attraction. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Table:\nX — London force\nY — Hydrogen bond\nZ — Dipole-dipole force"
+      },
+      {
+        "id": "q_exam_g12_model_chem_14",
+        "prompt": "14. Arrange the following molecules/ions in the order of increasing bond strength: N₂, N₂⁺, N₂⁻, N₂²⁻",
+        "format": "MCQ",
+        "options": [
+          "N₂⁺ < N₂ < N₂⁻ < N₂²⁻",
+          "N₂²⁻ < N₂⁻ = N₂⁺ < N₂",
+          "N₂²⁻ < N₂⁻ < N₂ < N₂⁺",
+          "N₂ < N₂⁺ = N₂⁻ < N₂²⁻"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Bond orders: N₂²⁻ = 2.0, N₂⁻ = 2.5, N₂⁺ = 2.5, N₂ = 3.0. Bond strength increases with bond order. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_15",
+        "prompt": "15. Given four covalent substances: I. Ethanol, II. Graphite, III. Iodine, IV. Naphthalene. Which one conducts electricity either in the solid or liquid state?",
+        "format": "MCQ",
+        "options": [
+          "I & II",
+          "III & IV",
+          "only I",
+          "only II"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Graphite (II) contains delocalized π-electrons along its carbon layers, allowing it to conduct electricity in the solid state. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_16",
+        "prompt": "16. Calculate the lattice energy of cesium chloride (CsCl) from: ΔHf°(CsCl) = -44.28 kJ/mol, ΔHsub(Cs) = +77.6 kJ/mol, IE₁(Cs) = +774.12 kJ/mol, ΔHdiss(Cl₂) = +243.4 kJ/mol, EA(Cl) = -348.7 kJ/mol.",
+        "format": "MCQ",
+        "options": [
+          "-669 kJ/mol",
+          "+652.72 kJ/mol",
+          "+795.8 kJ/mol",
+          "+178.2 kJ/mol"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "By Born-Haber cycle: U = ΔHf - (ΔHsub + IE₁ + ½ΔHdiss + EA) = -44.28 - (77.6 + 774.12 + 121.7 - 348.7) = -669 kJ/mol. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Physical Constants & Atomic Masses (Shaggar City 2018 E.C. Chemistry Model Exam):\nc = 3.0 × 10⁸ m/s | R_H = 2.18 × 10⁻¹⁸ J | R = 0.0821 L·atm/(mol·K) = 8.314 J/(K·mol) | F = 96500 C/mol | 1 mol gas = 22.4 L at STP\nAtomic masses: H=1, Li=7, B=11, C=12, N=14, O=16, F=19, Na=23, Mg=24, Al=27, P=31, S=32, Cl=35.5, K=39, Cr=52, Cu=64, Zn=65, Ag=108, I=127"
+      },
+      {
+        "id": "q_exam_g12_model_chem_17",
+        "prompt": "17. There is a progressive decrease in the bond angle in the series of molecules CH₄, NH₃, and H₂O/H₂S. Which one best explains this according to the VSEPR model?",
+        "format": "MCQ",
+        "options": [
+          "Decreasing lone pair of electrons",
+          "Increasing number of lone pairs of electrons",
+          "Increasing electronegativity of the central atom",
+          "Decreasing the size of the central atom"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Lone pair–bonding pair repulsion exceeds bonding pair–bonding pair repulsion, so adding lone pairs (0 → 1 → 2) compresses bond angles. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_18",
+        "prompt": "18. What is the shape and hybridization scheme of XeF₃⁺ respectively?",
+        "format": "MCQ",
+        "options": [
+          "Seesaw, sp³d",
+          "T-shape, sp³d",
+          "Trigonal planar, sp²",
+          "Tetrahedral, sp³"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "XeF₃⁺ has 5 electron domains (3 bonding pairs + 2 lone pairs), giving sp³d hybridization and T-shaped geometry. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_19",
+        "prompt": "19. In the unbalanced reaction H₂SO₄ + NaOH → Na₂SO₄ + H₂O, if 10 g of H₂SO₄ and 10 g of NaOH are reacted, which is the limiting reactant? (O=16, H=1, Na=23, S=32)",
+        "format": "MCQ",
+        "options": [
+          "H₂O",
+          "NaOH",
+          "H₂SO₄",
+          "Na₂SO₄"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Balanced: H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O. Moles: H₂SO₄ = 10/98 ≈ 0.102 mol (needs 0.204 mol NaOH); NaOH = 10/40 = 0.25 mol. H₂SO₄ runs out first. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Physical Constants & Atomic Masses (Shaggar City 2018 E.C. Chemistry Model Exam):\nc = 3.0 × 10⁸ m/s | R_H = 2.18 × 10⁻¹⁸ J | R = 0.0821 L·atm/(mol·K) = 8.314 J/(K·mol) | F = 96500 C/mol | 1 mol gas = 22.4 L at STP\nAtomic masses: H=1, Li=7, B=11, C=12, N=14, O=16, F=19, Na=23, Mg=24, Al=27, P=31, S=32, Cl=35.5, K=39, Cr=52, Cu=64, Zn=65, Ag=108, I=127"
+      },
+      {
+        "id": "q_exam_g12_model_chem_20",
+        "prompt": "20. The molar mass of a carbon–hydrogen compound is 26, and it contains 92.3% carbon and 7.7% hydrogen. What is the molecular formula of the compound? (C=12, H=1)",
+        "format": "MCQ",
+        "options": [
+          "C₂H₄",
+          "C₂H₂",
+          "C₂H₆",
+          "C₂H₅"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Empirical ratio: C = 92.3/12 = 7.69, H = 7.7/1 = 7.7 → CH (13 g/mol). n = 26/13 = 2 → C₂H₂. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Physical Constants & Atomic Masses (Shaggar City 2018 E.C. Chemistry Model Exam):\nc = 3.0 × 10⁸ m/s | R_H = 2.18 × 10⁻¹⁸ J | R = 0.0821 L·atm/(mol·K) = 8.314 J/(K·mol) | F = 96500 C/mol | 1 mol gas = 22.4 L at STP\nAtomic masses: H=1, Li=7, B=11, C=12, N=14, O=16, F=19, Na=23, Mg=24, Al=27, P=31, S=32, Cl=35.5, K=39, Cr=52, Cu=64, Zn=65, Ag=108, I=127"
+      },
+      {
+        "id": "q_exam_g12_model_chem_21",
+        "prompt": "21. In the reaction between a strip of zinc metal and copper sulphate solution, copper metal and zinc sulphate are produced. What type of chemical reaction occurs?",
+        "format": "MCQ",
+        "options": [
+          "Combination reaction",
+          "Decomposition reaction",
+          "Double displacement reaction",
+          "Single displacement reaction"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Zn + CuSO₄ → ZnSO₄ + Cu: more reactive zinc displaces copper from its salt solution (single displacement). (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_22",
+        "prompt": "22. If sodium hydroxide is dissolved in water and the reaction vessel becomes warm (temperature rises), the process is:",
+        "format": "MCQ",
+        "options": [
+          "Endothermic",
+          "Exothermic",
+          "Both endothermic and exothermic",
+          "No thermal change"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "A temperature rise in the surroundings indicates heat is released by the system — an exothermic process. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_23",
+        "prompt": "23. The density of 94% by mass concentrated sulphuric acid (H₂SO₄) is 1.831 g/cm³. What is the molarity of H₂SO₄ solution and what happens to its normality? (Molar mass = 98 g/mol)",
+        "format": "MCQ",
+        "options": [
+          "17.5 M, Doubles",
+          "17.5 M, Remains the same",
+          "35 M, Decrease by half",
+          "35 M, Doubles"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "M = (% × d × 10)/MM = (94 × 1.831 × 10)/98 ≈ 17.56 M. Since H₂SO₄ is diprotic (2 H⁺), normality = 2 × molarity (doubles). (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Physical Constants & Atomic Masses (Shaggar City 2018 E.C. Chemistry Model Exam):\nc = 3.0 × 10⁸ m/s | R_H = 2.18 × 10⁻¹⁸ J | R = 0.0821 L·atm/(mol·K) = 8.314 J/(K·mol) | F = 96500 C/mol | 1 mol gas = 22.4 L at STP\nAtomic masses: H=1, Li=7, B=11, C=12, N=14, O=16, F=19, Na=23, Mg=24, Al=27, P=31, S=32, Cl=35.5, K=39, Cr=52, Cu=64, Zn=65, Ag=108, I=127"
+      },
+      {
+        "id": "q_exam_g12_model_chem_24",
+        "prompt": "24. 4 moles of MgBr₂ is dissolved in 5 moles of water. What is the mole fraction of Mg²⁺ and Br⁻ respectively?",
+        "format": "MCQ",
+        "options": [
+          "0.24, 0.76",
+          "0.24, 0.24",
+          "0.24, 0.47",
+          "0.09, 0.91"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Total particles = 4 (Mg²⁺) + 8 (Br⁻) + 5 (H₂O) = 17 mol. X(Mg²⁺) = 4/17 ≈ 0.24; X(Br⁻) = 8/17 ≈ 0.47. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_25",
+        "prompt": "25. Which of the following types of solution is NOT correctly matched?",
+        "format": "MCQ",
+        "options": [
+          "Dental amalgam: Solid–solid solution",
+          "Ambo water: Gas–liquid solution",
+          "Brine: Solid–liquid solution",
+          "Bronze: Solid–solid solution"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Dental amalgam contains liquid mercury dissolved in solid metals (liquid–solid amalgam), whereas bronze is solid–solid. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      }
+    ]
+  },
+  {
+    "id": "exam_g12_model_chem_chunk_1",
+    "examId": "exam_g12_model_chem",
+    "grade": 12,
+    "stream": "NATURAL_SCIENCE",
+    "examType": "MODEL",
+    "chunkIndex": 1,
+    "questions": [
+      {
+        "id": "q_exam_g12_model_chem_26",
+        "prompt": "26. How much water, in liters, must be added to 1 liter of 12 M NaOH to make the solution 8 M?",
+        "format": "MCQ",
+        "options": [
+          "1",
+          "2",
+          "1.5",
+          "0.5"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "M₁V₁ = M₂V₂ → 12 × 1 = 8 × V₂ → V₂ = 1.5 L. Water added = 1.5 − 1.0 = 0.5 L. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_27",
+        "prompt": "27. Which of the following sets of compounds are all salts?",
+        "format": "MCQ",
+        "options": [
+          "MgO, Fe₂O₃, NO",
+          "HBr, HNO₃, H₂SO₄",
+          "NaOH, Mg(OH)₂, Fe(OH)₃",
+          "MgCl₂, Na₂CO₃, CaSO₄"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "MgCl₂, Na₂CO₃, and CaSO₄ are all ionic salts formed from neutralization of acids and bases. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_28",
+        "prompt": "28. What is the process by which a solid substance absorbs water from the atmosphere to form a solution?",
+        "format": "MCQ",
+        "options": [
+          "Efflorescence",
+          "Deliquescence",
+          "Efflorescent",
+          "Hygroscopic"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Deliquescence occurs when a solid absorbs so much atmospheric moisture that it dissolves in it to form an aqueous solution. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_29",
+        "prompt": "29. When the pH value of a solution changes from 5 to 7, the concentration of hydrogen ions:",
+        "format": "MCQ",
+        "options": [
+          "Increases by a factor of 100",
+          "Decreases by a factor of 100",
+          "Increases by a factor of 2",
+          "Decreases by a factor of 2"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "[H⁺] changes from 10⁻⁵ M to 10⁻⁷ M, decreasing by a factor of 100. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_30",
+        "prompt": "30. Which of the following is preferentially selected to discharge at the anode in the electrolysis of aqueous copper(II) sulphate (CuSO₄) solution using copper electrodes?",
+        "format": "MCQ",
+        "options": [
+          "Hydroxide ion",
+          "Copper metal",
+          "Sulphate ion",
+          "Copper(II) ion"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "With active copper electrodes, the copper anode itself oxidizes preferentially: Cu(s) → Cu²⁺(aq) + 2e⁻. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_31",
+        "prompt": "31. In the zinc–carbon dry cell, the electrolyte contains:",
+        "format": "MCQ",
+        "options": [
+          "Paste NH₄Cl",
+          "Molten sodium chloride",
+          "Potassium hydroxide solution",
+          "30% sulphuric acid solution by mass"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "The classic Leclanché zinc–carbon dry cell uses a moist paste of NH₄Cl (and ZnCl₂) as its electrolyte. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_32",
+        "prompt": "32. In the reaction Cu + 2H₂SO₄ → CuSO₄ + SO₂ + 2H₂O, which one of the following is true?",
+        "format": "MCQ",
+        "options": [
+          "Copper is reduced",
+          "No oxidation–reduction process takes place",
+          "Copper is oxidizing agent",
+          "Sulphur is reduced"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Cu is oxidized (0 → +2) and S in H₂SO₄ is reduced (+6 in H₂SO₄ → +4 in SO₂). (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_33",
+        "prompt": "33. Given E°(Cu²⁺/Cu) = +0.34 V and E°(Fe²⁺/Fe) = −0.44 V, which of the following is true?",
+        "format": "MCQ",
+        "options": [
+          "The standard cell potential of the cell is −0.78 V",
+          "Cu²⁺ is the weakest oxidizing agent",
+          "The spontaneous reaction is Cu²⁺(aq) + Fe(s) → Fe²⁺(aq) + Cu(s)",
+          "Fe²⁺ is easier to reduce than Cu²⁺"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Higher reduction potential (Cu²⁺) acts as cathode; E°cell = 0.34 − (−0.44) = +0.78 V > 0, so Cu²⁺ + Fe → Fe²⁺ + Cu is spontaneous. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_34",
+        "prompt": "34. Two electrolytic cells A and B containing ZnSO₄ and CuSO₄ respectively are connected in series. What mass of zinc is deposited when 2 g of copper is deposited at the cathode of cell B? (Zn=65, Cu=64)",
+        "format": "MCQ",
+        "options": [
+          "1.02 g",
+          "2.03 g",
+          "4.06 g",
+          "5.21 g"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Both are +2 ions, so n(Zn) = n(Cu) = 2/64 mol; m(Zn) = (2/64) × 65 = 2.03 g. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Physical Constants & Atomic Masses (Shaggar City 2018 E.C. Chemistry Model Exam):\nc = 3.0 × 10⁸ m/s | R_H = 2.18 × 10⁻¹⁸ J | R = 0.0821 L·atm/(mol·K) = 8.314 J/(K·mol) | F = 96500 C/mol | 1 mol gas = 22.4 L at STP\nAtomic masses: H=1, Li=7, B=11, C=12, N=14, O=16, F=19, Na=23, Mg=24, Al=27, P=31, S=32, Cl=35.5, K=39, Cr=52, Cu=64, Zn=65, Ag=108, I=127"
+      },
+      {
+        "id": "q_exam_g12_model_chem_35",
+        "prompt": "35. The charge carriers in metallic conductors are:",
+        "format": "MCQ",
+        "options": [
+          "Delocalized electrons",
+          "Anions only",
+          "Cations only",
+          "Cations and anions"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Metals conduct electricity via their mobile sea of delocalized valence electrons. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_36",
+        "prompt": "36. During electrolysis of fused (molten) NaCl, which reaction occurs at the cathode?",
+        "format": "MCQ",
+        "options": [
+          "Na⁺ ions are reduced",
+          "Na metal is oxidized",
+          "Cl₂ gas is reduced",
+          "Cl⁻ ions are oxidized"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "At the cathode (reduction), sodium ions gain electrons: Na⁺ + e⁻ → Na(l). (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_37",
+        "prompt": "37. What is the emf (Ecell) of the galvanic cell Zn(s)|Zn²⁺(0.2 M) || Fe²⁺(0.2 M)|Fe(s)? (E°Zn²⁺/Zn = −0.76 V, E°Fe²⁺/Fe = −0.44 V, log 1 = 0)",
+        "format": "MCQ",
+        "options": [
+          "0.32 V",
+          "−0.32 V",
+          "−1.20 V",
+          "1.20 V"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Equal ion concentrations make Q = 1 (log 1 = 0), so Ecell = E°cell = −0.44 − (−0.76) = +0.32 V. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_38",
+        "prompt": "38. The second most abundant metal in the earth's crust is:",
+        "format": "MCQ",
+        "options": [
+          "Iron",
+          "Aluminum",
+          "Calcium",
+          "Oxygen"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Aluminum is the most abundant metal (~8%), and iron is the second most abundant metal (~5%); oxygen is a non-metal. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_39",
+        "prompt": "39. The use of limestone (CaCO₃) in the extraction of iron from its ores in a blast furnace is:",
+        "format": "MCQ",
+        "options": [
+          "to oxidize iron",
+          "to reduce iron ore",
+          "to remove impurities",
+          "as a source of iron"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Limestone decomposes to CaO, which combines with silica impurities (SiO₂) to form removable slag (CaSiO₃). (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_40",
+        "prompt": "40. Which of the following elements is a component of both bronze and brass alloys?",
+        "format": "MCQ",
+        "options": [
+          "Tin",
+          "Zinc",
+          "Iron",
+          "Copper"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Bronze is copper + tin, and brass is copper + zinc — copper is common to both alloys. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_41",
+        "prompt": "41. The gas that is widely used for cutting and welding of metals is:",
+        "format": "MCQ",
+        "options": [
+          "C₂H₂",
+          "C₂H₄",
+          "C₂H₆",
+          "C₃H₆"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Ethyne (acetylene, C₂H₂) burns in oxygen with a very hot oxy-acetylene flame used for welding and cutting metals. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_42",
+        "prompt": "42. What is the IUPAC name for the compound CH₃–C(Br)(CH₃)–CH(CH₃)–CH(CH₃)–CH(CH₂CH₃)–CH₂CH₃?",
+        "format": "MCQ",
+        "options": [
+          "6-Bromo-3-ethyl-4,5,6-trimethylheptane",
+          "2-Bromo-5-ethyl-2,4,6-trimethylhexane",
+          "2-Bromo-5-ethyl-2,3,4-trimethylheptane",
+          "6-Bromo-2-ethyl-3,5,6-dimethylheptane"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Longest chain has 7 carbons (heptane); numbering from the bromo end gives 2-bromo-5-ethyl-2,3,4-trimethylheptane. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Structural formula from exam page 7: 7-carbon chain CH₃–C(Br)(CH₃)–CH(CH₃)–CH(CH₃)–CH(CH₂CH₃)–CH₂CH₃."
+      },
+      {
+        "id": "q_exam_g12_model_chem_43",
+        "prompt": "43. Alkenes exhibit geometrical (cis-trans) isomerism. This is because:",
+        "format": "MCQ",
+        "options": [
+          "They are unsaturated hydrocarbons",
+          "Free rotation about the double bond is not possible",
+          "They cannot form position isomerism",
+          "They contain a carbon–carbon triple bond"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "The π-bond in C=C restricts rotation around the double bond, locking substituents in cis or trans positions. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_44",
+        "prompt": "44. In the reaction CH₃–CH₂–CH₂–Br + KOH(alc) → X + KBr + H₂O, the missing product \"X\" is:",
+        "format": "MCQ",
+        "options": [
+          "Propane",
+          "Propene",
+          "Propyne",
+          "Butene"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Dehydrohalogenation of 1-bromopropane with alcoholic KOH eliminates HBr to yield propene (CH₃–CH=CH₂). (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_45",
+        "prompt": "45. A substance has a freezing point of −10°C and a boiling point of 325°C. At what temperature would this substance be in its liquid state?",
+        "format": "MCQ",
+        "options": [
+          "−100°C",
+          "−25°C",
+          "75°C",
+          "375°C"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "It is liquid strictly between its freezing point (−10°C) and boiling point (325°C), so 75°C is in the liquid range. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_46",
+        "prompt": "46. For a fixed mass of gas, Boyle's law states that:",
+        "format": "MCQ",
+        "options": [
+          "Equal volumes of all gases at the same T and P have the same number of molecules.",
+          "The ratio between volumes of gaseous reactants and products can be expressed in simple whole numbers.",
+          "At constant temperature, the volume is inversely proportional to the pressure.",
+          "At constant pressure, the volume is directly proportional to the Kelvin temperature."
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Boyle's law: P ∝ 1/V (PV = constant) at constant temperature and amount of gas. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_47",
+        "prompt": "47. What is the volume of 2.8 g of carbon monoxide (CO) at 27°C and 0.821 atm? (R = 0.0821 L·atm/(mol·K), CO = 28 g/mol)",
+        "format": "MCQ",
+        "options": [
+          "0.27 L",
+          "27 L",
+          "3 L",
+          "30 L"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "n = 2.8/28 = 0.1 mol; T = 300 K; V = nRT/P = (0.1 × 0.0821 × 300)/0.821 = 3 L. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Physical Constants & Atomic Masses (Shaggar City 2018 E.C. Chemistry Model Exam):\nc = 3.0 × 10⁸ m/s | R_H = 2.18 × 10⁻¹⁸ J | R = 0.0821 L·atm/(mol·K) = 8.314 J/(K·mol) | F = 96500 C/mol | 1 mol gas = 22.4 L at STP\nAtomic masses: H=1, Li=7, B=11, C=12, N=14, O=16, F=19, Na=23, Mg=24, Al=27, P=31, S=32, Cl=35.5, K=39, Cr=52, Cu=64, Zn=65, Ag=108, I=127"
+      },
+      {
+        "id": "q_exam_g12_model_chem_48",
+        "prompt": "48. Which of the following is correct about the rate of diffusion of the given pair of gases?",
+        "format": "MCQ",
+        "options": [
+          "Br₂ diffuses faster than F₂",
+          "C₆H₆ diffuses faster than C₄H₈",
+          "N₂ diffuses faster than NH₃",
+          "N₂O diffuses faster than NO₂"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "By Graham's law, lighter gas diffuses faster. Molar masses: N₂O = 44 g/mol < NO₂ = 46 g/mol, so N₂O diffuses faster than NO₂. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_49",
+        "prompt": "49. In the reaction 2NO(g) + 2H₂(g) → N₂(g) + 2H₂O(g), the rate of disappearance of NO is 5.0 × 10⁻⁵ mol·L⁻¹·s⁻¹. What is the rate of formation of N₂?",
+        "format": "MCQ",
+        "options": [
+          "2.5 × 10⁻⁵ mol·L⁻¹·s⁻¹",
+          "5.0 × 10⁻⁵ mol·L⁻¹·s⁻¹",
+          "1 × 10⁻⁴ mol·L⁻¹·s⁻¹",
+          "2.0 × 10⁻⁴ mol·L⁻¹·s⁻¹"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "From stoichiometry: d[N₂]/dt = −½ d[NO]/dt = ½ × 5.0 × 10⁻⁵ = 2.5 × 10⁻⁵ mol·L⁻¹·s⁻¹. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_50",
+        "prompt": "50. For the gas-phase reaction 2SO₃ → 2SO₂ + O₂, which statement is true regarding relative rates?",
+        "format": "MCQ",
+        "options": [
+          "SO₂ appears at twice the rate that SO₃ disappears.",
+          "Cl₂ appears at the same rate that SO₃ disappears.",
+          "SO₂ appears at half the rate that SO₃ disappears.",
+          "SO₂ appears at the same rate that SO₃ disappears."
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Both SO₃ and SO₂ have stoichiometric coefficient 2, so SO₂ appears at the exact same rate that SO₃ disappears. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      }
+    ]
+  },
+  {
+    "id": "exam_g12_model_chem_chunk_2",
+    "examId": "exam_g12_model_chem",
+    "grade": 12,
+    "stream": "NATURAL_SCIENCE",
+    "examType": "MODEL",
+    "chunkIndex": 2,
+    "questions": [
+      {
+        "id": "q_exam_g12_model_chem_51",
+        "prompt": "51. A student reacts 1.0 g zinc samples with 10.0 mL HCl(aq) at constant temperature: (1) lumps, 0.10 M; (2) powder, 0.10 M; (3) lumps, 0.10 M; (4) lumps, 1.0 M; (5) powder, 1.0 M. Which pairs investigate the effect of concentration on reaction rate?",
+        "format": "MCQ",
+        "options": [
+          "(1, 2) and (4, 5)",
+          "(2, 4) and (1, 5)",
+          "(2, 3) and (1, 3)",
+          "(1, 4) and (2, 5)"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "To isolate concentration, keep surface area constant: lumps (1 vs 4) and powder (2 vs 5). (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Exp 1: lumps, 0.10 M HCl | Exp 2: powder, 0.10 M HCl | Exp 3: lumps, 0.10 M HCl | Exp 4: lumps, 1.0 M HCl | Exp 5: powder, 1.0 M HCl"
+      },
+      {
+        "id": "q_exam_g12_model_chem_52",
+        "prompt": "52. Which statement is true about chemical equilibrium?",
+        "format": "MCQ",
+        "options": [
+          "The state where the rates of the forward and reverse reactions are equal.",
+          "The concentrations of reactants and products are equal.",
+          "A point where all reactions stop.",
+          "A state where the concentration of reactants is lower than products."
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Dynamic chemical equilibrium occurs when forward and reverse reaction rates are equal, keeping macroscopic concentrations constant. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_53",
+        "prompt": "53. All of the following are correct for the reversible reaction 2SO₂(g) + O₂(g) ⇌ 2SO₃(g), ΔH = −196 kJ/mol, EXCEPT:",
+        "format": "MCQ",
+        "options": [
+          "When the temperature decreases the equilibrium shifts to the reverse reaction.",
+          "When the temperature increases the equilibrium shifts to the reverse reaction.",
+          "Adding more O₂(g) shifts the equilibrium to the forward direction.",
+          "Increasing pressure shifts the equilibrium to the forward direction."
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "The forward reaction is exothermic (ΔH < 0), so decreasing temperature shifts equilibrium FORWARD to produce heat, not reverse. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_54",
+        "prompt": "54. In the reaction 2H₂(g) + O₂(g) ⇌ 2H₂O(g), Kc = 50. What is [O₂] if [H₂] equals [H₂O]?",
+        "format": "MCQ",
+        "options": [
+          "[O₂] = [H₂]",
+          "[O₂] = 50",
+          "[O₂] = 0.01 M",
+          "[O₂] = 0.02 M"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Kc = [H₂O]²/([H₂]²[O₂]) = 1/[O₂] = 50 → [O₂] = 1/50 = 0.02 M. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_55",
+        "prompt": "55. For 2NO₂(g) ⇌ 2NO(g) + O₂(g), Kc = 4.0 × 10⁻⁶ at 185°C. What is Kc for NO(g) + ½O₂(g) ⇌ NO₂(g)?",
+        "format": "MCQ",
+        "options": [
+          "9.0 × 10⁶",
+          "5.0 × 10²",
+          "1.0 × 10⁻³",
+          "1.0 × 10³"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Reversing and halving the equation gives Kc' = 1 / √(4.0 × 10⁻⁶) = 1 / (2.0 × 10⁻³) = 5.0 × 10². (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_56",
+        "prompt": "56. What is the correct IUPAC name of CH₂Br–CH₂–CH(OH)–C(CH₃)(OH)–CH₂–CH(OH)–CH₂–CH₃?",
+        "format": "MCQ",
+        "options": [
+          "1-bromo-3,4,6-trimethyl-4-octanol",
+          "1-bromo-4-methyl-octane-3,4,6-triol",
+          "1-bromo-4-methyl-octane-3,4,4-triol",
+          "8-bromo-5-methyl-octane-3,5,6-triol"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "8-carbon main chain (octane) with OH groups at C3, C4, C6, bromo at C1, and methyl at C4 gives 1-bromo-4-methyl-octane-3,4,6-triol. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Structural formula from exam page 10: CH₂Br–CH₂–CH(OH)–C(CH₃)(OH)–CH₂–CH(OH)–CH₂–CH₃"
+      },
+      {
+        "id": "q_exam_g12_model_chem_57",
+        "prompt": "57. Which of the following statements about oxygen-containing organic compounds is NOT true?",
+        "format": "MCQ",
+        "options": [
+          "Naturally derived soaps consist of a soluble salt of a long chain fatty acid.",
+          "Triacylglycerols are esters of glycerol and long chain carboxylic acids.",
+          "Long chain carboxylic acids are also known as fatty acids.",
+          "The major acidic component of vinegar is formic acid."
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Vinegar contains acetic (ethanoic) acid (CH₃COOH), not formic (methanoic) acid. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_58",
+        "prompt": "58. What is the IUPAC name of the ether structure CH₃–CH₂–C(CH₃)₂–OCH₂CH₂CH₃?",
+        "format": "MCQ",
+        "options": [
+          "2-methyl-2-propoxyhexane",
+          "4-methyl-3-propoxyhexane",
+          "2-methyl-2-propoxybutane",
+          "3-methyl-3-propoxybutane"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Longest chain is 4 carbons (butane) with both a methyl and a propoxy substituent at carbon 2: 2-methyl-2-propoxybutane. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_59",
+        "prompt": "59. Which of the following compounds has the lowest boiling point?",
+        "format": "MCQ",
+        "options": [
+          "1-butanol",
+          "2-methyl-1-propanol",
+          "2-methyl-2-propanol",
+          "B and C have the same"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "More branching reduces surface area and London dispersion forces, so tert-butanol (2-methyl-2-propanol) has the lowest boiling point among these isomers. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_60",
+        "prompt": "60. Which compound is an aldehyde?",
+        "format": "MCQ",
+        "options": [
+          "CH₃COOH",
+          "C₂H₅CH₂OH",
+          "C₂H₅CHO",
+          "CH₃COOCH₃"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "C₂H₅CHO (propanal) contains the aldehyde functional group (–CHO). (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_61",
+        "prompt": "61. An acidic solution has a hydrogen ion concentration of:",
+        "format": "MCQ",
+        "options": [
+          "[H⁺] > 1 × 10⁻⁷ M",
+          "[H⁺] = 1 × 10⁻⁷ M",
+          "[H⁺] < 1 × 10⁻⁷ M",
+          "[H⁺] = 1 × 10⁻¹⁴ M"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "At 25°C, neutral water has [H⁺] = 1 × 10⁻⁷ M, and acidic solutions have [H⁺] > 1 × 10⁻⁷ M (pH < 7). (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_62",
+        "prompt": "62. In an acid-base titration where an acid of unknown concentration is titrated with a standard base, which statement is INCORRECT?",
+        "format": "MCQ",
+        "options": [
+          "An analyte is added from the burette to the titrant of unknown concentration.",
+          "Color change is observed at the end point of titration.",
+          "An equivalence point is where the solution contains only salt and water (for strong acid–strong base).",
+          "The volume of the analyte is known in the acid-base titration."
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "The standard solution of KNOWN concentration (titrant) is placed in the burette and added to the analyte of unknown concentration in the flask. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_63",
+        "prompt": "63. Which of the following solutions has the highest concentration of hydroxide ion (OH⁻)?",
+        "format": "MCQ",
+        "options": [
+          "pH = 7",
+          "pH = 3",
+          "pH = 5",
+          "pH = 9"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Higher pH means lower pOH and higher [OH⁻]; at pH = 9, pOH = 5 ([OH⁻] = 10⁻⁵ M), highest of the options. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_64",
+        "prompt": "64. Which of the following pairs includes two weak acids?",
+        "format": "MCQ",
+        "options": [
+          "H₂SO₄ and H₂CO₃",
+          "CH₃COOH and HNO₃",
+          "HCl and CH₃COOH",
+          "H₃PO₄ and HF"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Phosphoric acid (H₃PO₄) and hydrofluoric acid (HF) both ionize only partially in water (both are weak acids). (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_65",
+        "prompt": "65. What is the percentage of ionization of hydrofluoric acid (HF) in a 0.3 M solution? (Ka = 6.8 × 10⁻⁴)",
+        "format": "MCQ",
+        "options": [
+          "4.76%",
+          "3.5%",
+          "1.5%",
+          "2.9%"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "% ionization = √(Ka/C) × 100 = √(6.8 × 10⁻⁴ / 0.3) × 100 ≈ 4.76%. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_66",
+        "prompt": "66. What is the pH of a buffer solution made from 0.1 M ammonia (NH₃) and 0.1 M ammonium chloride (NH₄Cl)? (pKb of NH₃ = 4.74, log 1 = 0)",
+        "format": "MCQ",
+        "options": [
+          "5.26",
+          "8.74",
+          "9.26",
+          "4.74"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "pOH = pKb + log([NH₄⁺]/[NH₃]) = 4.74 + 0 = 4.74 → pH = 14 − 4.74 = 9.26. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_67",
+        "prompt": "67. Which of the following statements is FALSE regarding chemical industry?",
+        "format": "MCQ",
+        "options": [
+          "Chemical industries involve chemical reactions to transform raw materials into finished products.",
+          "Chemical industries do not use safe operation methods in their manufacturing processes.",
+          "Chemical industries use naturally-available raw materials to produce desired products.",
+          "Chemical industries consume relatively large quantities of energy during manufacturing."
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Chemical industries strictly follow safety protocols and safe operating methods to prevent hazards. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_68",
+        "prompt": "68. Which valuable chemical and its manufacturing process is NOT correctly matched?",
+        "format": "MCQ",
+        "options": [
+          "Nitric acid — Ostwald process",
+          "Sulfuric acid — Contact process",
+          "Ammonia — Haber process",
+          "Sodium hydroxide — Solvay process"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "The Solvay process manufactures sodium carbonate (Na₂CO₃); sodium hydroxide (NaOH) is produced by the chlor-alkali process. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_69",
+        "prompt": "69. All of the following are renewable natural resources EXCEPT:",
+        "format": "MCQ",
+        "options": [
+          "Soil",
+          "Water",
+          "Petroleum",
+          "Plants"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Petroleum is a fossil fuel formed over millions of years and is non-renewable. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_70",
+        "prompt": "70. Which of the following metals is used to catalyze the synthesis of ammonia (Haber process)?",
+        "format": "MCQ",
+        "options": [
+          "Nickel",
+          "Iron",
+          "Platinum",
+          "Aluminium"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Finely divided iron (Fe) is used as the catalyst in the Haber process (N₂ + 3H₂ ⇌ 2NH₃). (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_71",
+        "prompt": "71. Which of the following is NOT a raw material in the manufacturing of soda-lime glass?",
+        "format": "MCQ",
+        "options": [
+          "Soda ash",
+          "Silica sand",
+          "Limestone",
+          "Boron oxide"
+        ],
+        "correctOptionIndex": 3,
+        "marks": 1,
+        "explanation": "Soda-lime glass is made from silica sand, soda ash, and limestone; boron oxide is added for borosilicate (Pyrex) glass. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_72",
+        "prompt": "72. Which pair of chemical substances is produced and reused (recycled) during the industrial production of sodium carbonate (Solvay process)?",
+        "format": "MCQ",
+        "options": [
+          "NaCl and NH₃",
+          "Na₂CO₃ and NaCl",
+          "CO₂ and NH₃",
+          "NaHCO₃ and Na₂CO₃"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "In the Solvay process, both CO₂ (from heating NaHCO₃) and NH₃ (from NH₄Cl + Ca(OH)₂) are recycled. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_73",
+        "prompt": "73. Which one of the following is NOT a synthetic polymer?",
+        "format": "MCQ",
+        "options": [
+          "Nylon",
+          "Teflon",
+          "Cotton",
+          "Dacron"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Cotton is a natural polymer composed of cellulose; nylon, Teflon, and Dacron are synthetic polymers. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_74",
+        "prompt": "74. Which polymer from the following is a product of addition polymerization?",
+        "format": "MCQ",
+        "options": [
+          "Dacron",
+          "Nylon",
+          "Polystyrene",
+          "Polyester"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Polystyrene is formed by addition polymerization of styrene monomers (C₆H₅CH=CH₂); the others are condensation polymers. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_75",
+        "prompt": "75. Which of the following is a characteristic of thermosetting polymers?",
+        "format": "MCQ",
+        "options": [
+          "Linear slightly branched long chain molecules.",
+          "Cross-linked polymers and non-recyclable.",
+          "Solidify when cooled and can be reused.",
+          "Melt on heating and decompose reversibly."
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Thermosetting plastics form rigid 3D cross-linked networks that cannot be remelted or reshaped after curing. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      }
+    ]
+  },
+  {
+    "id": "exam_g12_model_chem_chunk_3",
+    "examId": "exam_g12_model_chem",
+    "grade": 12,
+    "stream": "NATURAL_SCIENCE",
+    "examType": "MODEL",
+    "chunkIndex": 3,
+    "questions": [
+      {
+        "id": "q_exam_g12_model_chem_76",
+        "prompt": "76. Which one of the following does NOT cause atmospheric pollution?",
+        "format": "MCQ",
+        "options": [
+          "Carbon dioxide",
+          "Sulphur dioxide",
+          "Nitrogen",
+          "Carbon monoxide"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Nitrogen gas (N₂) makes up ~78% of clean dry air and is inert and non-polluting. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_77",
+        "prompt": "77. A group of people were concerned about a new coal-burning power plant that might be built in their neighborhood. What is probably their main concern?",
+        "format": "MCQ",
+        "options": [
+          "Burning coal produces more heat than burning wood.",
+          "The heat from burning coal can drive generators that produce electricity.",
+          "Burning coal produces sulfur dioxide which contributes to acid rain.",
+          "There is more coal in the earth than there is oil and gas."
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Combustion of sulfur-containing coal releases SO₂, which forms acid rain and harms ecosystems and buildings. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_78",
+        "prompt": "78. Which of the following is NOT a greenhouse gas?",
+        "format": "MCQ",
+        "options": [
+          "Methane",
+          "Ethane",
+          "Carbon dioxide",
+          "Nitrous oxide"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "CO₂, CH₄, and N₂O are greenhouse gases; ethane (C₂H₆) is not a major greenhouse gas. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_79",
+        "prompt": "79. The substances primarily responsible for creating photochemical smog are:",
+        "format": "MCQ",
+        "options": [
+          "Chlorofluorocarbons",
+          "Particulates",
+          "Hydrocarbons & ozone (with NOₓ)",
+          "Carbon monoxide"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Photochemical smog forms when sunlight reacts with hydrocarbons and NOₓ to produce ground-level ozone and irritants. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "q_exam_g12_model_chem_80",
+        "prompt": "80. Given the reaction Al₂O₃ + 3Mg → 3MgO + 2Al (Al=27, Mg=24, O=16), assuming Al is the desired product, what is the atom economy for the reaction?",
+        "format": "MCQ",
+        "options": [
+          "68.97%",
+          "31.03%",
+          "58.62%",
+          "41.38%"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Atom economy = (mass of desired 2Al / total mass of reactants) × 100 = (54 / (102 + 72)) × 100 = (54/174) × 100 = 31.03%. (Shaggar City 2018 E.C. Chemistry Model Exam).",
+        "topicTag": "Chemistry Model 2018 E.C.",
+        "diagramId": null,
+        "contextPassage": "Physical Constants & Atomic Masses (Shaggar City 2018 E.C. Chemistry Model Exam):\nc = 3.0 × 10⁸ m/s | R_H = 2.18 × 10⁻¹⁸ J | R = 0.0821 L·atm/(mol·K) = 8.314 J/(K·mol) | F = 96500 C/mol | 1 mol gas = 22.4 L at STP\nAtomic masses: H=1, Li=7, B=11, C=12, N=14, O=16, F=19, Na=23, Mg=24, Al=27, P=31, S=32, Cl=35.5, K=39, Cr=52, Cu=64, Zn=65, Ag=108, I=127"
+      }
+    ]
+  }
+]

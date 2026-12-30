@@ -1,0 +1,872 @@
+[
+  {
+    "id": "exam_mid_course_g10_geo_chunk_0",
+    "examId": "exam_mid_course_g10_geo",
+    "grade": 10,
+    "stream": "GENERAL",
+    "examType": "MID",
+    "chunkIndex": 0,
+    "questions": [
+      {
+        "id": "exam_mid_course_g10_geo_q1",
+        "prompt": "1. Approximately how many kilometers does Africa span from north (37°N) to south (35°S)?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "About 4,500 km",
+          "About 8,000 km",
+          "About 12,000 km",
+          "About 15,000 km"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "72 degrees of latitude multiplied by ~111 km per degree yields roughly 8,000 km.",
+        "topicTag": "Africa Location",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q2",
+        "prompt": "2. Which pair of straits connects Africa's northern and northeastern waters to adjacent global seas?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Gibraltar and Bab el-Mandeb",
+          "Hormuz and Malacca",
+          "Bering and Magellan",
+          "Bosporus and Sunda"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Gibraltar connects the Mediterranean to the Atlantic; Bab el-Mandeb links the Red Sea to the Gulf of Aden.",
+        "topicTag": "Africa Location",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q3",
+        "prompt": "3. Which continent alone exceeds Africa in total land surface area?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Europe",
+          "North America",
+          "Asia",
+          "South America"
+        ],
+        "correctOptionIndex": 2,
+        "marks": 1,
+        "explanation": "Asia (~44.5M km²) is the largest continent, followed by Africa (~30.3M km²).",
+        "topicTag": "Africa Location",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q4",
+        "prompt": "4. Because the Equator bisects Africa, what spatial characteristic results?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Mirrored climate and vegetation belts across north and south",
+          "Uniform tundra conditions along both coasts",
+          "Complete absence of tropical deserts in the north",
+          "Identical ocean currents on both eastern and western shores"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Rough symmetry across the Equator creates mirrored equatorial, savanna, steppe, desert, and Mediterranean zones.",
+        "topicTag": "Africa Location",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q5",
+        "prompt": "5. Which Cape marks Africa's southernmost mainland point where Atlantic and Indian waters meet?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Cape Town",
+          "Cape Agulhas",
+          "Cape Verde",
+          "Cape Guardafui"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Cape Agulhas (34°50'S) is the geographic tip separating the Atlantic and Indian Oceans.",
+        "topicTag": "Africa Location",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q6",
+        "prompt": "6. Which statement accurately describes Africa's tectonic plate setting today?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "The Nubian and Somali plates are pulling apart along the East African Rift",
+          "Africa is completely encircled by deep ocean subduction trenches",
+          "The continent is shrinking rapidly under continental ice sheets",
+          "All of Africa lies beneath the Pacific tectonic plate"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Active rifting separates the Nubian and Somali sub-plates along the East African Rift System.",
+        "topicTag": "Tectonics",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q7",
+        "prompt": "7. Which North African countries share the major chains of the Atlas Mountain system?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Morocco, Algeria, and Tunisia",
+          "Egypt, Sudan, and Libya",
+          "Chad, Niger, and Mali",
+          "Mauritania, Senegal, and Gambia"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "The Atlas folds extend continuously across Morocco, Algeria, and Tunisia.",
+        "topicTag": "Alpine System",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q8",
+        "prompt": "8. During which major mountain-building event were the Atlas ranges folded?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "The Alpine orogeny",
+          "The Caledonian orogeny",
+          "The Grenville orogeny",
+          "The Hercynian Ice Age"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Cenozoic plate convergence during the Alpine orogeny folded sedimentary beds along the Atlas margin.",
+        "topicTag": "Alpine System",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q9",
+        "prompt": "9. Which rock assemblage forms the ancient backbone of the African Massif?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Unconsolidated marine coral reefs",
+          "Precambrian crystalline basement rocks",
+          "Quaternary volcanic ash sheets only",
+          "Young limestone cave systems solely"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Ancient Precambrian granites, gneisses, and schists underlie the vast African shield.",
+        "topicTag": "African Massif",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q10",
+        "prompt": "10. Which Saharan massif is situated mostly in southeastern Algeria?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "The Ahaggar (Hoggar) Massif",
+          "The Jos Plateau",
+          "The Adamawa Highlands",
+          "The Bié Plateau"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "The Ahaggar Mountains rise in southern Algeria around Mount Tahat.",
+        "topicTag": "African Massif",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q11",
+        "prompt": "11. If a traveler crosses a vast Saharan landscape composed of shifting curved sand dunes, what feature is it?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "An erg",
+          "A reg",
+          "A hamada",
+          "A rift floor"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Ergs are expansive sand seas dominated by active dune fields.",
+        "topicTag": "Saharan Relief",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q12",
+        "prompt": "12. What distinguishes a wadi in northern African arid terrain?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "A perennial glacial river fed by polar snow",
+          "An ephemeral dry valley carrying brief storm runoff",
+          "A deep tectonic trench beneath coastal coral",
+          "A saltwater lagoon behind barrier islands"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Wadis stay dry most of the year but channel sudden flash floods after desert storms.",
+        "topicTag": "Saharan Relief",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q13",
+        "prompt": "13. Which volcanic highland in central-west Cameroon rises abruptly near the Gulf of Guinea?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Mount Cameroon",
+          "Mount Meru",
+          "Mount Karisimbi",
+          "Mount Elgon"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Mount Cameroon is a prominent active volcano along the Cameroon Volcanic Line.",
+        "topicTag": "African Massif",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q14",
+        "prompt": "14. Which geological label describes the flat-floored valley dropped between parallel normal faults?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Horst",
+          "Graben",
+          "Anticline",
+          "Syncline"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "A graben is a down-dropped crustal block bordered by normal fault scarps.",
+        "topicTag": "Rift System",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q15",
+        "prompt": "15. What makes the Ruwenzori Mountains unique among East Africa's tallest peaks?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "They are fault-block horsts rather than volcanic cones",
+          "They lie within the Mediterranean fold belt",
+          "They are submerged coral ridges offshore",
+          "They formed entirely from wind-blown desert dunes"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Unlike Kilimanjaro and Kenya, the Ruwenzori range is uplifted crystalline horst rock.",
+        "topicTag": "Rift System",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q16",
+        "prompt": "16. Which pair of Ethiopian relief features sits on opposite sides of the Main Ethiopian Rift?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Northwestern Highlands and Southeastern Highlands",
+          "Atlas Ranges and Kalahari Basin",
+          "Tibesti Massif and Congo Cuvette",
+          "Namib Coast and Sahara Erg"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "The Main Ethiopian Rift bisects Ethiopia into the Northwestern (Abyssinian) and Southeastern plateaus.",
+        "topicTag": "Rift System",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q17",
+        "prompt": "17. Why do many Eastern and Western Rift Valley lakes exhibit elongated, narrow shapes?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "They occupy linear fault-bounded troughs",
+          "They were formed by circular meteorite impacts",
+          "They fill meandering river oxbow loops",
+          "They are trapped behind coastal sand spits"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Long narrow rift grabens naturally channel water into elongated deep lakes.",
+        "topicTag": "Rift System",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q18",
+        "prompt": "18. Which lake inside the Western Rift ranks as the second deepest freshwater lake on Earth?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Lake Tana",
+          "Lake Tanganyika",
+          "Lake Chad",
+          "Lake Bangweulu"
+        ],
+        "correctOptionIndex": 1,
+        "marks": 1,
+        "explanation": "Lake Tanganyika plunges to about 1,470 m, second only to Siberia's Lake Baikal.",
+        "topicTag": "Rift System",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q19",
+        "prompt": "19. Which East African volcano forms a famous broad massif straddling the Kenya–Uganda border?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Mount Elgon",
+          "Mount Nyiragongo",
+          "Mount Kilimanjaro",
+          "Mount Erta Ale"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Mount Elgon (4,321 m) is an ancient extinct shield volcano straddling the Kenya–Uganda boundary.",
+        "topicTag": "Rift System",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q20",
+        "prompt": "20. Which major river drains outward across Southern Africa's tilted interior platform before dropping over Victoria Falls?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "The Zambezi River",
+          "The Congo River",
+          "The Gambia River",
+          "The Senegal River"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "The Zambezi flows east across the Southern African plateau and plunges down Victoria Falls.",
+        "topicTag": "Southern Platform",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q21",
+        "prompt": "21. Where is the arid Namib Desert situated relative to the Southern Africa Platform?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Along the narrow Atlantic coastal strip of Namibia",
+          "Deep inside the eastern Congo Basin",
+          "North of the Atlas Mountains along Tunisia",
+          "Directly inside the Danakil Depression"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "The cold Benguela Current fosters the hyper-arid coastal Namib Desert in southwestern Africa.",
+        "topicTag": "Southern Platform",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q22",
+        "prompt": "22. Which upland in central Angola acts as a crucial watershed feeding both Congo and Zambezi tributaries?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "The Bié Plateau",
+          "The Tassili Plateau",
+          "The Jos Plateau",
+          "The Red Sea Hills"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "The Bié Plateau sheds rivers outward into the Congo, Zambezi, and Okavango systems.",
+        "topicTag": "Southern Platform",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q23",
+        "prompt": "23. Which feature best explains why Southern Africa's average elevation exceeds that of West Africa?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Its extensive tilted interior plateau ringed by the Great Escarpment",
+          "Recent alpine folding along the Kalahari",
+          "Continuous ice-cap accumulation above Cape Town",
+          "A dense network of active shield volcanoes"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "The Southern Africa Platform sits substantially higher above sea level than the lower plains and shields of West Africa.",
+        "topicTag": "Southern Platform",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q24",
+        "prompt": "24. Which landform term describes steep cliff-like slopes separating high plateaus from lower rift floors or coasts?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Escarpment",
+          "Delta",
+          "Floodplain",
+          "Atoll"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Escarpments are abrupt topographic drops created by faulting or differential erosion.",
+        "topicTag": "Landform Concepts",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q25",
+        "prompt": "25. Why did Africa's high interior plateaus and falls near coasts historically slow river navigation inland?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Waterfalls and cataracts interrupt navigable channels at plateau rims",
+          "All African rivers freeze solid for six months each year",
+          "Africa contains no rivers reaching the Atlantic or Indian oceans",
+          "Deep fjords push ocean tides hundreds of meters above sea level"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Where rivers descend steep escarpments toward narrow coastal plains, rapids and waterfalls impede boat travel.",
+        "topicTag": "Landform Concepts",
+        "diagramId": null,
+        "contextPassage": null
+      }
+    ]
+  },
+  {
+    "id": "exam_mid_course_g10_geo_chunk_1",
+    "examId": "exam_mid_course_g10_geo",
+    "grade": 10,
+    "stream": "GENERAL",
+    "examType": "MID",
+    "chunkIndex": 1,
+    "questions": [
+      {
+        "id": "exam_mid_course_g10_geo_q26",
+        "prompt": "26. Which factor serves as the most fundamental basis for dividing the world into broad thermal zones?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Average temperature",
+          "Tidal amplitude",
+          "Magnetic inclination",
+          "Soil pH"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Solar insolation and average temperature establish the primary latitudinal thermal zones.",
+        "topicTag": "World Climates",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q27",
+        "prompt": "27. How does a climatic zone differ conceptually from a climatic region?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Zones stretch broadly east–west; regions are continuous areas with uniform traits",
+          "Zones apply only to oceans; regions apply only to islands",
+          "Zones last one day; regions last one week",
+          "Zones require mountains; regions require deserts"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Climatic zones form global latitudinal bands, while climatic regions share cohesive local traits.",
+        "topicTag": "World Climates",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q28",
+        "prompt": "28. Under Köppen's system, what characterizes Type C (warm temperate) climates?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Coldest month mean between −3°C and 18°C",
+          "Every month below −10°C",
+          "Annual evaporation exceeding twice rainfall",
+          "Zero seasonal temperature difference"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Mesothermal (C) climates feature mild winters with coldest month means between −3°C and 18°C.",
+        "topicTag": "World Climates",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q29",
+        "prompt": "29. Why do equatorial rainforests often experience heavy late-afternoon thundershowers?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Intense midday solar heating triggers vigorous convectional uplift",
+          "Cold Arctic fronts arrive each evening",
+          "Coastal tides push ocean mist uphill",
+          "Mountain glaciers collapse daily"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Strong equatorial insolation drives convective updrafts that cool and condense into afternoon storms.",
+        "topicTag": "African Climates",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q30",
+        "prompt": "30. Which climatic region produces tall grasses interspersed with scattered acacia and baobab trees?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Tropical Savanna (Aw)",
+          "Mediterranean (Cs)",
+          "Hot Desert (BWh)",
+          "Polar Ice Cap (EF)"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Alternating wet summers and dry winters shape tropical savanna grasslands with scattered trees.",
+        "topicTag": "African Climates",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q31",
+        "prompt": "31. Which pair of African cities best illustrates a Mediterranean climate profile?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Algiers and Cape Town",
+          "Kinshasa and Kisangani",
+          "Addis Ababa and Hawassa",
+          "Khartoum and Niamey"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Both Algiers (north) and Cape Town (south) experience winter rainfall and hot, dry summers.",
+        "topicTag": "African Climates",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q32",
+        "prompt": "32. Why is coastal Namibia far drier than coastal Mozambique at nearly the same latitude?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Cold Benguela Current vs. warm Mozambique Current",
+          "Higher altitude along the Namib beach",
+          "Absence of sunlight in Namibia",
+          "Stronger polar winds in Mozambique"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Cold water stabilizes Namibian air, whereas warm water fuels moisture and convection in Mozambique.",
+        "topicTag": "Climate Controls",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q33",
+        "prompt": "33. What does the 'rain shadow' effect produce on the leeward slope of high African ranges?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Noticeably drier, warmer descending air",
+          "Continuous daily thunderstorms",
+          "Thick equatorial cloud forests",
+          "Year-round snow accumulation"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Air loses moisture climbing the windward side, then warms and dries while sinking down the leeward slope.",
+        "topicTag": "Climate Controls",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q34",
+        "prompt": "34. Which wind movement triggers the main dry winter season across much of northern tropical Africa?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Dry northeast trade winds blowing from Eurasia and the Sahara",
+          "Moist southeast trade winds off Antarctica",
+          "Warm equatorial westerlies from the Pacific",
+          "Hurricane-force polar easterlies"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Continental northeast trade winds (including Harmattan) carry dry, dusty air across West and North Africa.",
+        "topicTag": "Climate Controls",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q35",
+        "prompt": "35. How does high altitude modify diurnal temperatures in tropical highland cities such as Addis Ababa?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Mild days paired with crisp, cool nights year-round",
+          "Freezing daytime blizzards with hot nights",
+          "Continuous 40°C humid heat",
+          "Complete elimination of rainfall"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Thinner high-elevation air lowers baseline temperatures while preserving clear solar warming by day.",
+        "topicTag": "Climate Controls",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q36",
+        "prompt": "36. What causes the Sahel to experience sharper drought stress than the Congo Basin?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Its position on the fragile southern margin of the Saharan dry belt",
+          "Lack of sunlight throughout June and July",
+          "Constant flooding from melting ice sheets",
+          "Proximity to cold polar oceans"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Small shifts in ITCZ northward extent dramatically curtail the Sahel's short summer rainy window.",
+        "topicTag": "Climate Controls",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q37",
+        "prompt": "37. Which climatic element primarily determines the length of a farmer's growing season in savanna Africa?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Duration and reliability of the wet season",
+          "Daily barometric tide frequency",
+          "Distance to the Prime Meridian",
+          "Magnetic declination angle"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Without irrigation, crop maturation hinges on adequate soil moisture across the rainy months.",
+        "topicTag": "Climate Benefits",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q38",
+        "prompt": "38. Which climate belt supports major West African export crops such as cocoa and oil palm?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Warm, humid equatorial and sub-equatorial zones",
+          "Hyper-arid Saharan desert oases",
+          "Alpine summit tundra",
+          "Semi-arid Mediterranean scrub"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Cocoa and oil palm demand sustained high temperatures, humidity, and heavy rainfall.",
+        "topicTag": "Climate Benefits",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q39",
+        "prompt": "39. Why do many African power grids rely heavily on river-fed hydroelectric plants vulnerable to climate shifts?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Droughts sharply lower reservoir inflows and turbine output",
+          "Hydropower ceases whenever sunlight rises",
+          "Hydroelectric dams only operate during blizzards",
+          "Cold ocean currents shut down inland turbines"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Reduced watershed rainfall directly lowers water levels and generation capacity in major dams.",
+        "topicTag": "Climate Benefits",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q40",
+        "prompt": "40. Which statement accurately summarizes Africa's climate-change justice dilemma?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Africa emits <4% of global GHGs yet suffers disproportionate climate impacts",
+          "Africa produces over half of industrial carbon emissions",
+          "Africa alone possesses technology to halt global warming",
+          "Africa experiences no measurable warming trends"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Low historical emissions contrast starkly with high exposure to drought, floods, and heat stress.",
+        "topicTag": "Climate Change",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q41",
+        "prompt": "41. Which atmospheric change accelerates the frequency of intense heatwaves and extreme downpours?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Rising global temperatures boosting evaporation and air moisture capacity",
+          "Thinning of nitrogen in the lower troposphere",
+          "Decreased solar output across equatorial zones",
+          "Cooling of surface ocean waters worldwide"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Warmer air holds roughly 7% more water vapor per °C, intensifying both drought and heavy storm bursts.",
+        "topicTag": "Climate Change",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q42",
+        "prompt": "42. Which ecological disruption in East Africa has been linked to warmer oceans and erratic heavy rains?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Severe desert locust breeding outbreaks",
+          "Expansion of polar penguins inland",
+          "Formation of Arctic permafrost",
+          "Elimination of savannah grasslands overnight"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Unusual wet cycles in arid breeding grounds trigger explosive desert locust swarms.",
+        "topicTag": "Climate Change",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q43",
+        "prompt": "43. Which strategy illustrates climate-smart agriculture in semi-arid African drylands?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Combining rainwater harvesting, mulching, and drought-tolerant seeds",
+          "Clearing all shade trees before dry seasons",
+          "Ploughing straight down steep slopes during storms",
+          "Relying solely on a single water-intensive cash crop"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Moisture retention and hardy crop varieties buffer harvests against rainfall shocks.",
+        "topicTag": "Climate Change",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q44",
+        "prompt": "44. Why is coastal infrastructure in cities like Lagos, Dar es Salaam, and Alexandria increasingly at risk?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Sea-level rise intensifies coastal flooding, erosion, and saltwater intrusion",
+          "Rapid tectonic sinking drops all African coasts 5 m annually",
+          "Melting continental glaciers bury harbors in gravel",
+          "Cold ocean currents freeze port channels"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Low-lying coastal cities face compound threats from rising seas and storm surges.",
+        "topicTag": "Climate Change",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q45",
+        "prompt": "45. Which pair represents two distinct renewable climate-mitigation technologies well suited to Africa?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Solar photovoltaics and wind turbines",
+          "Diesel generators and coal boilers",
+          "Charcoal kilns and open wood stoves",
+          "Gasoline turbines and heavy oil burners"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Africa's abundant sunshine and Rift/coastal wind corridors make solar and wind clean alternatives.",
+        "topicTag": "Climate Change",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q46",
+        "prompt": "46. What does an early warning meteorological system primarily achieve for rural communities?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Provides advance alerts to reduce loss of life and crops during extremes",
+          "Prevents tectonic earthquakes from occurring",
+          "Replaces annual rainfall with artificial glaciers",
+          "Permanently halts seasonal ITCZ movement"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Timely forecasts let farmers and disaster agencies evacuate, store water, or adjust planting dates.",
+        "topicTag": "Climate Change",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q47",
+        "prompt": "47. Which term measures the difference between the warmest and coolest monthly mean temperatures?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Annual temperature range",
+          "Diurnal humidity index",
+          "Precipitation deficit",
+          "Barometric gradient"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Annual range subtracts the lowest monthly average temperature from the highest.",
+        "topicTag": "World Climates",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q48",
+        "prompt": "48. Why do equatorial lowlands exhibit dense evergreen broadleaf forests while savannas hold tall grasses?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Year-round moisture supports closed canopies, while dry seasons favor grasses",
+          "Equatorial soils are frozen beneath canopies",
+          "Savannas receive zero sunlight during summer",
+          "Rainforests grow exclusively above 4,000 meters"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Continuous rainfall permits evergreen growth; prolonged dry spells favor drought-adapted grasses and fire-tolerant trees.",
+        "topicTag": "African Climates",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q49",
+        "prompt": "49. How does deforestation indirectly aggravate local climate stress?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "It cuts transpiration moisture recycling and raises local surface temperatures",
+          "It cools the atmosphere permanently by 10°C",
+          "It triples annual rainfall in neighboring deserts",
+          "It creates instant tectonic mountain barriers"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Removing tree cover reduces shade, weakens local moisture recycling, and releases stored carbon.",
+        "topicTag": "Climate Change",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_geo_q50",
+        "prompt": "50. Which global agreement unites nations to limit warming well below 2°C and support adaptation finance?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "The Paris Agreement",
+          "The Berlin Conference Act",
+          "The Treaty of Versailles",
+          "The Bretton Woods Gold Pact"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Adopted in 2015, the Paris Agreement guides global mitigation and adaptation commitments.",
+        "topicTag": "Climate Change",
+        "diagramId": null,
+        "contextPassage": null
+      }
+    ]
+  }
+]

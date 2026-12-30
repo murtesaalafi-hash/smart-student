@@ -1,0 +1,872 @@
+[
+  {
+    "id": "exam_mid_course_g10_bio_chunk_0",
+    "examId": "exam_mid_course_g10_bio",
+    "grade": 10,
+    "stream": "GENERAL",
+    "examType": "MID",
+    "chunkIndex": 0,
+    "questions": [
+      {
+        "id": "exam_mid_course_g10_bio_q1",
+        "prompt": "1. Why must pure biological research precede most breakthroughs in applied biotechnology?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Applied innovations depend on foundational knowledge of genes, cells, and metabolism discovered by pure science",
+          "Pure biology outlaws laboratory experiments entirely",
+          "Applied biology only studies inorganic minerals",
+          "Pure science eliminates all need for agriculture"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Without pure discovery of DNA or enzymes, applied insulin synthesis or PCR could not exist.",
+        "topicTag": "Unit 1: Sub-fields",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q2",
+        "prompt": "2. An Ethiopian ecologist monitoring seasonal population declines of the endemic Walia ibex combines ecology with which applied field?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Conservation biology",
+          "Forensic serology",
+          "Virology",
+          "Industrial fermentation"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Translating ecological counts into habitat protection defines conservation biology.",
+        "topicTag": "Unit 1: Sub-fields",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q3",
+        "prompt": "3. Which pair matches an organism-group sub-field with the exact organisms it examines?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Mycology — fungi; Ichthyology — fishes",
+          "Entomology — birds; Ornithology — insects",
+          "Botany — bacteria; Virology — flowering trees",
+          "Herpetology — mammals; Zoology — algae"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Mycology investigates fungi and ichthyology investigates fishes.",
+        "topicTag": "Unit 1: Sub-fields",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q4",
+        "prompt": "4. Why is anatomy usually studied alongside physiology in secondary and medical curricula?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "An organ's internal structure directly shapes and explains the biological function it performs",
+          "Anatomy studies only rocks while physiology studies stars",
+          "They describe identical historical dates",
+          "Physiology excludes living animals"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Structure-function complementarity connects anatomical form to physiological performance.",
+        "topicTag": "Unit 1: Sub-fields",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q5",
+        "prompt": "5. In Pasteur's classic swan-neck flask experiment, why did nutrient broth remain sterile even though air could enter?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Curved glass necks trapped airborne dust and microbes before they reached the boiled broth",
+          "Boiling turned the water into solid salt",
+          "Oxygen immediately poisoned every microbe",
+          "Glass naturally emits X-rays"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Gravity settled spores in the S-bend while gas exchange continued freely.",
+        "topicTag": "Unit 1: Discoveries",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q6",
+        "prompt": "6. Which critical observation distinguished Antonie van Leeuwenhoek's microscopy from Robert Hooke's cork study?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Leeuwenhoek observed living, moving microorganisms rather than empty dead plant cell walls",
+          "Hooke photographed living DNA helices",
+          "Leeuwenhoek worked only with telescopes",
+          "Hooke discovered antibiotics inside cork"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Leeuwenhoek opened microbiology by visualizing live bacteria and protists.",
+        "topicTag": "Unit 1: Discoveries",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q7",
+        "prompt": "7. How did the discovery of antibiotics like penicillin alter 20th-century medicine?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Routine bacterial wounds, pneumonia, and strep infections became treatable instead of frequently fatal",
+          "Viral common colds disappeared completely",
+          "Vaccines became illegal worldwide",
+          "Human cells stopped performing mitosis"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Antibiotics target bacterial structures, dramatically lowering infectious bacterial mortality.",
+        "topicTag": "Unit 1: Discoveries",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q8",
+        "prompt": "8. Why do antibiotics fail to cure viral diseases such as HIV, influenza, or rabies?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Viruses lack bacterial cell walls and independent metabolic machinery targeted by antibiotics",
+          "Viruses are composed purely of granite crystals",
+          "Antibiotics destroy human red blood cells immediately",
+          "Viruses only infect wooden furniture"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Vaccines and antivirals—not antibiotics—combat viral replication.",
+        "topicTag": "Unit 1: Discoveries",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q9",
+        "prompt": "9. Why does Rosalind Franklin deserve prominent credit alongside Watson and Crick for the 1953 DNA model?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Her high-resolution X-ray diffraction Photo 51 revealed DNA's helical pitch and outer phosphate backbone",
+          "She invented agar petri dishes in 1880",
+          "She discovered cowpox immunity in England",
+          "She isolated penicillin from Ethiopian soil"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Photo 51 provided decisive geometric constraints confirming a double helix.",
+        "topicTag": "Unit 1: Discoveries",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q10",
+        "prompt": "10. What common societal impact unites Dr. Aklilu Lemma's Endod research and Prof. Gebissa Ejeta's sorghum breeding?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Both harnessed locally relevant biological science to protect African public health and food security sustainably",
+          "Both replaced modern crops with wild ferns",
+          "Both studied solely marine whales in Europe",
+          "Both focused exclusively on fossilized dinosaurs"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Both Ethiopian scientists demonstrated how rigorous biology uplifts rural livelihoods.",
+        "topicTag": "Unit 1: Ethiopian Scientists",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q11",
+        "prompt": "11. Why is Endod berry extract superior to imported synthetic molluscicides for many rural Ethiopian communities?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "It grows locally, costs far less, and biodegrades safely without harsh persistent chemical buildup",
+          "It permanently freezes freshwater streams",
+          "It sterilizes soil fertility across farmland",
+          "It causes instant resistance in human lungs"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Indigenous Endod offered an ecologically sound, community-accessible control strategy.",
+        "topicTag": "Unit 1: Ethiopian Scientists",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q12",
+        "prompt": "12. Which scientific contribution is specifically highlighted in Grade 10 Biology for Prof. Yalemtsehay Mekonnen?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Human physiology research, evaluating traditional Ethiopian medicinal plants, and mentoring female scientists",
+          "Developing the polio injection in 1955",
+          "Cloning wheat in Canada",
+          "Mapping Jupiter's atmosphere"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Prof. Yalemtsehay Mekonnen bridged pharmacology/toxicology of local plants with academic leadership.",
+        "topicTag": "Unit 1: Ethiopian Scientists",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q13",
+        "prompt": "13. If a student studies the tissue layers inside a human kidney slice using staining dyes, they are practicing:",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Histology",
+          "Taxonomy",
+          "Meteorology",
+          "Paleontology"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Histology investigates tissue architecture formed by differentiated cell groups.",
+        "topicTag": "Unit 1: Sub-fields",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q14",
+        "prompt": "14. Which discipline applies DNA profiles from hair follicles to verify paternity or solve criminal cases?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Forensic biology",
+          "Bryology",
+          "Ornithology",
+          "Hydrology"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Genetic markers uniquely differentiate individuals in forensic investigations.",
+        "topicTag": "Unit 1: Applied Biology",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q15",
+        "prompt": "15. Carl Linnaeus's binomial naming system writes the human scientific name correctly as:",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Homo sapiens",
+          "Sapiens homo",
+          "Homo-sapiens",
+          "Mammalia sapiens"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Binomial rules capitalize the Genus and lowercase the species, italicized when printed.",
+        "topicTag": "Unit 1: Sub-fields",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q16",
+        "prompt": "16. Why does PCR (Polymerase Chain Reaction) matter profoundly in modern medical diagnostics?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "It rapidly creates millions of copies of a tiny pathogen or gene DNA sequence for accurate detection",
+          "It converts bacterial cells directly into gold",
+          "It sterilizes hospital beds with steam",
+          "It replaces lung gas exchange"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "PCR amplification makes trace viral or genetic DNA easy to detect reliably.",
+        "topicTag": "Unit 1: Discoveries",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q17",
+        "prompt": "17. Which scientist paired the discovery of yeast fermentation with a gentle heating process that prevents milk spoilage?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Louis Pasteur",
+          "Robert Hooke",
+          "Rudolf Virchow",
+          "Gregor Mendel"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Pasteurization protects dairy quality by eliminating harmful microbes below boiling breakdown.",
+        "topicTag": "Unit 1: Discoveries",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q18",
+        "prompt": "18. A researcher testing whether a fungus kills coffee-berry disease beetles works primarily in:",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Applied entomology / biological pest control",
+          "Pure paleontology",
+          "Pure anatomy",
+          "Astronomical optics"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Biological control deploys natural enemies against agricultural pests.",
+        "topicTag": "Unit 1: Applied Biology",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q19",
+        "prompt": "19. Why did Cell Theory depend on improvements in compound microscope lenses?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Individual cells are too tiny for unaided human eyes to resolve clearly",
+          "Cells glow only under ultraviolet sunlight",
+          "Plants possess no cells above 5 cm height",
+          "Cells vanish during daylight hours"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Optical magnification unlocked cellular biology across plants, animals, and microbes.",
+        "topicTag": "Unit 1: Discoveries",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q20",
+        "prompt": "20. What defines 'bioethics' within modern applied biology and biotechnology?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Evaluating moral safety, equity, and human/environmental risks of genetic engineering and medical research",
+          "Classifying fossil teeth strictly by length",
+          "Measuring leaf mass with beam balances",
+          "Staining onion cells with iodine"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Bioethics guides responsible use of cloning, gene editing, and clinical trials.",
+        "topicTag": "Unit 1: Applied Biology",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q21",
+        "prompt": "21. Which infectious disease cycle is interrupted by controlling Bulinus and Biomphalaria freshwater snails?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Schistosomiasis (bilharzia)",
+          "Tuberculosis",
+          "Measles",
+          "Rickets"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Schistosome larvae require specific aquatic snail intermediate hosts to mature.",
+        "topicTag": "Unit 1: Ethiopian Scientists",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q22",
+        "prompt": "22. How does genetics bridge pure evolution with modern medicine?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Mutations in DNA drive both evolutionary adaptation and inherited human disorders like sickle-cell anemia",
+          "Genetics denies inheritance across generations",
+          "Medicine ignores chromosomal abnormalities",
+          "Evolution happens only in non-living minerals"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "DNA variation underpins natural selection and clinical genetic screening alike.",
+        "topicTag": "Unit 1: Sub-fields",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q23",
+        "prompt": "23. Which researcher formulated 'omnis cellula e cellula'—completing Cell Theory's view of cell origin?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Rudolf Virchow",
+          "Edward Jenner",
+          "Antonie van Leeuwenhoek",
+          "Alexander Fleming"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Virchow emphasized cells arise through division of existing cells, never spontaneously.",
+        "topicTag": "Unit 1: Discoveries",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q24",
+        "prompt": "24. Which plant disease/weed threat did Prof. Gebissa Ejeta's hybrid sorghum specifically overcome?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Striga parasitic weed ('witchweed') combined with severe drought",
+          "Apple scab fungus",
+          "Pine beetle bark tunneling",
+          "Citrus tristeza virus"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Striga attaches to sorghum roots, stealing nutrients unless resistant cultivars stop germination cues.",
+        "topicTag": "Unit 1: Ethiopian Scientists",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q25",
+        "prompt": "25. What core distinction separates veterinary science from human pharmacology?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Veterinary science diagnoses and treats diseases across animals; pharmacology studies drug actions and safety",
+          "Veterinary science studies only rocks",
+          "Pharmacology focuses strictly on insects",
+          "Both exclude living vertebrates entirely"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Both are vital applied life sciences safeguarding livestock economies and human health.",
+        "topicTag": "Unit 1: Applied Biology",
+        "diagramId": null,
+        "contextPassage": null
+      }
+    ]
+  },
+  {
+    "id": "exam_mid_course_g10_bio_chunk_1",
+    "examId": "exam_mid_course_g10_bio",
+    "grade": 10,
+    "stream": "GENERAL",
+    "examType": "MID",
+    "chunkIndex": 1,
+    "questions": [
+      {
+        "id": "exam_mid_course_g10_bio_q26",
+        "prompt": "26. Why must floating aquatic leaves typically place their stomata on the UPPER epidermis rather than the lower?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "The lower surface rests underwater where air cannot diffuse directly into stomata",
+          "Upper surfaces cannot absorb sunlight",
+          "Lower surfaces lack cellulose cell walls",
+          "Water prevents carbon dioxide from ever reaching oceans"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Floating leaves exchange atmospheric CO₂ and O₂ through upper-surface pores.",
+        "topicTag": "Unit 2: Plant Anatomy",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q27",
+        "prompt": "27. How does lignification of xylem vessel walls support both transport and plant stature?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Tough lignin prevents collapse under negative transpiration tension while stiffening stems upright",
+          "Lignin turns water directly into starch",
+          "Lignin seals xylem ends closed permanently",
+          "Lignin absorbs light for the Calvin cycle"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Without lignin rings, suction pull would flatten hollow water tubes.",
+        "topicTag": "Unit 2: Plant Transport",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q28",
+        "prompt": "28. Why do potted dicot seedlings wilt visibly if their root zones sit in cold waterlogged clay for several days?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Oxygen depletion halts root aerobic respiration, cutting ATP needed for active ion transport and water uptake",
+          "Leaves suddenly triple chlorophyll density",
+          "Waterlogged clay destroys all atmospheric CO₂",
+          "Stomata convert into thick bark"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Roots need oxygen to respire ATP for healthy active uptake and osmotic gradients.",
+        "topicTag": "Unit 2: Plant Transport",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q29",
+        "prompt": "29. A student sets up a leaf starch test but skips boiling the leaf in ethanol. What goes wrong?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Dark green chlorophyll masks the subtle iodine color change, preventing clear starch reading",
+          "Iodine explodes violently on green leaves",
+          "Starch turns into oxygen gas immediately",
+          "Ethanol adds blue color even without starch"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Decolorizing with alcohol exposes true brown (no starch) vs blue-black (starch) contrast.",
+        "topicTag": "Unit 2: Photosynthesis",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q30",
+        "prompt": "30. If a greenhouse keeps light intense and temperature warm, why might raising CO₂ further still boost plant yield?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "CO₂ acts as the limiting factor restricting Calvin cycle carbon fixation rate",
+          "Excess CO₂ destroys leaf chloroplasts",
+          "Light stops reaching palisade layers",
+          "Water exits roots immediately"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Whichever requirement is lowest relative to demand limits overall photosynthesis.",
+        "topicTag": "Unit 2: Photosynthesis",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q31",
+        "prompt": "31. Why does placing a green plant inside a dark cupboard for 48 hours serve as the standard 'destarching' step before experiments?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "With light absent, photosynthesis halts while respiration consumes stored leaf starch",
+          "Darkness forces roots to eject chloroplasts",
+          "Sunlight freezes iodine liquid",
+          "Dark cupboards double glucose synthesis"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Starting from starch-free leaves proves any new starch formed during testing came strictly from the experimental variable.",
+        "topicTag": "Unit 2: Photosynthesis",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q32",
+        "prompt": "32. Why do wind-pollinated species like maize produce far more pollen grains per flower than bee-pollinated orchids?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Wind scatter wastes huge numbers of grains randomly, demanding surplus pollen to ensure fertilization",
+          "Bees eat zero pollen ever",
+          "Wind carries pollen exclusively downward inside soil",
+          "Orchids reproduce strictly by spores"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Targeted insect transport achieves high efficiency compared to random air currents.",
+        "topicTag": "Unit 2: Reproduction",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q33",
+        "prompt": "33. Which floral adaptation directly prevents self-pollination in many flowering species to encourage genetic diversity?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Maturing anthers and stigmas at different times (or placing stigma well above anthers)",
+          "Keeping petals permanently locked shut",
+          "Producing zero pollen grains",
+          "Dropping roots before flowering"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Temporal or spatial separation promotes cross-pollination and genetic recombination.",
+        "topicTag": "Unit 2: Reproduction",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q34",
+        "prompt": "34. Why does a seed soaked in boiled, cooled water sealed under a thin oil layer fail to germinate?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Boiling drove out dissolved oxygen and the oil film blocks fresh O₂ needed for embryo respiration",
+          "Oil turns cotyledons into rocks",
+          "Water inhibits all enzyme action",
+          "Seeds require direct ultraviolet rays underground"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Aerobic cellular respiration supplies ATP for cell division during sprouting.",
+        "topicTag": "Unit 2: Germination",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q35",
+        "prompt": "35. What distinguishes fibrous root systems of grasses (monocots) from taproot systems of beans (dicots) ecologically?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Dense shallow fibrous roots grip topsoil against erosion; deep taproots reach lower subsoil moisture",
+          "Taproots float above branches in mid-air",
+          "Fibrous roots perform photosynthesis in sunlight",
+          "Grass roots contain zero xylem"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Ethiopian highland conservation uses fibrous-rooted grasses to stabilize steep terraced slopes.",
+        "topicTag": "Unit 2: Plant Groups",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q36",
+        "prompt": "36. Why does oxygen bubble off an illuminated submerged pondweed (Elodea) shoot?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Photolysis splits water molecules during light-dependent reactions, liberating O₂ gas",
+          "Root pressure boils pondwater into bubbles",
+          "Mitochondria exhale pure oxygen constantly",
+          "Starch dissolves directly into hydrogen gas"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Light energy drives splitting of H₂O inside thylakoids, supplying electrons and releasing O₂.",
+        "topicTag": "Unit 2: Photosynthesis",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q37",
+        "prompt": "37. In the classic experiment curving a young coleoptile tip toward a lamp, what happens if the tip is sliced off beforehand?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "The shoot fails to bend toward light because the auxin-producing tip has been removed",
+          "The shoot bends twice as fast toward darkness",
+          "Roots sprout immediately from the cut edge",
+          "Chloroplasts migrate downward"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Darwin and Boysen-Jensen demonstrated the apex senses light and sends chemical auxin downward.",
+        "topicTag": "Unit 2: Tropisms",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q38",
+        "prompt": "38. Why does ringing (girdling) the outer bark and phloem around a tree trunk cause swelling ABOVE the cut ring?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Downward phloem translocation of leaf sugars backs up above the severed ring while xylem inside still moves water up",
+          "Xylem explodes upward outside bark",
+          "Roots send glucose upward through air",
+          "Bark grows only during winter darkness"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Girdling proves sugars travel downward through outer phloem rather than central xylem.",
+        "topicTag": "Unit 2: Plant Transport",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q39",
+        "prompt": "39. How do arid desert plants adapt leaf anatomy to reduce transpiration without starving for CO₂?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Thick waxy cuticles, sunken/reduced stomata, and leaves modified into spines while green stems photosynthesize",
+          "Broad paper-thin flat leaves covered in open holes",
+          "Eliminating xylem entirely",
+          "Growing roots outside the stem tip"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Water-conservation structures balance survival against gas-exchange needs.",
+        "topicTag": "Unit 2: Plant Transport",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q40",
+        "prompt": "40. Which structural difference separates fern reproduction (pteridophytes) from pine reproduction (gymnosperms)?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Ferns reproduce via haploid spores requiring damp prothallus fertilization; pines form pollen and naked seeds",
+          "Ferns bear sweet apples containing seeds",
+          "Pines produce zero vascular bundles",
+          "Ferns belong strictly to fungi"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Pollen tubes freed seed plants from requiring liquid water droplets for fertilization.",
+        "topicTag": "Unit 2: Plant Groups",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q41",
+        "prompt": "41. Why is the endosperm inside a maize grain vital before green leaves emerge above the soil?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "It supplies starch and nutrients fueling respiration and early embryo growth prior to photosynthesis",
+          "It shields roots from gravity completely",
+          "It releases oxygen for soil bacteria",
+          "It replaces water absorption forever"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Heterotrophic seedlings live off stored food reserves until true leaves capture light.",
+        "topicTag": "Unit 2: Germination",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q42",
+        "prompt": "42. Why do transpiration rates rise sharply on hot, dry, windy afternoons compared to calm humid mornings?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Warmth speeds evaporation, low humidity steepens diffusion gradient, and wind sweeps away humid boundary air",
+          "Leaves shrink stomata to zero when warm",
+          "Humidity forces water backward through bark",
+          "Wind converts water into solid ice"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Every factor maintaining a steep water-vapor gradient outside stomata boosts transpiration.",
+        "topicTag": "Unit 2: Plant Transport",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q43",
+        "prompt": "43. Which statement accurately distinguishes *sieve-tube elements* from *companion cells* in phloem?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Sieve tubes form hollow sugar-conducting pipes; adjacent companion cells supply ATP and metabolic maintenance",
+          "Sieve tubes are dead thick-walled wood fibers",
+          "Companion cells absorb water from soil stones",
+          "Both transmit electric nerve impulses"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Living companion cells keep mature enucleated sieve-tube elements energized for loading sugars.",
+        "topicTag": "Unit 2: Plant Transport",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q44",
+        "prompt": "44. What ecological advantage do fleshy, brightly colored fruits give flowering plants?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Animals eat the fruit and excrete undamaged seeds far from the parent plant with natural fertilizer",
+          "They prevent insects from ever visiting flowers",
+          "They block roots from reaching soil water",
+          "They stop photosynthesis in mature leaves"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Zoochorous dispersal widens species ranges and reduces sibling shading.",
+        "topicTag": "Unit 2: Dispersal",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q45",
+        "prompt": "45. Why does a potato tuber act as a 'sink' in autumn and a 'source' when sprouting new shoots in spring?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "In autumn leaves export sucrose into tubers for starch storage; in spring tubers break down starch to feed new shoots",
+          "Tubers perform rapid leaf photosynthesis underground",
+          "Xylem reverses gravity only in spring",
+          "Phloem only runs inside flowers"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Source and sink roles dynamically reverse across a plant's seasonal life cycle.",
+        "topicTag": "Unit 2: Plant Transport",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q46",
+        "prompt": "46. How do stomata protect plants during severe midday drought stress?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Guard cells lose turgor and close pores, conserving internal water even though CO₂ entry temporarily slows",
+          "Cuticles peel off leaving bare mesophyll",
+          "Xylem pumps air into leaf tips",
+          "Root hairs detach from stems"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Gas-exchange/water-loss tradeoff forces stomatal closure when water potential drops critically.",
+        "topicTag": "Unit 2: Plant Anatomy",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q47",
+        "prompt": "47. Why are vascular bundles arranged around the perimeter of dicot stems rather than purely at the very center?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Ringed structural spacing resists bending forces while serving branching petioles efficiently",
+          "Outer rings block sunlight from entering bark",
+          "Central cells contain only oxygen gas",
+          "Dicot stems lack any phloem"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Cylindrical support mirrors engineering beam mechanics against wind loads.",
+        "topicTag": "Unit 2: Plant Anatomy",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q48",
+        "prompt": "48. Which Ethiopian botanist founded pioneering work cataloging Ethiopian and Eritrean flora and directed Gullele Botanic Garden?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Prof. Sebsebe Demissew",
+          "Dr. Aklilu Lemma",
+          "Prof. Asrat Woldeyes",
+          "Dr. Melaku Worede"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Prof. Sebsebe Demissew received the 2016 Kew Medal for Ethiopian biodiversity leadership.",
+        "topicTag": "Unit 2: Ethiopian Botany",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q49",
+        "prompt": "49. In testing whether CO₂ is required for photosynthesis, what chemical is placed inside a sealed flask beside a potted leaf to absorb CO₂?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Potassium hydroxide (KOH) or soda lime",
+          "Sodium chloride table salt",
+          "Dilute sucrose syrup",
+          "Pure distilled rain water"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "KOH scrubs carbon dioxide from enclosed air, preventing starch production in the control leaf.",
+        "topicTag": "Unit 2: Photosynthesis",
+        "diagramId": null,
+        "contextPassage": null
+      },
+      {
+        "id": "exam_mid_course_g10_bio_q50",
+        "prompt": "50. How does *hydrotropism* benefit seedlings growing in patchy dry Ethiopian soils?",
+        "format": "MULTIPLE_CHOICE",
+        "options": [
+          "Root tips sense higher moisture gradients and curve toward damp soil pockets to sustain water supply",
+          "Shoots bend downward into dark burrows",
+          "Petals float away from sunlight",
+          "Leaves drop starch underground"
+        ],
+        "correctOptionIndex": 0,
+        "marks": 1,
+        "explanation": "Directional root moisture sensing enhances survival in seasonal dry spells.",
+        "topicTag": "Unit 2: Tropisms",
+        "diagramId": null,
+        "contextPassage": null
+      }
+    ]
+  }
+]
